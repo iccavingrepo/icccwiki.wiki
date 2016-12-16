@@ -9,3 +9,7 @@ The weather was mild, the troops keen, and Tesco deliveries converging on the NP
 My phone buzzed and I looked down at it. Jarv has started writing a trip report! How exciting I thought, reading it out load for the benefit of everyone. Not wanting to miss out on the fun I started writing as well, and this is the result.
 
 ####Jack
+
+I think someone misheard me. I didn't want to go fogging.
+
+####Rhys
