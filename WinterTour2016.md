@@ -12,7 +12,7 @@ The weather was mild, the troops keen, and Tesco deliveries converging on the NP
 
 #### Jarv
 
-My phone buzzed and I looked down at it. Jarv has started writing a trip report! How exciting I thought, reading it out load for the benefit of everyone. Not wanting to miss out on the fun I started writing as well, and this is the result.
+My phone buzzed and I looked down at it. Jarv has started writing a trip report! How exciting I thought, reading it out loud for the benefit of everyone. Not wanting to miss out on the fun I started writing as well, and this is the result.
 
 ####Jack
 
@@ -114,4 +114,15 @@ rigging (too tight to pass, or in the water).
 
 ## Sunday
 ### Lost Johns'
+Down Centipede: Jarv, Pete, Gwan, Perry, Arun
+Down Dome: Rhys, Dave W, Larry, James
+Down Monastery: Jack, Will, Diss
+Down Boxhead: Tanguy, Ben, Alex
+
+Out Centipede: Tanguy, Ben, Larry, Gwan, Pete
+Out Dome: Dave, Diss, Jack, Will
+Out Monastery: Jarv, James
+Out Boxhead: Rhys, Perry, Alex
+
+
 
