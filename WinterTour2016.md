@@ -110,6 +110,22 @@ rigging (too tight to pass, or in the water).
 ### Aquamole - Ben Salmon, Larry, Tanguy
 ### Swinstow (not to Simpsons): Rhys, James Wilson (Jimmy Dubz), Will Scott.
 ### Simpsons (not to Swinstow): Jack, Alex.
+
+
+TL;DR - Take Swinsto Great Aven, or a very long rope for Silt Pot if you're planning to do the exchange.
+
+Simpsons, Simpsons. The memories. Two years ago, when we decided to go in during torrential rain. The streamway was high when we went in, and it got higher as we crawled back out, the five steps in an impossible torrent. When we emerged, the beck had burst its banks. Or a year ago, when Fiona and I bonded over a terrible, terrible journey out. So when the possibility of a Swinsto-Simpsons exchange came up this year, I jumped at the chance.
+
+We had loads of leaders so split up into tiny groups - just two of us going down Simpsons. The problem was that we had three tackle sacks between the two of us, and this quickly got grim. I rigged the five steps, and Alex took over, competently rigging the traverse over the Pit and then down Chandelier. The short 10 m pitches whizzed passed, but the CNCC rigging guide is full of lies, with very few backup bolts available.
+
+I took over rigging just before the duck, which wasn't as bad as I remembered it, though we were very happy we wouldn't have to do it on the return. We'd packed for Silt Pot, and arrived in short order. I couldn't make the rigging work through the insanely tight rift - I inserted myself sideways at several heights and failed at all of them. Instead, I spotted the in situ tat and ascended to find another way down. I ran out of the rope a good 5 m from the bottom, and as I got back to the top Alex pointed out I had packed a 23 m rather than a 30 m rope. That makes sense!
+
+So, we'd failed. We couldn't make the exchange. But we could yell abuse at the others, who showed up far below just as we decided to turn around. Back, back up, the tight squeeze, the duck, the fistful of maillons I'd thoughtfully left for the other group. Not actually that bad, until after the traverse over the pit when I offered Alex a terrible bargain which ended up with me carrying out two full rope bags.
+
+The Five Steps are really quite tough with that much hanging off your harness. I had to tackle them pretty much as five rebelays, but as I hadn't rigged it for that it was very twatty. The streamway crawl was slow and arduous, and I stopped frequently to punch the wall and grunt. As I got out I collapsed onto my back, Cassiopeia twinkly above me as my vision spun.
+
+Alex took down two rope bags, and we were back first at the minibus. Home for delicious soup and garlic bread!
+
 ### Jingling - Dave Wilson, Perry, Arun
 
 ## Sunday
