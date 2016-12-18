@@ -124,5 +124,70 @@ Out Dome: Dave, Diss, Jack, Will
 Out Monastery: Jarv, James
 Out Boxhead: Rhys, Perry, Alex
 
+Ah, Lost Johns'! I rigged down centipede as fast as I could, Pete, Arun and
+Perry feeding me bags of rope from behind. Rigging Lost John's kind of feels
+like you're stuck on repeat; tying yet another bowline-on-the-bite. I shouted
+up Dome Junction, but no reply. On to rig Candle. It was so dry there was
+barely a trickle going down the cascade. 
 
+At Valhalla, Pete H. passed over the fat 70 m, and I stepped off into the
+Battle Axe. It's really quite arduous to rig - 15 maillons later I was pretty
+warm! I deployed my fistful of slings to belay points, but I never really know
+whether it helps that much. At Valhalla, time for yet-another bowline on the
+bite, and a delectable as always abseil down that fine shaft, with just the
+single in-situ deviation made use of.
 
+Rigging the Final pitch now with essentially no maillons left (other than
+couple Perry found stashed amongst his SRT kit), we switched to krabs. At the
+bottom of the final, a strange subset of the various groups had assembled; but
+with no sign of Jack's Monastery team. We decided to explore the master system
+upstream, and shouted down the various side passages for Tanguy 'not intending
+to do an exchange' Racine. Such japes! He obvious wasn't here. 
+
+Then, just as the way got a bit more stoopy, we heard voices! Tanguy was here!
+Ridiculous. We conferred, and decided that, hey, may as well attempt an
+exchange since everyone was here! Alex was quietly (as always) confident of the
+navigation, and so we swapped a Rhys and a Perry for a Tanguy and a Ben. We
+then turned and made good our exit. 
+
+Jack was waiting at the bottom of Shistol, so we discussed the derigeour
+situation, eventually deciding that James Wilson and I would head out first,
+via Monastery with no extra tackle, and they would collectively sort out Dome
+and Centipede. 
+
+This was a really nice trip. I forgot most of the Monastery route, and how nice
+a bit of cave it is. It's definitely an extra level of difficulty beyond Dome
+(particularly, awkward climbs in constricted wet rift),
+with some beautiful streamway - clean and spray-lashed is the most succinct
+way I can describe, with some pretty fossils in the rock. There's also a lot of
+it. And evidently the ropes did not match up very well with the cave! Some
+rather experimental conversion of rebelays-into-deviations and finishing of the
+final pitch with the tackle sack lanlard (turned out the '50 m' rope was
+actually '40.5 m' when measured by Dave Wilson later!). Jack had also run out
+of maillons; and there were a could half-dozen krab belays. 
+
+Monastery itself is a very fine shaft, a massive bore hole taking a fair stream
+even in these almost-drought conditions. It was lit up beautifully as James got
+off the top, went through the eyehole traverse and then swung out onto the main
+shaft for the last few metres of climb. The dismount from the last rope was
+scary - the ten metres of rope (marked, but rather subtly) on the CNCC Topol
+for a three belay thread traverse had been forgotten. There was a perfectly
+good set of ledges to walk on, but the 40 m drop behind was rather sobering!
+After very carefully packing up all the rope, tidying up my harness and dangly
+bits, thinking calm thoughts, I unattached my cows tails and carefully stepped
+my way to safety. 
+
+We surfaced to lights in the entrance doline - Tanguy! They had just come
+out Centipede with four bags between three, so we took the excess for the walk
+up the road. Jack was back five minutes later, having derigged Dome - perfect
+timing! 
+
+Really nice trip; I think about six hours again, but I essentially had
+something to do all the time, and was never waiting for more than twenty
+minutes.
+
+Half an hour later, there was a loom of lights over the fell, and the three
+Boxhead crew came back. Quite apart from the fact we actually ran out of
+maillons; the twelve full rope bags that I helped unload from the minibus when
+back at Greenclose really brought home the amount of cave which we had
+simultaneous rigged! Every single part of the Lost Johns' CNCC Topol; and Boxhead!
