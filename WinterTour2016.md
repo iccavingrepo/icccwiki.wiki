@@ -2,7 +2,11 @@ Path: Tours
 
 ## Friday
 
-A prompt escape from South Ken, enabled by some great preparation thanks to Tanguy and others, was sabotaged by a rather circuitous Google-enabled route via Hammersmith to the M4. We were also in a minibus with a disabled sound system, which also had the classic knackered transit character of not wanting to get into first gear. 
+A prompt escape from South Ken, enabled by some great preparation thanks to
+Tanguy and others, was sabotaged by a rather circuitous Google-enabled route
+via Hammersmith to the M4. We were also in a minibus with a disabled sound
+system, which also had the classic knackered Transit character of not wanting
+to get into first gear. 
 
 The weather was mild, the troops keen, and Tesco deliveries converging on the NPC. Things bodded well for a great week of caving. 
 
@@ -41,20 +45,23 @@ permission, and then clambered up the steep slope. We had a GPS, so checked
 that it had the gate, and then wandered over to the big pile of stones, and up
 the dry valley to the obvious entrance at the end of the stream sink. 
 
-Going was slow; but that was really fine. It gets almost immediately awkward,
-very much like Brown Hill. But it's only really the first ten metres or so
-before you drop into the flat out stream, which is tight. This is on-your-side,
-hip dragging along the floor, thrusting the bag in front of you. 
+Going was slow in the cave; but that was really fine. It gets almost
+immediately awkward, very much like Brown Hill. But it's only really the first
+ten metres or so before you drop into the flat out stream, which is tight. This
+is on-your-side, hip dragging along the floor, thrusting the bag in front of
+you. 
 
 The stream is quite low (I couldn't hand-and-knees for much) but it is broad
-enough to be able to roll the tackle sacks in front of you. Eventually it turns
-into a rift, where climbing up for as long as possible is great. 
+enough to be able to roll the tackle sacks in front of you. Eventually this
+develops into a rift, where climbing up + staying high for as long as possible
+seemed to be the most pleasant route. 
 
-The first pitch is a very tight rift, two P-bolts. There's then the 'tortorous'
-rift. Again, go high where you can. 
+The first pitch is a very tight rift, two P-bolts (L-hang), which then opens
+out almost immediately. There's then the 'tortorous' rift. Again, go high where
+you can. 
 
-There is then a pitch series; essentially continuous (all four pitches). It
-starts with, again, a faffy start as there's little space. Traverse around
+Then the pitch series; essentially continuous (all four pitches). It
+starts with, again, a faffy takeoff as there's little space. Traverse around
 the 'eyehole' and then across and down a nice chamber, a bit reminiscent of
 Notts I. 
 The final pitch is a Y-hang on the far wall, about 2 m away from the ledge.
@@ -96,7 +103,7 @@ pitch heads, you had to think quite carefully for how to rig so that it was
 passable on the way back for the less experienced.  
 
 Definitely one to return to, and with great pedagogical benefit for members at
-very different experience levels. But I'd definitely recommend an experienced
+very different experience levels. But I'd recommend going with an experienced
 rigger to oversee, as it would be very easy to self-inflict an epic by poor
 rigging (too tight to pass, or in the water).
 
