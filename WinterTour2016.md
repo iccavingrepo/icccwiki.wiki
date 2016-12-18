@@ -110,6 +110,23 @@ rigging (too tight to pass, or in the water).
 ### Aquamole - Ben Salmon, Larry, Tanguy
 ### Swinstow (not to Simpsons): Rhys, James Wilson (Jimmy Dubz), Will Scott.
 ### Simpsons (not to Swinstow): Jack, Alex.
+
+
+TL;DR - Take Swinsto Great Aven, or a very long rope for Silt Pot if you're planning to do the exchange.
+
+Simpsons, Simpsons. The memories. Two years ago, when we decided to go in during torrential rain. The streamway was high when we went in, and it got higher as we crawled back out, the five steps in an impossible torrent. When we emerged, the beck had burst its banks. Or a year ago, when Fiona and I bonded over a terrible, terrible journey out. So when the possibility of a Swinsto-Simpsons exchange came up this year, I jumped at the chance.
+
+We had loads of leaders so split up into tiny groups - just two of us going down Simpsons. The problem was that we had three tackle sacks between the two of us, and this quickly got grim. I rigged the five steps, and Alex took over, competently rigging the traverse over the Pit and then down Chandelier. The short 10 m pitches whizzed passed, but the CNCC rigging guide is full of lies, with very few backup bolts available.
+
+I took over rigging just before the duck, which wasn't as bad as I remembered it, though we were very happy we wouldn't have to do it on the return. We'd packed for Silt Pot, and arrived in short order. I couldn't make the rigging work through the insanely tight rift - I inserted myself sideways at several heights and failed at all of them. Instead, I spotted the in situ tat and ascended to find another way down. I ran out of the rope a good 5 m from the bottom, and as I got back to the top Alex pointed out I had packed a 23 m rather than a 30 m rope. That makes sense!
+
+So, we'd failed. We couldn't make the exchange. But we could yell abuse at the others, who showed up far below just as we decided to turn around. Back, back up, the tight squeeze, the duck, the fistful of maillons I'd thoughtfully left for the other group. Not actually that bad, until after the traverse over the pit when I offered Alex a terrible bargain which ended up with me carrying out two full rope bags.
+
+The Five Steps are really quite tough with that much hanging off your harness. I had to tackle them pretty much as five rebelays, but as I hadn't rigged it for that it was very twatty. The streamway crawl was slow and arduous, and I stopped frequently to punch the wall and grunt. As I got out I collapsed onto my back, Cassiopeia twinkly above me as my vision spun.
+
+Alex took down two rope bags, and we were back first at the minibus. Home for delicious soup and garlic bread!
+####Jack Hare
+
 ### Jingling - Dave Wilson, Perry, Arun
 
 ## Sunday
@@ -123,6 +140,8 @@ Out Centipede: Tanguy, Ben, Larry, Gwan, Pete
 Out Dome: Dave, Diss, Jack, Will
 Out Monastery: Jarv, James
 Out Boxhead: Rhys, Perry, Alex
+
+Jarv writes: (Centipede -> Bottom -> Monastery) 
 
 Ah, Lost Johns'! I rigged down centipede as fast as I could, Pete, Arun and
 Perry feeding me bags of rope from behind. Rigging Lost John's kind of feels
@@ -191,3 +210,29 @@ Boxhead crew came back. Quite apart from the fact we actually ran out of
 maillons; the twelve full rope bags that I helped unload from the minibus when
 back at Greenclose really brought home the amount of cave which we had
 simultaneous rigged! Every single part of the Lost Johns' CNCC Topol; and Boxhead!
+
+#### Jarv
+
+Jack Writes: (Monastery -> Battleaxe -> Dome)
+
+Lost Johns'! The spiritual home of the ICCC, when we're not at the NPC. And what a trip it was - a four way exchange with the three routes in Lost Johns' and some doggers we found from Boxhead.
+
+There was a surprising lack of enthusiasm for rigging Monastery, which suited me fine. Two years ago I'd rigged it as one of my first rigging trips, and it still made me shiver. The roar of the water, the terrifying traverses and the dark, somber rock all contributed to its image as a place of fear and danger in my mind. But we have to face our demons, and so, with a crack team of Will and Diss we plunged into Lost Johns'.
+
+Things started poorly - I confidently pointed out the wrong way up to Centipede and Dome to them, only to meet the others teams deeper into the cave climbing up into the New Roof Traverse. I looked at the downclimb - it was sketchy and very wet, and decided that this could not be the way on. I followed the other teams up, and went to get info from Peter Hambly and Jarv, but they agreed that we just needed to go down into the streamway. Back at the streamway I took another look - it wasn't so bad after all, a cascade with a miniature rock bridge at the bottom. Plunging down the streamway we came to another ferocious looking drop, and here I went high and we traversed almost in the roof (The Old Roof Traverse) to the fossil passage on the far side. Down Hampstead Heath, a short 10 m pitch and then to the streamway again.
+
+Here I made a big mistake. On the rigging guide there is a 10 m rope that's top be rigged of naturals for a traverse line. I didn't bring  the rope, and so made my group do that first 10 m with no protection. It was sketchy and unpleasant, and not my finest moment. Eventually we reached the proper traverse, which was the crux of all my fears in my memory. This time, it was easy - I whizzed along, smashing out alpine butterflies at a furious rate. The dry oxbow just below is a welcome sight, and from there the big pitch opens out. It's cold at the bottom, but with only three of us we were soon moving again.
+
+Plunging down, Piscine Pitch was easy and then to the final pitch. I rigged as conservatively as I could down the first y-hang, and then down to the broad ledge for the next hang. Last time I was here, I missed the top rebelay bolt, and I did the same this time, having to ascend back up to put the higher, dryer rebelay in. The top rebelay is very close to the first y-hang, but hidden round the wall on the right, looking down cave. This rebelay in, I went down the second and then descended to the bottom.
+
+I just spotted the stopper knot before it hit my braking krab, and I grabbed my hand jammer and slammed it onto the rope. getting the chest jammer on wasn't too hard, and I stopped to get my bearings. I was still seven metres off the ground, with a feeling of deja vu from the failed exchange the day before. I shouted to Diss to climb back up, and started up myself. I had a plan, a cunning plan - the first rebelay was quite slack, so I re-rigged it as a deviation. The extra rope got me within 2 m of the floor, and with the aid of the donkey's dick on the tackle sack I could reach a ledge out of the spray just above the final pool.
+
+The others came down to join me, as did DW, who appeared from the Dome side. Apparently we were rumoured dead, or at least mortally wounded. Diss went out Dome with DW, and Will and I went to meet up with the others at Battleaxe traverse to discuss derigging.
+
+We met Jarv, Larry and James at the bottom of Candle and Shistol. They were very excited that Tanguy had made it through with his motley crew from Boxhead. Intense derigging discussion occurred, with Jarv going out Monastery with James. We waited for Tanguy, who was derigging Battleaxe. Ben, Larry and Tanguy headed out Centipede, and Will and I went to Dome.
+
+Will popped down towards Monastery to derig as I sang the first verse of every Christmas Carol I knew. Fortunately he returned before I started on the dirty verses, and we were quickly on our way. Old obstacles that featured heavily in my mind as difficult for tired novices were easily overcome, and Will even took out two rope bags up the top big pitch. We heard the others on our way out, but they were ahead and we were the last group out of Lost Johns'.
+
+Tanguy and ben went back with Dave to cook a delicious lasagne and we waited for the Boxhead crew. When they arrived they were less than impressed by Tanguy's overselling of two hours of grim, muddy crawls, but happy to be on the surface. An incredible day for ICCC - we worked together very well and achieved quite a complex series of exchanges without derigging on anyone!
+
+####Jack Hare
