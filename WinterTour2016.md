@@ -308,6 +308,60 @@ Conclusion: Death's Head to the streamway is a lovely, not too hard trip. The st
 
 #### Rhys
 
+### Notts: Jarv, Will Scott, James Wilson, Pete H, Larry, Dave W
 
-### Notts: Jarv, Will, Pete H, Larry, Dave W
+Jarv writes: 
+I do love Notts! We fettled the rope, stuffing six tackle sacks of rope was
+taking time, so the minibus headed off earlier, and we went in Dave W and
+Pete's cars. A bag each, Dave led us direct to the entrance, and Will started
+off the rigging. I kept with him until the Central Route / Left hand split, and
+then left Will in Dave's capable hands rigging central, while I shot off with
+James into the Left-hand Route (Twilight), with James hauling the first 'deep'
+bag. 
+
+I really like Twilight, you just sort of drift up and up and up, p-bolt to
+p-bolt. And then a lovely hang down to a profusion of P-bolts, and rebelay into
+the next shaft. I tried to drop it directly, and ran out of rope! Finally
+getting around to consulting the rigging topol in my pocket, I saw I missed the
+swing into a window, so cracked out my jammers. 
+
+We dropped direct into the streamway, with some noise of the Central crew, but
+no lights. So set off with the first bag, and went hunting for the P-bolts.
+This took us quite a while, due to not climbing up to the crazy heights of the
+P-bolt traverse line! 
+
+Rigged out to the 'tri-hang', whereupon Will had caught us up with the
+'Deepest' rope bag. In spite of spending a lot of time fettling with my
+tri-hang in rather restricted (on a lovely double Bowline), when I descended it
+wasn't that great to be honest. Y-hang and a deviation probably more sensible. 
+
+Swung in, clipped off, and Will soon joined with the next rope bag, did the
+rather spider-acrobat like rigging of the last traverse, popped up to the hang
+and then called the boys of summer over. Abseiled into the main shaft, deviated
+to the P-bolt, and found that I had enough left in the 60 m we brought to
+(just!) rig the final pitch as well. Everything down Notts was a lot smaller
+than I remembered; maybe those memories formed as a Fresher made it more epic? 
+
+We all had a little sit in the side passage to the static sump, gawped at the
+foam in the main downstream one, Will plunged to his hip into that deep rift of
+depth. A couple of photos to prove we'd been there, and then a speedily
+consistent exit with myself derigging the lower-stream pitches (and their
+enormous traverses, using my doubled-up jammers on cows-tails), and then James
+doing Central, and Will doing the entrance pitches. 
+
+Four bags between three, so we helped each other out the entrance pitches
+(hauling up the main-chamber pitch worked really well, and then passing up the
+short-climb), and then out for half six. A lovely 6.5 hrs! 
+
+The vis was pretty fantastic, the bright lights of Kirkby-Lonsdale (?)
+twinkling prettily in the distance. 
+
+Back to an empty minibus, a quick Grade II change in the lee of the minibus
+(the drizzle had let up), and then a drive home to find the rice just being put
+on for the dahl.
+
+Lovely little trip!
+
+#### Jarv
+
 ### Little Hull: Tanguy, Zoe, DKP, Natalie, Lydia
