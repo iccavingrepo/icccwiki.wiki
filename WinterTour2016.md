@@ -128,6 +128,7 @@ Alex took down two rope bags, and we were back first at the minibus. Home for de
 ####Jack Hare
 
 ### Jingling - Dave Wilson, Perry, Arun
+I woke up for no apparent reason because after breakfast it was soon decided that I would be learning to rig in jingling under the guidance of DW and curse of Arun. His first trip in a while so wanted to take things easy, that start of a long week for myself so I too was up for a quick trip. We didn’t leave for a considerable amount of time after the minibus at around midday DW, Arun and I all headed of for Jingling. Was a lovely drive over and a short walk to the open entrance series that ended up being a very open cave. You could almost always see some form of natural light. The rigging went well, I knew all the knots and DW taught me some handy techniques for positioning myself while rigging but also how to decide on knot choice and rope length. Everything went well and we were soon headed back out for my first attempt at derigging. Everything went very well. A solid first trip of my first winter tour and has set me up well for the week!  
 ####Perry
 ## Sunday
 ### Lost Johns'
