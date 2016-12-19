@@ -131,15 +131,15 @@ Alex took down two rope bags, and we were back first at the minibus. Home for de
 
 ## Sunday
 ### Lost Johns'
-Down Centipede: Jarv, Pete, Gwan, Perry, Arun
-Down Dome: Rhys, Dave W, Larry, James
-Down Monastery: Jack, Will, Diss
-Down Boxhead: Tanguy, Ben, Alex
+Down Centipede: Jarv, Pete, Gwan, Perry, Arun  
+Down Dome: Rhys, Dave W, Larry, James  
+Down Monastery: Jack, Will, Diss  
+Down Boxhead: Tanguy, Ben, Alex  
 
-Out Centipede: Tanguy, Ben, Larry, Gwan, Pete
-Out Dome: Dave, Diss, Jack, Will
-Out Monastery: Jarv, James
-Out Boxhead: Rhys, Perry, Alex
+Out Centipede: Tanguy, Ben, Larry, Gwan, Pete  
+Out Dome: Dave, Diss, Jack, Will  
+Out Monastery: Jarv, James  
+Out Boxhead: Rhys, Perry, Alex  
 
 ### Jarv writes: (Centipede -> Bottom -> Monastery) 
 
@@ -258,3 +258,12 @@ We chat and he tells me he was stuck in the tube for  bit. To demonstrate how he
 On the surface we wait for Alex and at wander across the fell, past Lost Johns' to find Will Scott and Larry smiling at the fence. All in all a really really really awesome trip!
 
 ####Rhys
+
+##Monday
+
+###Death's Head: Jack, Rhys, Alex and Diss
+
+This morning it was agreed that we'd all do easy trips in preparation 
+
+###Notts: Jarv, Will, Pete H, Larry, Dave W
+###Little Hull: Tanguy, Zoe, DKP, Natalie, Lydia
