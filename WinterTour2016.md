@@ -285,5 +285,7 @@ Upstream, the lake series quickly began. Alex lead the way, whopping excitedly a
 
 On the way out Rhys shot some good photos and we were soon back in the main chamber. The soup was solid, and needed some good licking to get it out of the flask, and Rhys grabbed some nice flash photos in the main chamber. We were out quite quickly and back to the minibus before the Notts crew. A really fun trip, which show how tough the Boxhead to Death's Head traverse would be &mdash; neoprene might be necessary, and probably advanced knowledge of the Boxhead to Lost Johns' route.
 
+####Jack Hare
+
 ###Notts: Jarv, Will, Pete H, Larry, Dave W
 ###Little Hull: Tanguy, Zoe, DKP, Natalie, Lydia
