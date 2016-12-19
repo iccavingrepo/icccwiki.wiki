@@ -6,9 +6,9 @@ A prompt escape from South Ken, enabled by some great preparation thanks to
 Tanguy and others, was sabotaged by a rather circuitous Google-enabled route
 via Hammersmith to the M4. We were also in a minibus with a disabled sound
 system, which also had the classic knackered Transit character of not wanting
-to get into first gear. 
+to get into first gear.
 
-The weather was mild, the troops keen, and Tesco deliveries converging on the NPC. Things bodded well for a great week of caving. 
+The weather was mild, the troops keen, and Tesco deliveries converging on the NPC. Things bodded well for a great week of caving.
 
 #### Jarv
 
@@ -24,7 +24,7 @@ I think someone misheard me. I didn't want to go fogging.
 
 Some ungodly hour of the morning - Tanguy pops his head around the door to the
 Avery, the home of the deep sleeping NPC. Breakfast was ready, and it wasn't
-even nine. 
+even nine.
 
 ### Vespers - Jarv, Dave KP, Rebecca Diss 6.5 hrs
 
@@ -39,38 +39,38 @@ Why not.
 
 Trundling off, finally, at midday. The Kingsdale valley was beautiful, with
 the fog just lifting off Ingleborough, a tiny strip of rock pushing through the
-cloud like the prow of a ship. 
+cloud like the prow of a ship.
 We parked, got changed, fettled, and dropped into Braida Garth to ask
 permission, and then clambered up the steep slope. We had a GPS, so checked
 that it had the gate, and then wandered over to the big pile of stones, and up
-the dry valley to the obvious entrance at the end of the stream sink. 
+the dry valley to the obvious entrance at the end of the stream sink.
 
 Going was slow in the cave; but that was really fine. It gets almost
 immediately awkward, very much like Brown Hill. But it's only really the first
 ten metres or so before you drop into the flat out stream, which is tight. This
 is on-your-side, hip dragging along the floor, thrusting the bag in front of
-you. 
+you.
 
 The stream is quite low (I couldn't hand-and-knees for much) but it is broad
 enough to be able to roll the tackle sacks in front of you. Eventually this
 develops into a rift, where climbing up + staying high for as long as possible
-seemed to be the most pleasant route. 
+seemed to be the most pleasant route.
 
 The first pitch is a very tight rift, two P-bolts (L-hang), which then opens
 out almost immediately. There's then the 'tortorous' rift. Again, go high where
-you can. 
+you can.
 
 Then the pitch series; essentially continuous (all four pitches). It
 starts with, again, a faffy takeoff as there's little space. Traverse around
 the 'eyehole' and then across and down a nice chamber, a bit reminiscent of
-Notts I. 
+Notts I.
 The final pitch is a Y-hang on the far wall, about 2 m away from the ledge.
 It's a bit distressing to rig, particularly as you are backed up to a single
 P-bolt which you are loading as to 'pull it out', and the cement doesn't look
 great, and the rock looks fairly shattered. I chose to take it rather
 tentatively, rather than lunge with my long cows tail, and instead walked off
 the slope backwards with a jammer on the to-be-a traverse line, and rigged the
-Y-hang over my shoulder. 
+Y-hang over my shoulder.
 
 Down in the main fault chamber; it was pretty interesting, but also wet and
 windy. I wandered up the boulder slope. It was well loose. Unfortunately the
@@ -87,11 +87,11 @@ it could be pretty wicked.
 We bounced at 4PM (3 hrs in). A smooth exit; rock steady cruising. Dragging the
 tackle back up the slightly uphill tight rifts was definitely a good bit of
 exercise.  I have stiff shoulders from the thousand or so times that I lifted
-up a sack of wet rope at full extension. 
+up a sack of wet rope at full extension.
 
 Beautiful walk back across a totally quiet fell, with a few stars and enough
 moon somewhere above the clouds to pick out the peaks around. Speedy change and
-zoom home in Dave's car, to walk into the NPC just as soup was being served. 
+zoom home in Dave's car, to walk into the NPC just as soup was being served.
 
 Overall I really enjoyed the trip. Tony Seddon had recommended it as a club
 trip, but a bit better, not too crazy, but with a bit of interest. I quite
@@ -136,18 +136,18 @@ Down Dome: Rhys, Dave W, Larry, James
 Down Monastery: Jack, Will, Diss  
 Down Boxhead: Tanguy, Ben, Alex  
 
-Out Centipede: Tanguy, Ben, Larry, Gwan, Pete  
+Out Centipede: Tanguy, Ben, Larry, Gwan, Pete , Arun
 Out Dome: Dave, Diss, Jack, Will  
 Out Monastery: Jarv, James  
 Out Boxhead: Rhys, Perry, Alex  
 
-### Jarv writes: (Centipede -> Bottom -> Monastery) 
+### Jarv writes: (Centipede -> Bottom -> Monastery)
 
 Ah, Lost Johns'! I rigged down centipede as fast as I could, Pete, Arun and
 Perry feeding me bags of rope from behind. Rigging Lost Johns' kind of feels
 like you're stuck on repeat; tying yet another bowline-on-the-bite. I shouted
 up Dome Junction, but no reply. On to rig Candle. It was so dry there was
-barely a trickle going down the cascade. 
+barely a trickle going down the cascade.
 
 At Valhalla, Pete H. passed over the fat 70 m, and I stepped off into the
 Battle Axe. It's really quite arduous to rig - 15 maillons later I was pretty
@@ -161,18 +161,18 @@ couple Perry found stashed amongst his SRT kit), we switched to krabs. At the
 bottom of the final, a strange subset of the various groups had assembled; but
 with no sign of Jack's Monastery team. We decided to explore the master system
 upstream, and shouted down the various side passages for Tanguy 'not intending
-to do an exchange' Racine. Such japes! He obvious wasn't here. 
+to do an exchange' Racine. Such japes! He obvious wasn't here.
 
 Then, just as the way got a bit more stoopy, we heard voices! Tanguy was here!
 Ridiculous. We conferred, and decided that, hey, may as well attempt an
 exchange since everyone was here! Alex was quietly (as always) confident of the
 navigation, and so we swapped a Rhys and a Perry for a Tanguy and a Ben. We
-then turned and made good our exit. 
+then turned and made good our exit.
 
 Jack was waiting at the bottom of Shistol, so we discussed the derigeour
 situation, eventually deciding that James Wilson and I would head out first,
 via Monastery with no extra tackle, and they would collectively sort out Dome
-and Centipede. 
+and Centipede.
 
 This was a really nice trip. I forgot most of the Monastery route, and how nice
 a bit of cave it is. It's definitely an extra level of difficulty beyond Dome
@@ -183,7 +183,7 @@ it. And evidently the ropes did not match up very well with the cave! Some
 rather experimental conversion of rebelays-into-deviations and finishing of the
 final pitch with the tackle sack lanlard (turned out the '50 m' rope was
 actually '40.5 m' when measured by Dave Wilson later!). Jack had also run out
-of maillons; and there were a could half-dozen krab belays. 
+of maillons; and there were a could half-dozen krab belays.
 
 Monastery itself is a very fine shaft, a massive bore hole taking a fair stream
 even in these almost-drought conditions. It was lit up beautifully as James got
@@ -194,12 +194,12 @@ for a three belay thread traverse had been forgotten. There was a perfectly
 good set of ledges to walk on, but the 40 m drop behind was rather sobering!
 After very carefully packing up all the rope, tidying up my harness and dangly
 bits, thinking calm thoughts, I unattached my cows tails and carefully stepped
-my way to safety. 
+my way to safety.
 
 We surfaced to lights in the entrance doline - Tanguy! They had just come
 out Centipede with four bags between three, so we took the excess for the walk
 up the road. Jack was back five minutes later, having derigged Dome - perfect
-timing! 
+timing!
 
 Really nice trip; I think about six hours again, but I essentially had
 something to do all the time, and was never waiting for more than twenty
@@ -239,21 +239,21 @@ Tanguy and ben went back with Dave to cook a delicious lasagne and we waited for
 
 ### Rhys writes: (Dome -> Battleaxe -> Boxhead)
 
-It all started as a fairly normal Lost Johns' trip. We split into three teams. Crack centipede to Valhalla, Mental Monastery and deranged Dome. It started well. Larry, in my Dome team, had a broken helmet. Luckily we had 3 spares. In cave we found team mental hovering around the drop into Dome, having been sketched out by a climb down into the stream way and desperately hoping that the way on was in the roof traverse. 
+It all started as a fairly normal Lost Johns' trip. We split into three teams. Crack centipede to Valhalla, Mental Monastery and deranged Dome. It started well. Larry, in my Dome team, had a broken helmet. Luckily we had 3 spares. In cave we found team mental hovering around the drop into Dome, having been sketched out by a climb down into the stream way and desperately hoping that the way on was in the roof traverse.
 
-Down, down, down. No problems. Followed by Jimmy Dubz (pretty pro at this point), Larry (suprisingly pro for a second caving trip), and DW (so pro it's ridiculous). At the split for Monastery, DW took the ropes to find team mental. I continued with J Dubz and L dog. We soon caught up with the back half of Centi-halla. Our groups merged and split and we ended up the Jarv, Perry, J Dubz, Larry and me at the bottom of Valhalla. I didn't even notice any rigging, Jarv was well ahead. I finally caught up at the final drop into the streamway that immediately joins the master cave. 
+Down, down, down. No problems. Followed by Jimmy Dubz (pretty pro at this point), Larry (suprisingly pro for a second caving trip), and DW (so pro it's ridiculous). At the split for Monastery, DW took the ropes to find team mental. I continued with J Dubz and L dog. We soon caught up with the back half of Centi-halla. Our groups merged and split and we ended up the Jarv, Perry, J Dubz, Larry and me at the bottom of Valhalla. I didn't even notice any rigging, Jarv was well ahead. I finally caught up at the final drop into the streamway that immediately joins the master cave.
 
 We headed a short way up stream. Eventually the passage lowers. I declared that it looked grim and that I wouldnt do it. Then myserious echoey voices. They must be coming from down stream? Who is it? No, it's coming from upstream. Oh, Tanguy. Team Boxhead Baguette had found the way into the master cave. We all met up, merged (as is tradition) and a group of me, Perry, and Alec (who knew the way) emerged as those who would be heading out Boxhead. I was very pleased to be doing such a  novel exchange. Ben and Tanguy (swapped into exiting via Lost Johns') were pleased for reasons that would become clear.
 
 Perry and I followed Alex. A muddy climb up into a dry passage and then up some perfectly fine in-situ tat into a well decorated fossil passage soon detoriated into a crawl. This crawl would go on for two hours. There were climbs up and slides down. Big hempen fixed ropes, smaller, tattier knotted handlines. Big holes in the floor. It had everything. Notable moments include a very tight clinmb up that Perry got stuck in for a while, the climb immediately following that Perry fell down once before completing. The four ways chamber was very memorable. Alex introduced it by pointing out the leads to us in order of descending grimness. Apparently we'd come out of the least grim and were heading into the third least grim. This was a head down slide into a flat out crawl full of water. I dread to think what the grimmest lead was. Perry erupted into a fit of mad giggles as a mental coping mechanism. I found it quite nice. My new PVC kept the water out for a few seconds so my dunking was quite gradual.
 
-Further and more crawling (there was very little that wasn't crawling). At times Alex would hesitate at a junction before declaring that the way on was always the grimmest way. This method only failed once where we arrived at a very expediton styley rope leading down into a rift that Alex didn't remember. A section reminiscent of the T-shaped passage followed, its difficulty mostly begetting from the slick mud covering every surface. We paused for a breath in a small chamber. We'd been crawling and climbing in this "connection" for nearly two hours. I asked Alex the question I had been dying to ask for much longer. How much further is Boxhead? He said half an hour. What beautiful expectation management. A short further crawl and a final flat out secton brought us to the Kendal Flyover.We were well pleased with ourselves.
+Further and more crawling (there was very little that wasn't crawling). At times Alex would hesitate at a junction before declaring that the way on was always the grimmest way. This method only failed once where we arrived at a very expedition styley rope leading down into a rift that Alex didn't remember. A section reminiscent of the T-shaped passage followed, its difficulty mostly begetting from the slick mud covering every surface. We paused for a breath in a small chamber. We'd been crawling and climbing in this "connection" for nearly two hours. I asked Alex the question I had been dying to ask for much longer. How much further is Boxhead? He said half an hour. What beautiful expectation management. A short further crawl and a final flat out section brought us to the Kendal Flyover. We were well pleased with ourselves.
 
-Alex asked to derig as he needed to piss and didn't want to do it whilst we were all perched on the small ledge. Perry went up first and I followed. All was well up the first two pitches (both ~40m) and Tanguy had helpfully avoided some of the rebelays that would otherwise have slowed us down. The final pitch is another ~40m hang from a loose boulder slope to the plastic tube that penetrates the surface. Perry was most of the way up by the time I got there and I realised that he hadn't taken a bag. I didn't think it was worth calling him back. Me and Alex would have two each it would seem. I waited for him to derig. Perry shouted things at me that sounded like "I. AM. STUCK." but the water made it very hard to parse. I tried shouting back and we had a very confusing conversation until Perry shouted "OKAY" a few times and I deciced that meant he was okay. Eventually an echoey voice from below calls up "COME. BACK.   .    . BRING.  A. Bag.". I shout back to confirm and then shout up the Perry "WE. WILL. BE. A. WHILE".
+Alex asked to derig as he needed to piss and didn't want to do it whilst we were all perched on the small ledge. Perry went up first and I followed. All was well up the first two pitches (both ~40m) and Tanguy had helpfully avoided some of the rebelays that would otherwise have slowed us down. The final pitch is another ~40m hang from a loose boulder slope to the plastic tube that penetrates the surface. Perry was most of the way up by the time I got there and I realised that he hadn't taken a bag. I didn't think it was worth calling him back. Me and Alex would have two each it would seem. I waited for him to derig. Perry shouted things at me that sounded like "I. AM. STUCK." but the water made it very hard to parse. I tried shouting back and we had a very confusing conversation until Perry shouted "OKAY" a few times and I decided that meant he was okay. Eventually an echoey voice from below calls up "COME. BACK.   .    . BRING.  A. Bag.". I shout back to confirm and then shout up the Perry "WE. WILL. BE. A. WHILE".
 
-I bounce down. Turns out that the half empty bag of rope we've been carrying from the very bottom is for the third rope of Boxhead (WTF Tanguy). I pick up a full back and climb back up. Wait for Alex. He gets stuck for a while trying to derig a big, larks footed deviation. It's pulled incredibly tight and there are no hand holds, foot holds. I eventually convince him to cut the sling, hoping that will allow him to recover the sling. It doesn't. Alex swings away, the still tight sling attached to p-bolt, its other half cut in two. If we can't have that sling then no one can use it. Alex arrives at last and I help him haul rope up the pitch. Taking a bag of rope and a small bag of Tanguys piss, I climb up to a potentially stranded Perry. However as I near the plastic tube it becomes clear the Perry is out and one the surface,
+I bounce down. Turns out that the half empty bag of rope we've been carrying from the very bottom is for the third rope of Boxhead (WTF Tanguy). I pick up a full back and climb back up. Wait for Alex. He gets stuck for a while trying to derig a big, larks footed deviation. It's pulled incredibly tight and there are no hand holds, foot holds. I eventually convince him to cut the sling, hoping that will allow him to recover the sling. It doesn't. Alex swings away, the still tight sling attached to p-bolt, its other half cut in two. If we can't have that sling then no one can use it. Alex arrives at last and I help him haul rope up the pitch. Taking a bag of rope and a small bag of Tanguy's piss, I climb up to a potentially stranded Perry. However as I near the plastic tube it becomes clear the Perry is out and one the surface,
 
-We chat and he tells me he was stuck in the tube for  bit. To demonstrate how he tells me to face him and prussick up the tube. Because of our deep bond, I trust Perry and do so. Reaching the final Y-hang, which is half a metre from the top of the tube I realise what Perry was talking about. There's no way to climb out of the perfectly smooth tube. The rope is just attached to the side of the tube, and doesn't lead to the surface. After a forgivingly short period of time, Perry tells me to turn around and a series of steps cut into the tube becomes apparent. It seems he was in the tub for 20 minutes (whilst me and Alex were fucking around with bags and deviations) before he realised there were these footholds. 
+We chat and he tells me he was stuck in the tube for  bit. To demonstrate how he tells me to face him and prussik up the tube. Because of our deep bond, I trust Perry and do so. Reaching the final Y-hang, which is half a metre from the top of the tube I realise what Perry was talking about. There's no way to climb out of the perfectly smooth tube. The rope is just attached to the side of the tube, and doesn't lead to the surface. After a forgivingly short period of time, Perry tells me to turn around and a series of steps cut into the tube becomes apparent. It seems he was in the tub for 20 minutes (whilst me and Alex were fucking around with bags and deviations) before he realised there were these footholds.
 
 On the surface we wait for Alex and at wander across the fell, past Lost Johns' to find Will Scott and Larry smiling at the fence. All in all a really really really awesome trip!
 
@@ -263,7 +263,27 @@ On the surface we wait for Alex and at wander across the fell, past Lost Johns' 
 
 ###Death's Head: Jack, Rhys, Alex and Diss
 
-This morning it was agreed that we'd all do easy trips in preparation 
+This morning it was agreed that we'd all do easy trips in preparation for Gaping Gill the next day. So how the hell did we end up deciding to Death's Head, trying to make it through neck deep water to Lost Johns'? Well, it certainly helped me chill out, but I'm getting ahead of myself...
+
+We set off from the car park, striding confidently west along the wall down to a dry valley. There are two fenced off shakeholes to the right (north) &mdash; Death's Head is the nearest to the wall. The first anchor is a sturdy looking fence post, which Rhys zipped down to a big tree. I followed soon after with the next rope bag, and replaced the standard club sling with a bigger sling &mdash; the standard club sling was very tight around the tree, so with a krab in it was effectively loaded at three points. This is frustrating &mdash; take a longer sling!
+
+Rhys pointed out that rigging such a big shaft in the daylight is quite intimidating. I hadn't noticed this before he said it, and immediately had to sit down and sing to myself for a bit until I calmed down. There are a few short rebelays, and then a long drop with a deviation off in situ tat to a loose boulder floor. I caught up with Rhys and he rigged down a short pitch to the main chamber. I followed, confident that Diss was just behind me.
+
+The main chamber is pretty impressive. You land on a loose boulder slope, and stumble down. On the right is the dig that leads to the Leck Fell Master cave, on the left is water coming in from an aven - possibly from the next shakehole from the wall? Next to the bottom of the pitch is a horrific muddy dig with thick, unpleasant mud which goes nowhere. Highly recommended if you have nothing else to do.
+
+We looked at the dig down to the Leck Fell Master Cave, which was mental. The scaffold bars are about 1 m apart, and so rather terrifying for free climbing. There are nice big bolts above, presumably used for hauling up rocks and down scaffold bars, but we lacked a rope to go down anyway. After a while, it dawned on us that we hadn't seen Diss for a while.
+
+I went up the long drop with the deviation so I could have a proper chat. She'd been there for about thirty minutes, with a variety of problems related to the difficult rigging. Alex went up to rig a separate rope down, so that he could descend and help her, but after having a chat with Diss she decided it was best to go up and wait in the minibus &mdash; nothing about the cave below sounded attractive! Alex went out with her and then joined Rhys and I in the cave. A bit of lumpy soup later and Rhys set off rigging down the terrifying scaffolding.
+
+At the bottom is a slightly nasty crawl which quickly ends, followed by a free climb with a handline rigged off a stal. The in situ tat is rather shit cos it ends far from the ground but a 10 m handline is easy to rig. At the bottom the obvious way on degenerates into a flat out crawl in muddy water &mdash; fortunately the correct way on is back underneath to the right, down a short scaffolding supported climb that needs no handline.
+
+This must have been the pay off for the original diggers &mdash; a beautiful Yorkshire streamway with lovely scalloping and a reasonable flow at the bottom. After a few winding turns it degenerates into a short crawl to a pitch head that overlooks the Leck Fell Master Cave. The in situ rope seemed good enough, so we popped down to have a look around. First we went down stream - it got a bit deep with a silty floor, but it's a lovely wide streamway that obviously floods right to the roof in wet weather &mdash; there is organic debris wrapped around stalactites 3 m above the floor!
+
+The sump is grim and foamy, as you'd expect, so we headed back upstream, taking a few photos and pausing by the inlet from Death's head for a hydrological experiment &mdash; in dry conditions, a size 8 welly fills in eight mississippis. If you see more water than this, be prepared to get wet!
+
+Upstream, the lake series quickly began. Alex lead the way, whopping excitedly as he sunk first groin, then nippled deep. I followed, sticking to the edges to try and stay a bit higher, and Rhys followed, making high pitched squeals that sounded suspiciously like the mating calls of some small, red-arsed primate. After a few twists and turns we came to an excellent obstacle - almost neck deep water with a low ceiling so that you had to tilt your head on the side to get through. If this is the streamway in dry conditions then it must be quite entertaining when it's rained! Rhys grabbed a few photos and we bailed before verifying the connection with Lost Johns'.
+
+On the way out Rhys shot some good photos and we were soon back in the main chamber. The soup was solid, and needed some good licking to get it out of the flask, and Rhys grabbed some nice flash photos in the main chamber. We were out quite quickly and back to the minibus before the Notts crew. A really fun trip, which show how tough the Boxhead to Death's Head traverse would be &mdash; neoprene might be necessary, and probably advanced knowledge of the Boxhead to Lost Johns' route.
 
 ###Notts: Jarv, Will, Pete H, Larry, Dave W
 ###Little Hull: Tanguy, Zoe, DKP, Natalie, Lydia
