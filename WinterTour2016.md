@@ -14,11 +14,11 @@ The weather was mild, the troops keen, and Tesco deliveries converging on the NP
 
 My phone buzzed and I looked down at it. Jarv has started writing a trip report! How exciting I thought, reading it out loud for the benefit of everyone. Not wanting to miss out on the fun I started writing as well, and this is the result.
 
-####Jack
+#### Jack
 
 I think someone misheard me. I didn't want to go fogging.
 
-####Rhys
+#### Rhys
 
 ## Saturday
 
@@ -125,11 +125,13 @@ So, we'd failed. We couldn't make the exchange. But we could yell abuse at the o
 The Five Steps are really quite tough with that much hanging off your harness. I had to tackle them pretty much as five rebelays, but as I hadn't rigged it for that it was very twatty. The streamway crawl was slow and arduous, and I stopped frequently to punch the wall and grunt. As I got out I collapsed onto my back, Cassiopeia twinkly above me as my vision spun.
 
 Alex took down two rope bags, and we were back first at the minibus. Home for delicious soup and garlic bread!
-####Jack Hare
+#### Jack Hare
 
 ### Jingling - Dave Wilson, Perry, Arun
-I woke up for no apparent reason because I didn't end up leaving to cave for quite some considerable amount of time. After breakfast it was soon decided that I would be learning to rig in jingling under the guidance of DW and curse of Arun. Arun's first trip in a while so he wanted to take things easy, and a start of a long week for myself so I too was up for a quick trip. We left around midday; DW, Arun and I all headed of for Jingling. Was a lovely drive over and a short walk to the open entrance series that ended up being a very open cave. You could almost always see some form of natural light. The rigging went well, I knew the knots well enough and DW taught me some handy techniques for positioning myself while rigging but also how to decide on knot choice and rope length. Everything went well and we were soon headed back out for my first attempt at derigging. A solid first trip of my first winter tour and has set me up well for the week!  
-####Perry
+I woke up for no apparent reason because I didn't end up leaving to cave for quite some considerable amount of time. After breakfast it was soon decided that I would be learning to rig in jingling under the guidance of DW and curse of Arun. Arun's first trip in a while so he wanted to take things easy, and a start of a long week for myself so I too was up for a quick trip. We left around midday; DW, Arun and I all headed of for Jingling. Was a lovely drive over and a short walk to the open entrance series that ended up being a very open cave. You could almost always see some form of natural light. The rigging went well, I knew the knots well enough and DW taught me some handy techniques for positioning myself while rigging but also how to decide on knot choice and rope length. Everything went well and we were soon headed back out for my first attempt at derigging. A solid first trip of my first winter tour and has set me up well for the week!
+
+#### Perry
+
 ## Sunday
 ### Lost Johns'
 Down Centipede: Jarv, Pete, Gwan, Perry, Arun  
@@ -236,7 +238,7 @@ Will popped down towards Monastery to derig as I sang the first verse of every C
 
 Tanguy and ben went back with Dave to cook a delicious lasagne and we waited for the Boxhead crew. When they arrived they were less than impressed by Tanguy's overselling of two hours of grim, muddy crawls, but happy to be on the surface. An incredible day for ICCC - we worked together very well and achieved quite a complex series of exchanges without derigging on anyone!
 
-####Jack Hare
+#### Jack Hare
 
 ### Rhys writes: (Dome -> Battleaxe -> Boxhead)
 
@@ -258,11 +260,11 @@ We chat and he tells me he was stuck in the tube for  bit. To demonstrate how he
 
 On the surface we wait for Alex and at wander across the fell, past Lost Johns' to find Will Scott and Larry smiling at the fence. All in all a really really really awesome trip!
 
-####Rhys
+#### Rhys
 
-##Monday
+## Monday
 
-###Death's Head: Jack, Rhys, Alex and Diss
+### Death's Head: Jack, Rhys, Alex and Diss
 
 This morning it was agreed that we'd all do easy trips in preparation for Gaping Gill the next day. So how the hell did we end up deciding to Death's Head, trying to make it through neck deep water to Lost Johns'? Well, it certainly helped me chill out, but I'm getting ahead of myself...
 
@@ -286,7 +288,26 @@ Upstream, the lake series quickly began. Alex lead the way, whopping excitedly a
 
 On the way out Rhys shot some good photos and we were soon back in the main chamber. The soup was solid, and needed some good licking to get it out of the flask, and Rhys grabbed some nice flash photos in the main chamber. We were out quite quickly and back to the minibus before the Notts crew. A really fun trip, which show how tough the Boxhead to Death's Head traverse would be &mdash; neoprene might be necessary, and probably advanced knowledge of the Boxhead to Lost Johns' route.
 
-####Jack Hare
+#### Jack Hare
 
-###Notts: Jarv, Will, Pete H, Larry, Dave W
-###Little Hull: Tanguy, Zoe, DKP, Natalie, Lydia
+Inspired by mine, Alex's and Perry's traversal of Leck Fell yesterday I was keen to see more of the Leck Fell System. Alex and I had pored over a few maps in the evening and decided that Death's Head looked good. Not too hard and with a supposed connection to Lost Johns' and Boxhead on the correct side of the sumps in the master stream. 
+
+A relaxed start to the day saw a cheeky visit to Inglethief. Jack picked up some new wellies. I felt up some neofleece undersuits. We dropped off a collection of retrobates who wanted to spend the day buying milk from Ingleton and walking back to the NPC. Perverts. Fours of us continued in the bus to Leck Fell. Me, Alex, Jack and Diss arrived to find the rest of ICCC already there and changed, having been given a lift by DW and Pete. 
+
+We got changed and wandered across the fell, in the opposite direction to normal. Death's Head is a fairly obvious shakehole in a fenced off enclosure (see the [cave page](/rcc/caving/caves/Death's%20Head%20Hole.html) for more deets). I was tasked with rigging down. The first belay is a fence post and from there you are in quite an exposed position straight away. I choose to believe the farmers on Leck are aware of what their posts are used for and dig them suitable foundations. Then a tree belay to get you over the edge properly and into the big shaft. I had to wait a while for Jack to bring me the second bag of rope that I remembered I'd need. A y-hang and dev off in-situ tat gets you to a pile of loose boulders. A small traverse and then final little hang gets you to the traditional bottom of Death's Head.
+
+I ended up here for a long time. Diss had some difficulties near the top of the shaft. Jack went up to check on her and some time later he was back. Diss decided to exit, not really feeling the trip. Alex dropped down and we contemplated the dig. A 10m deep square shaft descends into the rubble at the side of the chamber. It's wood and corrugated metal walls bulging against the pipes. Contrary to the Eurospeleo/CNCC description there are p-bolts. Despite there unknown provinence I rigged down. 
+
+A crawl, a climb down (see [cave page](/rcc/caving/caves/Death's%20Head%20Hole.html) for deets) and a wander a long a small streamway. A final little pitch drops into the master cave. This is also p-bolted. We had rope and maillons (and hangers) but the in-situ tat looked good enough for the 4m drop so down we went, ditching our last rope bag. 
+
+In the streamway we stomped down stream until the roof lowered and we decided we were at the sump. Ducking down the passage did continue for a while with some air space but we were unwilling to do it. There is a sump down there somewhere. Back upstream I took some photos and we passed Death's Head inlet and continued. We very quickly got into the deep "lake". Hysterical squeeling and screeching followed as we plunged forward into the icy water. At some point the air space was barely enough for a head. Eventually our courage ran out and we decided to turn round. We think looking at the survey later that we weren't that far from the end of the "lake" and thereafter easy walking to Lost Johns. I took more photos on the way out.
+
+Jack derigged. We got out in the final wisps of light.
+
+Conclusion: Death's Head to the streamway is a lovely, not too hard trip. The streamay really makes it worthwhile. Death's Head to Boxhead is definitely an epic trip to be done in the future.
+
+#### Rhys
+
+
+### Notts: Jarv, Will, Pete H, Larry, Dave W
+### Little Hull: Tanguy, Zoe, DKP, Natalie, Lydia
