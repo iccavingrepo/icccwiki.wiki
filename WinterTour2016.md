@@ -1,4 +1,5 @@
 Path: Tours
+Title: Winter Tour 2016
 
 ## Friday
 
@@ -365,3 +366,27 @@ Lovely little trip!
 #### Jarv
 
 ### Little Hull: Tanguy, Zoe, DKP, Natalie, Lydia
+
+## Tuesday
+
+### In Marilyn: Jack, Will, Alex
+
+### In Bar: Rhys, Diss, Larry
+
+### In Stream: Ben, Perry, Dubz
+
+### Out Marilyn: Ben, Perry, Will, Dubz
+
+### Out Bar: Alex, Larry, Diss
+
+### Out Stream: Rhys, Jack
+
+In the morning I was not feeling the walk up to Ghaping Ghyll. Over the course of the morning various novel entrances were suggested (Henselers? Car?) and a big laminated survey pored over. We gradually culled our list and settled on Marilyn as our novel new entrance, Stream as something exciting to rig and the old classic Bar.
+
+I asked to rig Bar, feeling like a sightly easy day. I was also keen to try to take some decent photos in the main chamber and to that end Jack brought his flash as well. We had a vague plan that us Bar cavers would try and go up to where Marilyn drops in, locate that group, then the joined groups would wander down to Stream to find the Streamers (or meet in the main chamber).
+
+The walk up was fairly pleasant, cool enough that I didn't need to strip excessively on the way. The farmer was about and confirmed that we should head up the way he told us to last time, to the West of the woods. At Bar we hid the key and everyone else dispersed. I started rigging. Larry began by having his helmet not working. As I rigged I walked him through wiggling various contacts and wires. It started working and down I went.
+
+We got down to the bottom. I nipped off to rig the traverse round Flood whilst Diss descended. We then headed into the other aven chamber. On the left wall at the lowest point of the chamber is a disgusting muddy crawl. This is very definitely not the correct way to Hensler's Master cave and thereafter Marilyn. It is very definitely grim as balls. Slightly higher up the passage and again on the left is a smooth, well polished crack in the wall that leads immediately to a flat out cobbly crawl. This eventually increases to hands and knees as you pop out into a small stream. Supposedly the way throught to the master cave is somewhere in here but I found it a bit  labyrinthian and after forcing myself into three or four muddy tubes and wet bedding plains I bailed. Diss and Larry had followed me in and also did not seem like they were having a great time.
+
+Back near Bar we sat, ate chocolate, drank water and contemplated our poor life decisions. Slightly reinvigorated we began on the usual route past Flood and into the, by comparison, very pleasant crawls. Diss and Larry both had a go following the draught. TBC 
