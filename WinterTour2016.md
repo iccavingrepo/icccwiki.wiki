@@ -447,6 +447,6 @@ Stream is pretty tough stuff, and I was immediately impressed that Ben had manag
 
 I confidently lead us SE using a compass, based on a half remembered google earth image from the morning, but after a while (and a deep bog where I almost lost a welly) Rhys decided to check the wanky GPS Ben had lent to us, and we corrected to go more East. Soon we were at Bar Pot, and we took the paper heart and the keys from the box. Diss responded to an ey-oh, so we powered down the hill, collected by DKP and whisked back to the hut for tea, medals and an extremely delicious Christmas dinner cooked by Tanguy, DW, Jarv and many others.
 
-I really enjoyed doing two new entrances on the same trip &mdash; it made me appreciate the huge scale of the Gaping Ghyll system, and also makes me more useful on future trips. Marilyn is a bit tough, but not that much worse than Flood and probably comparable to Stream, and a worth addition to the Gaping Ghyll oeuvre.
+I really enjoyed doing two new entrances on the same trip &mdash; it made me appreciate the huge scale of the Gaping Ghyll system, and also makes me more useful on future trips. Marilyn is a bit tough, but not that much worse than Flood and probably comparable to Stream, and a worthy addition to the Gaping Ghyll oeuvre.
 
 #### Jack Hare
