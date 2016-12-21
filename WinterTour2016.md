@@ -263,7 +263,7 @@ On the surface we wait for Alex and at wander across the fell, past Lost Johns' 
 
 #### Rhys
 
-### (Centipede -> Battleaxe -> Boxhead)
+### Perry writes (Centipede -> Battleaxe -> Boxhead)
 Ahh, Sunday! Off for a nice bimble down Lost John’s ? I don’t mind if I do. I’d be following Jarvist down centipede with Peter, Guan and Arun. It was smooth sailing all the way down until some more interesting rigging at battleaxe seemed to leave us waiting for Jarv to clear the way ahead whilst we sat somewhere stable. Eventually it was time to move on and by this time we had been joined by Rhys, DW, Larry and Jimmy Dubz. It was decided half way along battleaxe that not everyone should do this if we are to not spend an age getting back out, so I shouted back some words of discouragement and managed to scare off all but the most foolish cavers.
 
 Soon enough We had made it all the way down Valhalla and were bimbling about in the streamway. We being, Jarvist, Rhys, Jimmy Dubz and Larry. Along the streamway we stumbled upon a Tanguy, a Ben, and an Alex who had pushed a connection from Box head to Lost John’s. They were smiling, but were very muddy and wet and keen to exchange with some of us. Tanguy and Ben managed to convince Rhys and I to swap, and must have bullied Alex into showing us the way. With the excitement of leaving the fairly mundane cave behind us for an impromptu exchange out of Boxhead, we scrambled up a slippery mud slope and onto some tatty old rope. The formations were already stunning, Rhys pissed over the edge as he admired the white curtains that surrounded us. This was gonna be great (although my confidence was marred by Ben’s insistence on an exchange whilst ensuring me that the cave ahead would be really nice.)
