@@ -291,15 +291,15 @@ On the way out Rhys shot some good photos and we were soon back in the main cham
 
 #### Jack Hare
 
-Inspired by mine, Alex's and Perry's traversal of Leck Fell yesterday I was keen to see more of the Leck Fell System. Alex and I had pored over a few maps in the evening and decided that Death's Head looked good. Not too hard and with a supposed connection to Lost Johns' and Boxhead on the correct side of the sumps in the master stream. 
+Inspired by mine, Alex's and Perry's traversal of Leck Fell yesterday I was keen to see more of the Leck Fell System. Alex and I had pored over a few maps in the evening and decided that Death's Head looked good. Not too hard and with a supposed connection to Lost Johns' and Boxhead on the correct side of the sumps in the master stream.
 
-A relaxed start to the day saw a cheeky visit to Inglethief. Jack picked up some new wellies. I felt up some neofleece undersuits. We dropped off a collection of retrobates who wanted to spend the day buying milk from Ingleton and walking back to the NPC. Perverts. Fours of us continued in the bus to Leck Fell. Me, Alex, Jack and Diss arrived to find the rest of ICCC already there and changed, having been given a lift by DW and Pete. 
+A relaxed start to the day saw a cheeky visit to Inglethief. Jack picked up some new wellies. I felt up some neofleece undersuits. We dropped off a collection of retrobates who wanted to spend the day buying milk from Ingleton and walking back to the NPC. Perverts. Fours of us continued in the bus to Leck Fell. Me, Alex, Jack and Diss arrived to find the rest of ICCC already there and changed, having been given a lift by DW and Pete.
 
 We got changed and wandered across the fell, in the opposite direction to normal. Death's Head is a fairly obvious shakehole in a fenced off enclosure (see the [cave page](/rcc/caving/caves/Death's%20Head%20Hole.html) for more deets). I was tasked with rigging down. The first belay is a fence post and from there you are in quite an exposed position straight away. I choose to believe the farmers on Leck are aware of what their posts are used for and dig them suitable foundations. Then a tree belay to get you over the edge properly and into the big shaft. I had to wait a while for Jack to bring me the second bag of rope that I remembered I'd need. A y-hang and dev off in-situ tat gets you to a pile of loose boulders. A small traverse and then final little hang gets you to the traditional bottom of Death's Head.
 
-I ended up here for a long time. Diss had some difficulties near the top of the shaft. Jack went up to check on her and some time later he was back. Diss decided to exit, not really feeling the trip. Alex dropped down and we contemplated the dig. A 10m deep square shaft descends into the rubble at the side of the chamber. It's wood and corrugated metal walls bulging against the pipes. Contrary to the Eurospeleo/CNCC description there are p-bolts. Despite there unknown provinence I rigged down. 
+I ended up here for a long time. Diss had some difficulties near the top of the shaft. Jack went up to check on her and some time later he was back. Diss decided to exit, not really feeling the trip. Alex dropped down and we contemplated the dig. A 10m deep square shaft descends into the rubble at the side of the chamber. It's wood and corrugated metal walls bulging against the pipes. Contrary to the Eurospeleo/CNCC description there are p-bolts. Despite there unknown provinence I rigged down.
 
-A crawl, a climb down (see [cave page](/rcc/caving/caves/Death's%20Head%20Hole.html) for deets) and a wander a long a small streamway. A final little pitch drops into the master cave. This is also p-bolted. We had rope and maillons (and hangers) but the in-situ tat looked good enough for the 4m drop so down we went, ditching our last rope bag. 
+A crawl, a climb down (see [cave page](/rcc/caving/caves/Death's%20Head%20Hole.html) for deets) and a wander a long a small streamway. A final little pitch drops into the master cave. This is also p-bolted. We had rope and maillons (and hangers) but the in-situ tat looked good enough for the 4m drop so down we went, ditching our last rope bag.
 
 In the streamway we stomped down stream until the roof lowered and we decided we were at the sump. Ducking down the passage did continue for a while with some air space but we were unwilling to do it. There is a sump down there somewhere. Back upstream I took some photos and we passed Death's Head inlet and continued. We very quickly got into the deep "lake". Hysterical squeeling and screeching followed as we plunged forward into the icy water. At some point the air space was barely enough for a head. Eventually our courage ran out and we decided to turn round. We think looking at the survey later that we weren't that far from the end of the "lake" and thereafter easy walking to Lost Johns. I took more photos on the way out.
 
@@ -311,51 +311,51 @@ Conclusion: Death's Head to the streamway is a lovely, not too hard trip. The st
 
 ### Notts: Jarv, Will Scott, James Wilson, Pete H, Larry, Dave W
 
-Jarv writes: 
+Jarv writes:
 I do love Notts! We fettled the rope, stuffing six tackle sacks of rope was
 taking time, so the minibus headed off earlier, and we went in Dave W and
 Pete's cars. A bag each, Dave led us direct to the entrance, and Will started
 off the rigging. I kept with him until the Central Route / Left hand split, and
 then left Will in Dave's capable hands rigging central, while I shot off with
 James into the Left-hand Route (Twilight), with James hauling the first 'deep'
-bag. 
+bag.
 
 I really like Twilight, you just sort of drift up and up and up, p-bolt to
 p-bolt. And then a lovely hang down to a profusion of P-bolts, and rebelay into
 the next shaft. I tried to drop it directly, and ran out of rope! Finally
 getting around to consulting the rigging topol in my pocket, I saw I missed the
-swing into a window, so cracked out my jammers. 
+swing into a window, so cracked out my jammers.
 
 We dropped direct into the streamway, with some noise of the Central crew, but
 no lights. So set off with the first bag, and went hunting for the P-bolts.
 This took us quite a while, due to not climbing up to the crazy heights of the
-P-bolt traverse line! 
+P-bolt traverse line!
 
 Rigged out to the 'tri-hang', whereupon Will had caught us up with the
 'Deepest' rope bag. In spite of spending a lot of time fettling with my
 tri-hang in rather restricted (on a lovely double Bowline), when I descended it
-wasn't that great to be honest. Y-hang and a deviation probably more sensible. 
+wasn't that great to be honest. Y-hang and a deviation probably more sensible.
 
 Swung in, clipped off, and Will soon joined with the next rope bag, did the
 rather spider-acrobat like rigging of the last traverse, popped up to the hang
 and then called the boys of summer over. Abseiled into the main shaft, deviated
 to the P-bolt, and found that I had enough left in the 60 m we brought to
 (just!) rig the final pitch as well. Everything down Notts was a lot smaller
-than I remembered; maybe those memories formed as a Fresher made it more epic? 
+than I remembered; maybe those memories formed as a Fresher made it more epic?
 
 We all had a little sit in the side passage to the static sump, gawped at the
 foam in the main downstream one, Will plunged to his hip into that deep rift of
 depth. A couple of photos to prove we'd been there, and then a speedily
 consistent exit with myself derigging the lower-stream pitches (and their
 enormous traverses, using my doubled-up jammers on cows-tails), and then James
-doing Central, and Will doing the entrance pitches. 
+doing Central, and Will doing the entrance pitches.
 
 Four bags between three, so we helped each other out the entrance pitches
 (hauling up the main-chamber pitch worked really well, and then passing up the
-short-climb), and then out for half six. A lovely 6.5 hrs! 
+short-climb), and then out for half six. A lovely 6.5 hrs!
 
 The vis was pretty fantastic, the bright lights of Kirkby-Lonsdale (?)
-twinkling prettily in the distance. 
+twinkling prettily in the distance.
 
 Back to an empty minibus, a quick Grade II change in the lee of the minibus
 (the drizzle had let up), and then a drive home to find the rice just being put
@@ -393,16 +393,46 @@ Back near Bar we sat, ate chocolate, drank water and contemplated our poor life 
 
 We got to the junction where Stream comes in and after a brief stop we went off to find Ben and his presumable bedraggled crew. I have apparently been in Stream a couple of times but I had no memory of the route. Only flashbacks to thundering waterfalls and vaguely inadequate deviations. Luckily I had been listening in to DW talking to Ben in the morning and remembered some of his sage advice. At the end of Sand Cavern (the large passage beyond the crawl) there are two climbs you can do. The one at the end of the passage is much nicer. Veer right in the crawl and then hug the right wall in the passage beyond. Eventually a large hole appears. Skirt round to the left and you'll find the stream of Stream. Up stream, ducking under a waterfall and then a second and a climb through a small hole brings you to the dry aven where the Stream rigging ends.
 
-I shouted up but got no response. Diss, Larry and I turned round, preparing to go to the main chamber. Half way back we bumped into Jack. His group had successfully navigated the grim crawls beyond bar, had picked up the bag we left (forgot) and come to find Ben also. They apparently though we were somewhere in the Master cave thinking that the bag they found was a deliberate sign we'd left them. 
+I shouted up but got no response. Diss, Larry and I turned round, preparing to go to the main chamber. Half way back we bumped into Jack. His group had successfully navigated the grim crawls beyond bar, had picked up the bag we left (forgot) and come to find Ben also. They apparently though we were somewhere in the Master cave thinking that the bag they found was a deliberate sign we'd left them.
 
 A conversation later and Alex was heading with Diss and Larry to the main chamber and then I assume a bimble up mud hall. I led Jack and Will to Stream. As it happened an ayoh this time recieved a reply from a distant Ben. Jack, Will and I sang and screamed abuse at them for a while until Ben landed next to us angelically. Then, in the spirit of our amorphous blob of teams, Will led me and Ben to the main chamber. Jack, Perry and J Dubz following.
 
-In the main chamber Alex's team returned from Mud hall jut as we arrived and Jack wasn't far behind. We drank an awful lot of soup carefully carried down in thermoses (a brilliant idea btw). I took some photos. Then we split amorphous blobally again. Jack and I were derigging Stream. We bombed it to the first pitch, and then sped up. We encountered Ben's first attempts at unsupervised rigging. It was interesting, adding a nice challenge. In the context of the airy intimidating traverses of Stream it was impressive work. 
+In the main chamber Alex's team returned from Mud hall jut as we arrived and Jack wasn't far behind. We drank an awful lot of soup carefully carried down in thermoses (a brilliant idea btw). I took some photos. Then we split amorphous blobally again. Jack and I were derigging Stream. We bombed it to the first pitch, and then sped up. We encountered Ben's first attempts at unsupervised rigging. It was interesting, adding a nice challenge. In the context of the airy intimidating traverses of Stream it was impressive work.
 
-At some point I took the mega bag with maybe 120m of rope. This was severely unpleasant. I had a lot of trouble traversing with it. Even walking in the streamway was really awful. Lets not take these bags for anything again. The last pitch is a bit twatty and tight but thanks to my excellence I didn't have much tourble getting myself and the mega bag up through it. A final wiggle up the metal tube disgorged us into the darkest night for 500 years, or so the Guardian claims (new moon + solstice?). We meandered back via Bar, Jack nearly losing his wanky new wellies in a deep viscous swamp of mud. 
+At some point I took the mega bag with maybe 120m of rope. This was severely unpleasant. I had a lot of trouble traversing with it. Even walking in the streamway was really awful. Lets not take these bags for anything again. The last pitch is a bit twatty and tight but thanks to my excellence I didn't have much tourble getting myself and the mega bag up through it. A final wiggle up the metal tube disgorged us into the darkest night for 500 years, or so the Guardian claims (new moon + solstice?). We meandered back via Bar, Jack nearly losing his wanky new wellies in a deep viscous swamp of mud.
 
 We established audio contact with Diss, who said they were okay. We briefly considered checking on the Marilyn crew but decided to trust the competency of them. Down the suspicously long path to Clapham. We saw the usual weird lights above the gorge. We didn't hear the usual axe murderer by the river. Changed, got picked up by DKP.
 
 Back at the NPC the Great Christmas dinner was, as Tanguy promised, great. Very very good. Gosh, what a day.
 
 #### Rhys
+
+Gaping Ghyll is a great cave, but I've done the whole Flood-Bar thing quite a lot recently and wasn't feeling it. DW had produced an incredible laminated survey of the system the night before, and despite its age I began to be entranced by the sheer size, far more than I had ever seen going to the main chamber, especially the Hensler's Master Cave.
+
+In the morning I perused the rigging guides, looking at Marilyn, Disappointment and Hensler's. Jarv and DW hadn't done Hensler's, and I was worried that it would be too hard for us, given that we wanted to do some exchanges. Disappointment looked a bit nasty as well cos there was a nasty duck, but Jarv remembered doing it and said that apart from being a bit loose it was fine. After persuading Rhys to go down Bar we were all set for a great trip, with Ben taking his debut leading trip down Stream (which I didn't appreciate at the time!).
+
+Marilyn is easy to find &mdash; from the double stiles, follow the wall to the east (right looking at Ingleborough). There are a series of shakeholes close to the wall &mdash; the second one I checked out was the right one. There is a really cool metal grid about 1.5 m wide that hinges in the middle. The half that folds up has a metal bar attached that goes back at 45 degrees and is held upright by a thick pin. Terrifyingly, the first y-hang is off this upright lid.
+
+Marilyn was still rigged from Eurospeleo, with nice orange spanset but rather rusted maillons. We hummed and hahed and decided to go with the in situ rope, leaving our 50 m entrance rope coiled up at the top. Will remarked that this was fine as I was testing the rope first &mdash; I feel he's really getting the morbid sense of humour that typifies the club.
+
+It's a bit tight in the entrance pitch, and quite loose, so loose that Will dropped his pantin on my head. A couple of short rebelays and I was down, Will hot on my heels. The second pitch was rigged as well, so we left the rope bag at the end of the traverse with a healthy lashing of maillons and plunged down. This pitch is very very loose, and so, despite the rebelay, I waited until to the bottom before calling rope free to Will. He came down, dislodging some good size rocks, but Alex really excelled at gardening, with some terrifying thuds that we avoided by sitting in the downstream side passage.
+
+The upstream passage looks grim and leads to Disappointment, but downstream is easy and we soon got to another pre-rigged pitch and left our final rope bag behind. The streamway developed nicely, with lovely scalloping and excellent formations, including helictite encrusted straws. None of the pitches were long or hard, and the final one into the Disappointment Aven had a hanging rebelay 2 m below the first y-hang that was a bit tough, but we were down to the bottom only 90 minutes after starting. Thanks Eurospeleo. Theurospeleo.
+
+There are a few equally nasty ways to crawl down into the Hensler's Master Cave, but they all meet up into a low crawl over cobbles that soon opens out into a bigger streamway. There's a cairn that marks this tributary, and the way to Bar Pot is left, upstream. This quickly degenerates to a flat out crawl with a wet cobbled floor and a bedding plane above. Occasionally the stream rejoins, but in the general the trick is to go straight on and not get distracted by side passages. At one point the dry passage drops into the wet crawl and there is a stalactite and a stalagmite very close, which is a good marker to look for on the way back &mdash; it indicates that you should climb out the water into the grim bedding plane crawl.
+
+Eventually you reach a clear choice of a wet awful crawl on the left and a horrific squeeze on the right. Take the squeeze &mdash; it's well polished and also scratched by SRT kit, and pops out into the aven next to Bar Pot. Here we found Rhys' thermos of soup. We concocted elaborate scenarios in which his team had passed us in Hensler's Master cave, but it turns out they'd got spooked by the crawl and abandoned their tackle sack. We spent twenty minutes building a beautiful clay phallus and carved DOGGERS into a clay surface we'd constructed just for the purpose so they knew we'd stolen their soup. We decided to push on and find the Stream team.
+
+I'd not been to stream, but I had an old laminate of a GG survey that was almost completely useless, so armed only with an untarnishable self-confidence I lead Will and Alex deeper into unknown territory, occasionally pointing out landmarks that I had no right to identify. Soon we met up with Rhys, who had failed to find Ben's team, and Alex took Diss and Larry to explore the main chamber whilst Rhys lead us to Stream so that we knew the way.
+
+After waiting in the Stream Aven for a while, we were about to leave when we heard a faint reply to our Ey-Oh. We waited for a while, singing many songs and teaching Will 'On Ilkley Moor' with all the frills. Eventually Ben arrived and Rhys and Will went off with him to the main chamber. Perry and Jimmy Dubz showed up soon after and we powered through at a manic pace. I got lost a few times, enthusiastically pushing myself through well polished flat out crawls that generations of navigationally challenged morons had pushed themselves through before.
+
+We all met up at the right time, ate all the delicious soup and Rhys got some truly awesome photos with two flashes and some long exposure light painting. After a protracted fight about who got to go out the horrific crawl to Marilyn &mdash; I must be really persuasive given how awful it was &mdash; it ended up with Rhys and I derigging Stream. I'd never been in or out this way, so I was very keen to learn more about the system.
+
+Stream is pretty tough stuff, and I was immediately impressed that Ben had managed so well. Some y-hangs could have been bowlines-on-the-bite instead of the standard fig-8 + alpine cos the traverse line needed to be easier to clip into, but the traverse lines were tight and otherwise the rigging was fine, just fine. I gleefully passed Rhys a huge tackle sack of rope that I'd been carefully curating for a couple of pitches, and I was gratified to see how much it slowed him down. The entrance climb is a bit twatty, but we were soon on the surface.
+
+I confidently lead us SE using a compass, based on a half remembered google earth image from the morning, but after a while (and a deep bog where I almost lost a welly) Rhys decided to check the wanky GPS Ben had lent to us, and we corrected to go more East. Soon we were at Bar Pot, and we took the paper heart and the keys from the box. Diss responded to an ey-oh, so we powered down the hill, collected by DKP and whisked back to the hut for tea, medals and an extremely delicious Christmas dinner cooked by Tanguy, DW, Jarv and many others.
+
+I really enjoyed doing two new entrances on the same trip &mdash; it made me appreciate the huge scale of the Gaping Ghyll system, and also makes me more useful on future trips. Marilyn is a bit tough, but not that much worse than Flood and probably comparable to Stream, and a worth addition to the Gaping Ghyll oeuvre. 
+
+#### Jack Hare
