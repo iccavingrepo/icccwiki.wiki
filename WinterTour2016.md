@@ -263,6 +263,20 @@ On the surface we wait for Alex and at wander across the fell, past Lost Johns' 
 
 #### Rhys
 
+### (Centipede -> Battleaxe -> Boxhead)
+Ahh, Sunday! Off for a nice bimble down Lost John’s ? I don’t mind if I do. I’d be following Jarvist down centipede with Peter, Guan and Arun. It was smooth sailing all the way down until some more interesting rigging at battleaxe seemed to leave us waiting for Jarv to clear the way ahead whilst we sat somewhere stable. Eventually it was time to move on and by this time we had been joined by Rhys, DW, Larry and Jimmy Dubz. It was decided half way along battleaxe that not everyone should do this if we are to not spend an age getting back out, so I shouted back some words of discouragement and managed to scare off all but the most foolish cavers.
+
+Soon enough We had made it all the way down Valhalla and were bimbling about in the streamway. We being, Jarvist, Rhys, Jimmy Dubz and Larry. Along the streamway we stumbled upon a Tanguy, a Ben, and an Alex who had pushed a connection from Box head to Lost John’s. They were smiling, but were very muddy and wet and keen to exchange with some of us. Tanguy and Ben managed to convince Rhys and I to swap, and must have bullied Alex into showing us the way. With the excitement of leaving the fairly mundane cave behind us for an impromptu exchange out of Boxhead, we scrambled up a slippery mud slope and onto some tatty old rope. The formations were already stunning, Rhys pissed over the edge as he admired the white curtains that surrounded us. This was gonna be great (although my confidence was marred by Ben’s insistence on an exchange whilst ensuring me that the cave ahead would be really nice.)
+
+The formations were stunning but my enthusiasm for viewing them became reduced as the crawling and squeezing went on. I got stuck in a rift due to my childbearing hips, and I slipped down a climb due to my cave worn toes. The crawling went on for about two hours, it was extremely grim aside from a bunch of beautiful formations. I shan’t dwell on it here as I feel that I already made Alex feel bad enough for dragging me and Rhys through muddy crawls, rocky crawls, muddy climbs, rocky climbs and of course a canal which you dip your chin into on entry.
+
+Finally we made it to some friendly ropes. How far to go? I don't know I couldn't see the top. I lack a depth of SRT experience and so the climbing was exhausting, with about 3 pitches each around 30-40m. I got to the top of a pitch and stood up to unclip my jammers, As I stood up the rope slid through both jammers and wedged against the not! After a bit of wrestling I managed to pull an inch of slack from the rope beneath me (it was caught on a rock) and feed that through the y hang to create some space above my jammers and remove them. Thank fuck! Rope Free!
+
+I was instructed by rhys to stop at any bags I see, I saw now more so continued up the shaft until I reached an extremely narrow tube that reached the ceiling. I could very clearly hear Rhys and Alex struggling beneath me. I managed to worm my way up the tub but the Y-hang was rigged in such a way that it sat very low in the tube and I couldn't reach the edge. I struggled here for about twenty minutes until I eventually hit my face hard enough to spin around and see the holes cut into the tube behind me…
+
+Eventually made it to the surface and soon everyone was out and heading back to the minibus!
+####Perry
+
 ## Monday
 
 ### Death's Head: Jack, Rhys, Alex and Diss
@@ -433,6 +447,6 @@ Stream is pretty tough stuff, and I was immediately impressed that Ben had manag
 
 I confidently lead us SE using a compass, based on a half remembered google earth image from the morning, but after a while (and a deep bog where I almost lost a welly) Rhys decided to check the wanky GPS Ben had lent to us, and we corrected to go more East. Soon we were at Bar Pot, and we took the paper heart and the keys from the box. Diss responded to an ey-oh, so we powered down the hill, collected by DKP and whisked back to the hut for tea, medals and an extremely delicious Christmas dinner cooked by Tanguy, DW, Jarv and many others.
 
-I really enjoyed doing two new entrances on the same trip &mdash; it made me appreciate the huge scale of the Gaping Ghyll system, and also makes me more useful on future trips. Marilyn is a bit tough, but not that much worse than Flood and probably comparable to Stream, and a worth addition to the Gaping Ghyll oeuvre. 
+I really enjoyed doing two new entrances on the same trip &mdash; it made me appreciate the huge scale of the Gaping Ghyll system, and also makes me more useful on future trips. Marilyn is a bit tough, but not that much worse than Flood and probably comparable to Stream, and a worth addition to the Gaping Ghyll oeuvre.
 
 #### Jack Hare
