@@ -450,3 +450,31 @@ I confidently lead us SE using a compass, based on a half remembered google eart
 I really enjoyed doing two new entrances on the same trip &mdash; it made me appreciate the huge scale of the Gaping Ghyll system, and also makes me more useful on future trips. Marilyn is a bit tough, but not that much worse than Flood and probably comparable to Stream, and a worthy addition to the Gaping Ghyll oeuvre.
 
 #### Jack Hare
+
+## Wednesday
+
+###Rescue Training: Ben, Rhys, Tanguy, Jack, Will, Perry
+
+The annual rescue training with Tony Seddon was really useful. The classroom was closed at Ingleborough Hall, so we spent the entire day outside at the SRT tower. Despite the rain and freezing cold, Tony kept us warm with lots of tough exercises.
+
+First we practised taking someone down to the bottom of a pitch if they were stuck on a rope whilst descending. We began by rigging a second, rescue rope down from a strong point (A krab through both loops of a bowline on a bight), descending down and clipping the casualty in with our short cowstail, releasing the casualty's descender and then going to the ground. We discussed this and realised that it's unlikely that the rescue rope would be long enough to reach the bottom of many pitches, so we instead descended to the casualty, clipped ourselves into their harness with a cowstail and then used their descender to descend, ensuring we were on a rope that was definitely long enough to reach the bottom.
+
+Along with this we practised increasing the friction on our descenders to account for two body weights - first with an extra krab clipped onto the rope above the descender and the rope coming out of the braking krab to form a little zig zag that provides more friction, and secondly with an S+C rig, rigging a standard S on the descender plus an extra C. We found the krab method quite difficult to get right at the krab would often move into a difficult place, but unlike the S+C method you can at least do it mid-rope.
+
+After this we got onto something I've always wanted to know how to do &mdash; passing a rebelay with a casualty. We descended again to the casualty, clipped in and descended with their descender. At the rebelay, we clipped our descender into their harness and rigged it to the rope below. Then we descended such that the lower descender took our weight and derigged the higher descender, effectively passing the rebelay without cowstails - very efficient!
+
+No session is complete without the annual sacrifice of old club rope. First we descended on a rescue rope, clipped the casualty to our harness and cutting their rope before descending to the ground. There was a lot of discussion about which way to cut to avoid stabbing either yourself of the casualty, so that's worth thinking about.
+
+Tony had one casualty on the rope and another at the top. We rigged a descender to a strong point and put a rope with an inverted hand jammer through, which we pushed as far down the rope with the casualty on as possible. Then we cut the rope with the casualty and lowered them to the ground using the descender. A good technique when it's difficult or dangerous to get to the casualty, with obvious limitations on rebelays and rope lengths.
+
+All of these techniques are great if you're above the other person or have a spare rope, but that's often not the case. This time we started below a casualty who was attempting to prussik up. We prussiked up until we could clip our short cowstail into their maillon, then removed our hand jammer and undid their shock cord. Using either our pantin or their footloop (their hand jammer is still on the rope) we gout our croll as high as possible, preferably touching. Then we rigged their descender to the rope below both crolls, and checked the cowstail was still clipped in. It was found to be best clipped on the gate side of the casualty's croll.
+
+At this point things got a bit physical. By thrusting up with the thighs and lunging back with your core, you can generate enough upward thrust to release the casualty's croll. Loosening your chest harness is useful here. At this point, the casualty will slide gently onto the descender. All that's left to do is release your croll using the footloop of their hand jammer (the hand jammer is left behind) and slide down, connected by your cowstail to their central maillon and hence their descender. Then descend as before! Quite involved, with multiple changes of stance - first your thighs below, then above, then below again &mdash; it's like the karma sutra with more krabs.
+
+Croll to Croll
+
+Spanish Pendulum
+
+No pulley jammers.
+
+###County to Wretched Rabbit: DW, Zoe, Dubz, Stephanie + 1 more??
