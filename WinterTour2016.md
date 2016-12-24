@@ -453,7 +453,7 @@ I really enjoyed doing two new entrances on the same trip &mdash; it made me app
 
 ## Wednesday
 
-###Rescue Training: Ben, Rhys, Tanguy, Jack, Will, Perry
+###Rescue Training: Ben, Rhys, Tanguy, Jack, Will, Arun
 
 The annual rescue training with Tony Seddon was really useful. The classroom was closed at Ingleborough Hall, so we spent the entire day outside at the SRT tower. Despite the rain and freezing cold, Tony kept us warm with lots of tough exercises.
 
