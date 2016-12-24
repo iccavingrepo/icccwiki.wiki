@@ -471,10 +471,20 @@ All of these techniques are great if you're above the other person or have a spa
 
 At this point things got a bit physical. By thrusting up with the thighs and lunging back with your core, you can generate enough upward thrust to release the casualty's croll. Loosening your chest harness is useful here. At this point, the casualty will slide gently onto the descender. All that's left to do is release your croll using the footloop of their hand jammer (the hand jammer is left behind) and slide down, connected by your cowstail to their central maillon and hence their descender. Then descend as before! Quite involved, with multiple changes of stance - first your thighs below, then above, then below again &mdash; it's like the karma sutra with more krabs.
 
-Croll to Croll
+We finished up with the Spanish Pendulum. Here you're above the casualty, but have no spare rope or pulleys. Rig a chain of four krabs from the strong point with the last clipped into the rope below. Clip your short to the rope between the lowest krab and the strong point. Load your short, then rig your hand jammer inverted to the rope below. Feed your footloop through your central maillon and put it on your foot &mdash; your central maillon acts as a pulley. This works best with dyneema footloops, and poorly with footloops made of tape with plenty of knots. The tough bit here is to 'break through' and get your short cowstail to pull a bight of rope through the lowest krab. With a bit more struggling you can clip your handjammer to the rope the normal way up and then put your croll on as well, effectively treating the final krab as a pulley. At this point you simply pull the person up, which is utterly exhausting. A good end to a great session, but a technique that I'd definitely hesitate to bust out in a real situation!
 
-Spanish Pendulum
+We didn't learn any pulley jammer techniques this year, possibly because Tony saw us practising them as he arrived and concluded that we were good enough. I think it's actually more reasonable to lower someone to the ground and reassess the situation there, as pulley jammers have many potential pitfalls with getting people stuck on the rope under waterfalls etc. if the rescuer cannot properly release the casualty.
 
-No pulley jammers.
+Back at the hut we ate a now classic pilaf and prepared for our final day of caving.
+
+####Jack Hare
 
 ###County to Wretched Rabbit: DW, Zoe, Dubz, Stephanie + 1 more??
+
+##Thursday
+
+###Lancaster Hole: Jack, Rhys, Perry, Zoe
+
+I'm bad at cave p
+
+##Friday
