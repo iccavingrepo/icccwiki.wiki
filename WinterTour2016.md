@@ -485,6 +485,22 @@ Back at the hut we ate a now classic pilaf and prepared for our final day of cav
 
 ###Lancaster Hole: Jack, Rhys, Perry, Zoe
 
-I'm bad at cave p
+I'm bad at cave photography, despite having spent hundreds of pounds on peli cases ands flashes. Part of the problem is that I never take the time to get good at it &mdash; when I'm caving I always want to get going. When I complained about this to Rhys he suggested a dedicated photography session, and on Friday it seemed like a good time. Plenty of tired novices, even more tired leaders and Leaders and we were headed to Easegill. Tanguy suggested the hard-to-spell Colonnades just near Lancaster Hole, so Rhys, Perry, Zoe and I popped down there.
+
+After a bit of entertaining route finding (we went the wrong way at Kath's Way, before doubling back to the Colonnades) we got to our main goal, only five minutes caving from the bottom of Lancaster Hole. The Colonaades are impressive, 3-4 m high white calcite pillars, around five or so, up a short free climb from Bridge cavern. There's plentiful tape and a passive aggressive sign, as befits formations of such beauty and importance, and I was eager to get started. After spending a few minutes with the firefly on the wrong way round on the hot shoe, I finally got a blinding burst of light from the flash and we were away.
+
+Perry was holding the flash in a thick ziploc bag to keep out the mud, and he patiently positioned himself as I tried to line up some good shots. The tape is quite restrictive, so there aren't many angles to choose from, which was actually helpful. Rhys suggested using a large F number to avoid focusing issues, and the lowest ISO possible - the exposure time is irrlelvant with a flash, so there aren't actually many dials to twiddle. I got the settings right quite quickly and bashed out a few dozen shots from the same stance with minor variations.
+
+Half an hour later, it seemed like time to go. We plunged down Kath's way to Fall Cavern, found a dodgy in situ rope to the bottom and were soon in the droppy chamber there. Rhys and I went to scout out the streamway so we could find our way out later, and athe corkscrewing climb was quite easy to spot from the polish. At the bottom I built a small cairn on a sand bank and we noted a jet of water coming in from left-down-stream and a lot of water coming from the ceiling as our major landmarks.
+
+Back above, and we climbed into the high passage and went along to Stake Pot. On the other side, Rhys took loads of photos of the Painter's Palette formations. We both have Yongnuo Speedlite III or IV flashes now, which have built in radio receivers, so Rhys was triggering them with his radio transmitter on the camera hot shoe. With both Perry and I as flash operators he had a lot of parameter space to explore, but it sounds like he got some nice shots.
+
+We went back to Stake Pot and climbed down into the streamway. After only a few metres it was obvious that there was a lot of water, and we proceeded slowly, trying to ensure no one was washed away. At one point the water jets out into a seep pool. Rhys went first, swinging to left-down-stream and found a shallow spot, only chest deep. He pulled us sideways as we came through one by one, and so we avoided having to swim. Tanguy's group apparently missed this and got fully immersed.
+
+Quite soon we were back at Fall Pot, and my cairn was now 10 cm under water - in only an hour the water level had risen dramatically, considering the stream is about 3 m wide at this point. Here Tanguy's group caught up with us, and we began to exit Fall pot together. They went for a bimble to the Colonnades to keep them moving, and my group exited and got back to the minibus.
+
+Back to the hut for delicious Tanguy made pizza (Stilon and roast cauliflower, anyone?) and everyone was in bed very early, a testament to how tired we all were.
+
+####Jack Hare
 
 ##Friday
