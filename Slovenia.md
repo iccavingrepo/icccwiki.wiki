@@ -1,3 +1,7 @@
+Path: Expeditions
+Title: Slovenia
+Type: wiki
+
 Tolminski Migovec is at: Lat/Long: N 46d15' E 013d45' or 46.25 15.75 [Google Satellite](https://www.google.co.uk/maps?ie=UTF8&om=1&z=13&ll=46.251099,13.75042&spn=0.053179,0.11673&t=h)
 
 [[SlovenianTranslations]] - translations for surveys
