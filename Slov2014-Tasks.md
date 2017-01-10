@@ -5,6 +5,7 @@ https://app.asana.com/0/7359582480346/7792558973526
 ## Leftovers from 2013:
 - [ ] Survey books?
 - [ ] new drill bat?
+
 ## Things to find in stores:
 - [ ] find + mark up a crate to put these things in
 - [ ] 4th drill bat
@@ -12,9 +13,11 @@ https://app.asana.com/0/7359582480346/7792558973526
 - [ ] PVC glue + scissors for O/S repair
 - [ ] lithium grease?
 - [ ] sound system speakers
+
 ## Tetleyfication:
 - [ ] 8 deep plastic spoons
 - [ ] two big pepper grinders
+
 ## Admin:
 - [ ] Write up logbook
 - [ ] IC Funding
@@ -23,7 +26,9 @@ https://app.asana.com/0/7359582480346/7792558973526
 - [ ] caving insurance
 - [ ] club / personal gear order
 - [ ] email new members - what to bring
+
 ## buy food
+
 ## ebay Shopping List:
 - [ ] Dettol
 - [ ] Pencils
@@ -37,6 +42,7 @@ https://app.asana.com/0/7359582480346/7792558973526
 - [ ] lighter fluid
 - [ ] new tubing for beer / water
 - [ ] UG camp sandals
+
 ## Food we might not be able to get at ASDA/LIDL:
 - [ ] Quick slop stuff
 - [ ] Cow - 12KG
@@ -46,6 +52,7 @@ https://app.asana.com/0/7359582480346/7792558973526
 - [ ] 5L golden syrup
 - [ ] Dried Mushrooms - 6 packs
 - [ ]  Beer stuff
+
 ## Misc. purchases:
 - [ ] power gas winter fuel * 4
 - [ ] quality crate sized container for meat
@@ -63,6 +70,7 @@ https://app.asana.com/0/7359582480346/7792558973526
 - [ ] baking powder
 - [ ] cinnamon
 - [ ] instant coffee
+
 ## Gear Fettling Etc:
 - [ ] review sound system
 - [ ] shorten some firing pins for capping bars
@@ -75,5 +83,6 @@ https://app.asana.com/0/7359582480346/7792558973526
 - [ ] check batteries
 - [ ] check fairy lights
 - [ ] laptop
+
 ## Things to remember when packing:
 - [ ] bring old piece of fabric oversuit
