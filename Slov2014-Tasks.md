@@ -1,3 +1,7 @@
+Path: Expeditions/Slovenia
+Title: Slov 2014 Tasks
+Type: wiki
+
 Liberated from Asana by Jarv, 2017-01-10.
 https://app.asana.com/0/7359582480346/7792558973526
 
