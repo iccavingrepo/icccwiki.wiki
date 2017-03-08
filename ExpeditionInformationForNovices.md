@@ -138,7 +138,7 @@ Note on clothes: Temperature is from ~just subzero (but feeling lower at altitud
 
 ### Things you don't need on mountain
 * Cutlery/Plate (loads on mountain)
-* Soap (no spare water to wash)
+* Soap (no spare water to wash) - but baby wipes are nice!
 * Mirror (don't torture yourself)
 
 ### Key points
