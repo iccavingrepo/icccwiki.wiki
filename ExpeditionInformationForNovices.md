@@ -1,4 +1,7 @@
-# Welcome to the Hollow Mountain!
+Path: Expeditions/Slovenia
+Date: 01-01-2000
+Title: Welcome to the Hollow Mountain!
+Type: wiki
 
 On this page you will find information about the annual JSPDT/ICCC expedition to Slovenia, with details on what to bring, how to get there and what to expect on the mountain.
 
