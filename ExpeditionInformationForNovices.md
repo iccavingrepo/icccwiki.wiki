@@ -6,6 +6,7 @@ Type: wiki
 On this page you will find information about the annual JSPDT/ICCC expedition to Slovenia, with details on what to bring, how to get there and what to expect on the mountain.
 
 * [Location Information](#location-information)
+* [How to get to Tolmin](#how-to-get-to-tolmin)
 * [Kit List](#kit-list)
 * [Glossary](#glossary)
 
@@ -59,9 +60,9 @@ Ryanair fly from London Stansted to Trieste Airport (actually near Gorizia in It
 
 From Trieste Airport take the bus to Goricia. Then you have three options:
 
-1. Bus to Nova Gorica bus station (very frequent), and [take the bus to Tolmin (pg 56)](http://www.bohinj.si/design/uploads/vozniredivalpah.pdf). This is quite easy, but be aware that there are fewer buses on Saturday and very few on Sunday.
+1. Bus to Nova Gorica bus station (very frequent), and [take the bus to Tolmin (pg 56)](http://www.solcavsko.info/knjiznica/Vozni_red_2016.pdf). This is quite easy, but be aware that there are fewer buses on Saturday and very few on Sunday.
 
-2. Bus to Nova Gorica Train station (just across the border), walk to the train station and take the [train to Most Na Soci](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 59)](http://www.bohinj.si/design/uploads/vozniredivalpah.pdf)
+2. Bus to Nova Gorica Train station (just across the border), walk to the train station and take the [train to Most Na Soci](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 59)](http://www.solcavsko.info/knjiznica/Vozni_red_2016.pdf)
 
 3. Hitch hike.
 
@@ -75,13 +76,13 @@ Easyjet do flights from Gatwick ands Stansted which are surprisingly expensive f
 
 1. [Bus to Tolmin](https://www.ap-ljubljana.si)
 
-2. [Train to Most Na Soci, via Jesenice](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 59)](http://www.bohinj.si/design/uploads/vozniredivalpah.pdf)
+2. [Train to Most Na Soci, via Jesenice](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 59)](http://www.solcavsko.info/knjiznica/Vozni_red_2016.pdf)
 
 3. Hitch hike
 
 ### Train to Most Na Soci
 
-If you don't like flying, or want a more leisurely journey, you can take the [train to Ljubljana](http://www.seat61.com/Slovenia.htm#London to Ljubljana) with an overnight stop in Munich, and then take the [train to Most Na Soci](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 59)](http://www.bohinj.si/design/uploads/vozniredivalpah.pdf). Jack Hare did this in 2015 and enjoyed it, though it can be more expensive than flying.
+If you don't like flying, or want a more leisurely journey, you can take the [train to Ljubljana](http://www.seat61.com/Slovenia.htm#London to Ljubljana) with an overnight stop in Munich, and then take the [train to Most Na Soci](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 59)](http://www.solcavsko.info/knjiznica/Vozni_red_2016.pdf). Jack Hare did this in 2015 and enjoyed it, though it can be more expensive than flying.
 
 ## Kit List
 
