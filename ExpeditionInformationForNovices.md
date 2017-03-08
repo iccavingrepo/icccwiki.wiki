@@ -91,13 +91,14 @@ Places to buy stuff: Decathlon, Mountain Warehouse, Primark, TK Maxx, online (bu
 You can always ask someone for help!
 
 ### Equipment
-* Frame Rucksack (~60L with good anatomical back!) ~£100
+* Frame Rucksack (at least ~60L, 80 is better, with good anatomical back!) ~£100
 * Rollmat (a few spare in stores)
-* Sleeping bag (3 season + ). A cheap, big, synthetic is absolutely fine and probably most comfy on the uneven ground.
+* Sleeping bag (3 season + ). A cheap, big, synthetic is absolutely fine and probably most comfy on the uneven ground. A compression bag is really useful to pack it down small.
 * Tent – make sure you've got something arranged (bring your own/share/use club tent)
-* (Optional) Dry Bags. Big ones for your clothes/electronics on the surface (tent leaks happen). Bin bag liners are an alternative.
-* (Optional) Knee support - tubular bandages or other, particularly if >22 Yrs
-* (Optional) First Aid kit - club has a few, though ideal is to get a crush-proof beaker and assemble your own from spare bits 'n' bobs (include contact lens, personal medication etc.).
+* Water bottle - at least 1 L for the hike up, or a platypus type device. A small bottle (500 ml) is nice for underground.
+* (Optional) Dry Bags. Big ones for your clothes/electronics on the surface (tent leaks happen). Bin bag liners are an alternative. Lots of carrier bags good for separating dirty from clean stuff, keeping caving kit in
+* (Optional) Knee support - tubular bandages or other, particularly if >22 Yrs - very expensive to buy in Tolmin
+* (Optional) First Aid kit - club has a few, though ideal is to get a crush-proof beaker and assemble your own from spare bits 'n' bobs (include contact lens, personal medication, Compeed if you get blisters etc.).
 
 ### Clothes
 * Walking Socks: Thick wool of polyester socks NOT cotton, at least two pairs. Wear instead of wetsocks underground. Get some liner socks and never have blisters again!
@@ -109,6 +110,8 @@ You can always ask someone for help!
 * Goretex jacket / waterproof. Cheapest to get a cheap (heavy) goretex from TkMax for warmth in evenings, and a lightweight waterproof to keep in rucksack (when walking up / down) in case it rains.
 * (Optional) Duvet jacket / down jacket nice to have a super warm layer to put on for when you're sitting around in the evening (synthetic ones from mountain warehouse are cheap/good but take up space, Decathlon are also good).
 * (Optional) Synthetic tshirts – super nice and cheap though. Makes sweating not unpleasant (and you will sweat on the walk up)
+* (Optional) Long sleeved shirts - good for keeping the sun off your arms and looking super-stylin'.
+* (Optional) Durable sandals - great for wearing around the bivi when your walking boots are too sweaty.
 
 ### Caving
 * Knife - Petzl Spatha or a simple swiss army knife.
@@ -116,20 +119,21 @@ You can always ask someone for help!
 * Whistle - good for signalling above and underground.
 * Thin fleece hat (to wear under helmet) / (balaclava). Very useful when waiting for others to rig.  
 * Fleece neck warmers (same as above, potentially also just get balaclava)
-* Gloves – Thick rubberised work gloves are good. Often people have builders gloves, gardening gloves, and you can buy good ones in Slov.
+* Gloves – Thick rubberised work gloves are good, try and get some that fit well. You can buy good ones in Slov, but don't count on it.
 * Thermals - as for above ground, these will be for wearing underground.
 * (Optional) Cave pants - highly recommended, synthetic form fitting pants help with comfort, warmth and style.
 * (Optional) Glove liners – silk/fleece for warmth or comfort.
 * (Optional) Your own helmet + super-duper expo light. Ideal time to get your own if you're planning on caving a lot in the future. As you might have noticed, the entire club has Dave Wilson's Bisun make.
+* (Optional) A thermos flash - great for hot vitaminski underground!
 
 Note on clothes: Temperature is from ~just subzero (but feeling lower at altitude) to 30C in the valleys. Layers are brilliant. Shorts are ace - especially nylon ones. Trousers that turn into shorts are ideal and extremely stylish. Thermal long trousers + tracksuit bottoms/ 'technical' fast dry trouser outers are typical evening attire, with thermal layers on top + fleece/wool pullover / jackets.
 
 ### Entertainment
 * Books/Kindle - Find ones with really small text / get an e-Reader:).
 * A hobby Why not learn to sew a reusable tea-bag, devise a better mousetrap, learn to play guitar, or recorder, or solve rubic cubes, or learn to juggle, while on expo?
-* MP3 player - good for the walk / tent action.
+* MP3 player - good for the walk / in your tent. Bring spare, cheap earbuds!
 * Battery pack – don't count on the solar panels, your phone is the lowest priority for electricity!
-* Phone – there is some dodgy 3g signal floating around on the mountain so it can be worth bringing a phone to check exam results/tell parents you're not dead etc.
+* Phone – there is some dodgy 3g signal floating around on the mountain so it can be worth bringing a phone to check exam results/tell parents you're not dead etc. Don't forget a charging lead!
 
 ### Things you don't need on mountain
 * Cutlery/Plate (loads on mountain)
