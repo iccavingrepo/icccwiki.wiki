@@ -80,7 +80,7 @@ Easyjet do flights from Gatwick ands Stansted which are surprisingly expensive f
 
 3. Hitch hike
 
-### Train to Most Na Soci
+### Train from London to Most na Soci
 
 If you don't like flying, or want a more leisurely journey, you can take the [train to Ljubljana](http://www.seat61.com/Slovenia.htm#London to Ljubljana) with an overnight stop in Munich, and then take the [train to Most Na Soci](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 59)](http://www.solcavsko.info/knjiznica/Vozni_red_2016.pdf). Jack Hare did this in 2015 and enjoyed it, though it can be more expensive than flying.
 
