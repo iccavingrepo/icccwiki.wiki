@@ -25,17 +25,13 @@ It is friendly and safe country. You can camp and hitchhike everywhere. Locals w
 Tolmin is the closest town to Migovec, the mountain where the expedition is based. The local club (the JSPDT) is based here and it's a wonderful place to hang out.
 
 Tolmin is located in Slovenian Triglavski national park and its area provides majestic waterfalls, fabulous river pools, the exceptional and inimitable Soča river, hidden ravines, mysterious springs, gorges and canyons, caves, unlimited trekking on nearby hills and mountains. There are also countless little corners emanating the charms that would make an attentive visitors pause for a while and watch in admiration.
-General info:
-http://www.lto-sotocje.si/english/
- 
-Extreme organized sports activities around Tolmin:
- 
-http://www.maya-bn.si/eng/
+
+[General info](http://www.lto-sotocje.si/english)
+[Extreme organized sports activities around Tolmin](http://www.maya-bn.si/eng)
 
 ### The JSPDT
 
-The Tolmin caving club:
-http://www.pdtolmin.si/index.php?option=com_content&task=view&id=19&Itemid=32
+[The Tolmin caving club](http://www.pdtolmin.si/index.php?option=com_content&task=view&id=19&Itemid=32)
 The only real tourist cave is Zadlaška or Dantejeva cave, the Renaissance poet Dante Alighieri supposedly found inspiration for the terrifying images of his Inferno. Also cave Mala Boka, but only for more fit tourists.
 In Tolmin area there is the deepest cave in Slovenia called Čehi II (depth: 1502m) on mountain Rombon in Kanin area near Bovec. Sistem Mala Boka is on the second place with 1319m depth. On the 7th place is Sistem Mig with depth 970m. The longest cave in Tolmin are Sistem Mig (11,300m) on the 5th place and Pološka jama, which is 10,800m long, is in the 6th place in Slovenia.
 The ICCC expedition will be on a mountain called Tolminski Migovec (Mig).
