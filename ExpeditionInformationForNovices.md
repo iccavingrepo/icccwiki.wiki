@@ -47,9 +47,12 @@ The minibus is the cheapest options and involves the least effort. Everyone pays
 
 ### Flying to Trieste
 
-Ryanair fly from London Stansted to Trieste. They don't fly every day, and the flights can get into Trieste quite late - not very good for getting to Tolmin. Currently they are quite cheap: £40 without any hold luggage.
+Ryanair fly from London Stansted to Trieste Airport (actually near Gorizia in Italy). Ryanair don't fly every day, and the flights can get into Trieste quite late - not very good for getting to Tolmin, so check carefully. Currently they are quite cheap: £40 without any hold luggage.
 
-From Trieste
+From Trieste Airport take the bus to Goricia. Then you have three options:
+1. Bus to Nova Gorica bus station (very frequent), and [take the bus to Tolmin (pg 56)](http://www.bohinj.si/design/uploads/vozniredivalpah.pdf). This is quite easy.
+2. Bus to Nova Gorica Train station (just across the border), walk to the train station and take the [train to Most Na Soci](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 59)](http://www.bohinj.si/design/uploads/vozniredivalpah.pdf)
+3. Hitch hike.
 
 ### Flying to Ljubljana 
 
