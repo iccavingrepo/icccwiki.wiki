@@ -61,7 +61,7 @@ If you don't like flying, or want a more leisurely journey, you can take the [tr
 
 Here is the rather long annual kit guide for freshers going to Slov. There is no TLDR, you should read it all and make sure you are prepared.​​
 
--------------------Equipment-------------------
+### Equipment
 * Frame Rucksack (~60L with good anatomical back!) ~£100
 * Rollmat (a few spare in stores)
 * Sleeping bag (3 season + ). A cheap, big, synthetic is absolutely fine and probably most comfy on the uneven ground.
@@ -69,7 +69,7 @@ Here is the rather long annual kit guide for freshers going to Slov. There is no
 * (Optional) Dry Bags. Big ones for your clothes/electronics on the surface (tent leaks happen). Small ones for taking thermals/electronics underground.Bin bags / heavy duty garden sacks are a perfectly acceptable alternative just as a rucksack liner. I often use resealable plastic bags to take stuff ug (the club will provide).
 * (Optional) Knee support - tubular bandages or other, particularly if >22Yrs
 * (Optional) First Aid kit - club has a few, though ideal is to get a crush-proof beaker and assemble your own from spare bits 'n' bobs (include Contact lens, personal medication etc.).
--------------------Clothes-------------------
+### Clothes
 * Walking Socks 'Coolmax' or similar walking socks - 2 pairs minimum, 4 pairs or more → plenty comfort. I also have liner socks + have never had blisters wearing them.
 * Walking boots (ideally) or trail approach / trainers. Ideally find something with a Vibram sole (or equivalent) if you want to not suffer. Break in boots!
 * Thermals - check Uniqlo for their 'heatmax' range - read ingredients to check for - 'NO COTTON'. 'expensive'/nice versions are the Helly Hansen LIFA stripes range (~£20). Merino wool ('woolpower' or similar) is probably over-doing it but nice, particularly for dossing on the surface.
@@ -79,7 +79,7 @@ Here is the rather long annual kit guide for freshers going to Slov. There is no
 * Goretex jacket / waterproof. Cheapest to get a cheap (heavy) goretex from TkMax for warmth in evenings, and a lightweight waterproof to keep in rucksack (when walking up / down) in case it rains.
 * (Optional) Duvet jacket / down jacket nice to have a super warm layer to put on for when you're sitting around in the evening (synthetic ones from mountain warehouse are cheap/good but take up space, I have one though).
 * (Optional) Synthetic tshirts – super nice and cheap though. Makes sweating not unpleasant (and you will sweat on the walk up)
--------------------Caving-------------------
+### Caving
 * Knife - Petzl Spatha or cheaper / smaller / more versatile a simple swiss army knife. The 'Waiter' is the smallest useful swiss army knife (Jarv has it).
 * Head Torch - Petzl Tikka is the (expensive) classic (~£20-30). Or get a rip off one on eBay (~£5 for something not a total heap of junk). Important for walking round at night not just in cave.
 *Whistle good for signalling above and underground. (you never know).Borrow one of the club's friendship knives/lights as last resort (but defo have these things!)
@@ -91,19 +91,19 @@ Here is the rather long annual kit guide for freshers going to Slov. There is no
 * (Optional) Glove liners – silk/fleece for warmth or comfort.
 * (Optional) Your own helmet + super-duper expo light. Ideal time to get your own if you're planning on caving a lot in the future. As you might have noticed, the entire club has Dave Wilson's Bisun make.
 Note on clothes: Temperature is from ~just subzero (but feeling lower at altitude) to 30C in the valleys. Layers are brilliant. Shorts are ace - especially nylon ones. Thermal long trousers + tracksuit bottoms/ 'technical' fast dry trouser outers are typical evening attire, with thermal layers on top + fleece/wool pullover / jackets. NZ expoers should expect similar, probably nicer conditions.
--------------------Entertainment-------------------
+### Entertainment
 * Books/Kindle Find ones with really small text / get an e-Reader:) . You have a few off days when it's raining / you're recovering from caving + it's nice to lie in tent, doze, pop to Bivi for more cheese + tea, & otherwise spend your day 'getting the chapters in'.
 * A hobby Why not learn to sew a reusable tea-bag, devise a better mousetrap, learn to play guitar, or recorder, or solve rubic cubes, or learn to juggle, while on expo?
 * MP3 player - good for the walk / tent action. Also bring a cheap MP3 player / send some MP3s to Rhys for the UG camp stereo.
 * Battery pack – we will have a solar power set up but its always good to have an independent supply to recharge your kindles/mp3s for those cloudy days where a drill battery is sucking up all the juice.
 * Phone – there is some dodgy 3g signal floating around on the mountain so it can be worth bringing a phone to check exam results/tell parents your not dead etc.
--------------------Things you don't need on mountain-------------------
+### Things you don't need on mountain
 * Cutlery/Plate (loads on mountain)
 * Soap (no spare water to wash)
 * Mirror (don't torture yourself)
--------------------Key points-------------------
+### Key points
 * Any questions ask someone!
-* Don't worry too much. James O'Hanlon survived last year for example.
+* Don't worry too much. Many notable idiots have survived on the mountain.
 * All your personal kit not including caving kit should fit into your rucksack.
  
 ## Glossary:
