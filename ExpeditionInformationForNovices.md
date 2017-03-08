@@ -27,6 +27,7 @@ Tolmin is the closest town to Migovec, the mountain where the expedition is base
 Tolmin is located in Slovenian Triglavski national park and its area provides majestic waterfalls, fabulous river pools, the exceptional and inimitable Soča river, hidden ravines, mysterious springs, gorges and canyons, caves, unlimited trekking on nearby hills and mountains. There are also countless little corners emanating the charms that would make an attentive visitors pause for a while and watch in admiration.
 
 [General info](http://www.lto-sotocje.si/english)
+
 [Extreme organized sports activities around Tolmin](http://www.maya-bn.si/eng)
 
 ### The JSPDT
@@ -50,7 +51,7 @@ The minibus is the cheapest options and involves the least effort. Everyone pays
 
 ### Train to Most Na Soci
 
-If you don't like flying, or want a more leisurely journey, you can take the [train to Ljubljana](http://www.seat61.com/Slovenia.htm#London to Ljubljana) with an overnight stop in Munich, and then take the train to Most Na Soci. From Most na Soci, take the bus to Tolmin. Jack Hare did this in 2015 and enjoyed it, though it can be more expensive than flying.
+If you don't like flying, or want a more leisurely journey, you can take the [train to Ljubljana](http://www.seat61.com/Slovenia.htm#London to Ljubljana) with an overnight stop in Munich, and then take the [train to Most Na Soci](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 59)](http://www.bohinj.si/design/uploads/vozniredivalpah.pdf). Jack Hare did this in 2015 and enjoyed it, though it can be more expensive than flying. 
  
 ## Glossary:
 
