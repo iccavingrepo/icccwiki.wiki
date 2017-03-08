@@ -64,7 +64,7 @@ From Trieste Airport take the bus to Goricia. Then you have three options:
 
 ### Flying to Venice Marco Polo
 
-Note there are two 'Venice' airports, Marco Polo and Treviso - the latter is cheaper to get to, but more difficult to get to Tolmin from. For both airports you want to take public transport to Goricia, and follow the directions above for travel from Trieste - either take the bus or the train and another bus to Tolmin.
+Note there are two 'Venice' airports, Marco Polo and Treviso - the latter is cheaper to get to, but more difficult to get to Tolmin from. For both airports you want to take public transport to Gorizia, and follow the directions above for travel from Trieste - either take the bus or the train and another bus to Tolmin.
 
 ### Flying to Ljubljana
 
