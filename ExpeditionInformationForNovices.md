@@ -2,9 +2,9 @@
 
 On this page you will find information about the annual JSPDT/ICCC expedition to Slovenia, with details on what to bring, how to get there and what to expect on the mountain.
 
-[Location Information](#location-information)
-[Kit List](#kit-list)
-[Glossary](#glossary)
+* [Location Information](#location-information)
+* [Kit List](#kit-list)
+* [Glossary](#glossary)
 
 
 ## What is the Expedition?
