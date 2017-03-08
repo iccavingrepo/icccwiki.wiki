@@ -2,6 +2,12 @@
 
 On this page you will find information about the annual JSPDT/ICCC expedition to Slovenia, with details on what to bring, how to get there and what to expect on the mountain.
 
+## What is the Expedition?
+
+Since 1974, the JSPDT (a Slovenian caving club) have been exploring Sistem Migovec, and alpine cave system in the Julian Alps. ICCC joined them in 1994 and we've been going every summer (with a couple of breaks) ever since. We drive to Slovenia, carry all of our food and equipment up to 1800 m above sea level and camp for four to five weeks on top of the mountain. We explore the cave system beneath the surface in small teams, and tread in places no one has ever been before. We survey and map the cave, entering the data into a 3D model that now covers 37 km of cave passage, with the deepest point 975 m below the surface.
+
+For the history of the expedition up to 2006, read our book, [The Hollow Mountain](https://union.ic.ac.uk/rcc/caving/slovenia/pages/hollowmountain.html)
+
 ## Location Information
 
 ### Slovenia
