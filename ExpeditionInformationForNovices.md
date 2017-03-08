@@ -55,6 +55,7 @@ The minibus is the cheapest options and involves the least effort. Everyone pays
 Ryanair fly from London Stansted to Trieste Airport (actually near Gorizia in Italy). Ryanair don't fly every day, and the flights can get into Trieste quite late - not very good for getting to Tolmin, so check carefully. Currently they are quite cheap: £40 without any hold luggage.
 
 From Trieste Airport take the bus to Goricia. Then you have three options:
+
 1. Bus to Nova Gorica bus station (very frequent), and [take the bus to Tolmin (pg 56)](http://www.bohinj.si/design/uploads/vozniredivalpah.pdf). This is quite easy, but be aware that there are fewer buses on Saturday and very few on Sunday.
 
 2. Bus to Nova Gorica Train station (just across the border), walk to the train station and take the [train to Most Na Soci](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 59)](http://www.bohinj.si/design/uploads/vozniredivalpah.pdf)
@@ -68,11 +69,13 @@ Note there are two 'Venice' airports, Marco Polo and Treviso - the latter is che
 ### Flying to Ljubljana
 
 Easyjet do flights from Gatwick ands Stansted which are surprisingly expensive from London (£90 one way) but quite cheap the other way (£40). From the airport, take the bus to Ljubjana, and then you have three options:
+
 1. [Bus to Tolmin](https://www.ap-ljubljana.si)
 
 2. [train to Most Na Soci, via Jesenice](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 59)](http://www.bohinj.si/design/uploads/vozniredivalpah.pdf)
 
 3. Hitch hike
+
 ### Train to Most Na Soci
 
 If you don't like flying, or want a more leisurely journey, you can take the [train to Ljubljana](http://www.seat61.com/Slovenia.htm#London to Ljubljana) with an overnight stop in Munich, and then take the [train to Most Na Soci](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 59)](http://www.bohinj.si/design/uploads/vozniredivalpah.pdf). Jack Hare did this in 2015 and enjoyed it, though it can be more expensive than flying.
