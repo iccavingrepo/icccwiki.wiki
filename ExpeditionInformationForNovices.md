@@ -56,7 +56,9 @@ Ryanair fly from London Stansted to Trieste Airport (actually near Gorizia in It
 
 From Trieste Airport take the bus to Goricia. Then you have three options:
 1. Bus to Nova Gorica bus station (very frequent), and [take the bus to Tolmin (pg 56)](http://www.bohinj.si/design/uploads/vozniredivalpah.pdf). This is quite easy, but be aware that there are fewer buses on Saturday and very few on Sunday.
+
 2. Bus to Nova Gorica Train station (just across the border), walk to the train station and take the [train to Most Na Soci](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 59)](http://www.bohinj.si/design/uploads/vozniredivalpah.pdf)
+
 3. Hitch hike.
 
 ### Flying to Venice Marco Polo
@@ -67,7 +69,9 @@ Note there are two 'Venice' airports, Marco Polo and Treviso - the latter is che
 
 Easyjet do flights from Gatwick ands Stansted which are surprisingly expensive from London (£90 one way) but quite cheap the other way (£40). From the airport, take the bus to Ljubjana, and then you have three options:
 1. [Bus to Tolmin](https://www.ap-ljubljana.si)
+
 2. [train to Most Na Soci, via Jesenice](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 59)](http://www.bohinj.si/design/uploads/vozniredivalpah.pdf)
+
 3. Hitch hike
 ### Train to Most Na Soci
 
@@ -76,6 +80,7 @@ If you don't like flying, or want a more leisurely journey, you can take the [tr
 ## Kit List
 
 Here is the rather long annual kit guide for freshers going to Slov. There is no TLDR, you should read it all and make sure you are prepared.​​
+
 Places to buy stuff: Decathlon, Mountain Warehouse, Primark, TK Maxx, online (but be careful you know what you're buying!)
 You can always ask someone for help!
 
@@ -134,4 +139,6 @@ Note on clothes: Temperature is from ~just subzero (but feeling lower at altitud
 
 Bivi: A shakehole (depression in the ground) where we cook, eat and doss on the plateau. People usually hang out here if they're not sleeping, caving or getting some chapters in.
 
-Hollow Mountain: A nick name for Migovec, the mountain which contains the cave system we explore.
+Doss: To sit in the bivi, doing very little activity and recovering from caving or accidentally thinking about caving.
+
+Hollow Mountain: A nick-name for Migovec, the mountain which contains the cave system we explore.
