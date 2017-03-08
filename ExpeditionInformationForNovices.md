@@ -72,7 +72,7 @@ Easyjet do flights from Gatwick ands Stansted which are surprisingly expensive f
 
 1. [Bus to Tolmin](https://www.ap-ljubljana.si)
 
-2. [train to Most Na Soci, via Jesenice](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 59)](http://www.bohinj.si/design/uploads/vozniredivalpah.pdf)
+2. [Train to Most Na Soci, via Jesenice](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 59)](http://www.bohinj.si/design/uploads/vozniredivalpah.pdf)
 
 3. Hitch hike
 
