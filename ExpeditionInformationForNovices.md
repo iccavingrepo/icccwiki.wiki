@@ -31,10 +31,24 @@ http://www.maya-bn.si/eng/
 The Tolmin caving club:
 http://www.pdtolmin.si/index.php?option=com_content&task=view&id=19&Itemid=32
 The only real tourist cave is Zadlaška or Dantejeva cave, the Renaissance poet Dante Alighieri supposedly found inspiration for the terrifying images of his Inferno. Also cave Mala Boka, but only for more fit tourists.
-In Tolmin area there is the deepest cave in Slovenia called Čehi II (depth: 1502m) on mountain Rombon in Kanin area near Bovec. Sistem Mala Boka is on the second place with 1319m depth. On the 7th place is Sistem Mig with depth 970m. The longest cave in Tolmin are Sistem Mig (11300m) on the 5th place and Pološka jama with it`s longitude 10800m it is on the 6th place in Slovenia.
+In Tolmin area there is the deepest cave in Slovenia called Čehi II (depth: 1502m) on mountain Rombon in Kanin area near Bovec. Sistem Mala Boka is on the second place with 1319m depth. On the 7th place is Sistem Mig with depth 970m. The longest cave in Tolmin are Sistem Mig (11,300m) on the 5th place and Pološka jama, which is 10,800m long, is in the 6th place in Slovenia.
 The ICCC expedition will be on a mountain called Tolminski Migovec (Mig).
 
-### How to get to Tolmin
+## How to get to Tolmin
+
+### Minibus
+
+The minibus is the cheapest options and involves the least effort. Everyone pays for the minibus regardless (we have to get all the kit to Slovenia!) and although it's a long journey, you will get there without having to negotiate any public transport. Highly recommended for novices.
+
+### Flying to Venice
+
+### Flying to Trieste
+
+### Flying to Ljubljana 
+
+### Train to Most Na Soci
+
+If you don't like flying, or want a more leisurely journey, you can take the [train to Ljubljana](http://www.seat61.com/Slovenia.htm#London to Ljubljana) with an overnight stop in Munich, and then take the train to Most Na Soci. From Most na Soci, take the bus to Tolmin. Jack Hare did this in 2015 and enjoyed it, though it can be more expensive than flying.
  
 ## Glossary:
 
