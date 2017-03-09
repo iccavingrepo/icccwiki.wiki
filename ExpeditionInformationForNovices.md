@@ -8,6 +8,7 @@ On this page you will find information about the annual JSPDT/ICCC expedition to
 * [Location Information](#location-information)
 * [How to get to Tolmin](#how-to-get-to-tolmin)
 * [Kit List](#kit-list)
+* [Life on the Mountain](#life-on-the-mountain)
 * [Glossary](#glossary)
 
 
@@ -146,10 +147,36 @@ Note on clothes: Temperature is from ~just subzero (but feeling lower at altitud
 * Don't worry too much. Many notable idiots have survived on the mountain.
 * All your personal kit not including caving kit should fit into your rucksack.
 
+## Life on the Mountain
+
+Everyone's experience of expo is different, but this section is meant to give you a flavour of what living on the mountain is like, and most importantly to give you a reasonable expectations for your first expedition.
+
+The first few days of the expedition are spent carrying food and equipment up the mountain. We park the minibus at the mountain hamlet of Ravne, and unload it into a barn provided by a friendly local family. Then you load up your personal items and tent, and start the walk 1000 m up the mountain. The walk begins in the woods with winding switchbacks, before breaking out into high alpine meadows at the Shepherd's Huts, where there is fresh water and hopefully some snacks. After this, the path climbs rapidly up the side of Migovec, crossing scree slopes and patches of nettles before arriving on the plateau, an undulating landscape dotted with shakeholes, dwarf pine and sunbathing cavers.
+
+After pitching your tent, you might decide to go back down and get your caving kit, or some food. You'll return to the bivi in time for dinner, cooked on a petrol stove, and probably sleep soundly after a day of walking up and down the mountain. On subsequent days there's still lots to bring up - food, rope, bolts, drills, survey instruments and snacks! The carrying is an essential part of expo - not only is it the only way to get equipment up the mountain, it also gets you fit for the expedition to come. By the end of expo you'll notice how much faster you are walking up and down the mountain, proof of your improved fitness.
+
+Soon, however, the caving will begin. First the caves need to be rerigged - the rope is often left in the cave, but pulled up to stop water damaging it. You'll join an experienced caver on a 'bounce' trip, going down to rerig and back out again, without doing any exploration. Again, this is essential to improve your skills and get you used to long days out. The pushing front in Primadonna is 600 m below the surface, but most caves in Yorkshire are only a hundred metres deep. You'll be exhausted after a day of caving, but you'll notice immediately how much your SRT improves.
+
+Back on the surface you can watch the sunset with the rest of the expedition at the Sunset Spot, a patch of grass overlooking the mountains to the west where the sun goes down. As the moon rises each night you'll see it wax and wane - if you stay for four weeks you'll see an entire cycle of the moon, something you've probably never looked for before. Every night the food is hot, filling and delicious and a range of 'cocktails' satisfy your thirst, supplemented by popcorn and delicious puddings.
+
+It's not all about the deep caving - each year we do a lot of work surface bashing, looking for new cave entrances on the surface. Often these have to be dug out with trowels and dig trays, and it's a fun day out going across the plateau looking for new leads. On some days you might just want to relax, reading a book or preparing food, adjusting the tarpaulins that catch our drinking water or digging snow to make slushies with. You can walk down to Tolmin and spend the night at the youth hostel if you need a shower or the company of non-cavers, or you could walk across to a mountain hut and buy a huge wheel of the local cheese - sure to make you popular in the bivi!
+
+If you do well on the bounce trips, you may find yourself wanting to go pushing - looking for new cave passage underground. Pushing trips are organised ad-hoc, and it helps to be keen if you want to do it. More experienced cavers often will have some idea where to look from studying the maps, discussing with others or some crazed intuition. We usually push in teams of two, and you need to go with someone who knows the way, so you'll need to find a more experienced caver to take you. They will be more than happy to have someone along to carry all the tinned fish and rope, but they also want to train you up so that you can lead other new cavers in future years. Because there are only a few experienced cavers, you might not be able to go pushing every time you want to - be patient, stay keen and you will get the chance. If you can't go pushing one day, make sure you have a chance to go caving anyway, to boost your SRT skills and make any exploration you do more enjoyable. If someone isn't willing to go pushing with you because they're too exhausted, you might still be able to tempt them to do a bounce trip into some other part of the system.
+
+At the end of expo, everything has to come back down the mountain, and there are usually around three days of carries to load up the minibus before we drive back to the UK. You'll smell awful, have strange bruises and cuts covering your entire body, but you'll have done something remarkable with your summer that very few people ever get to experience, and as the minibus drives back through Europe you'll already be planning to join us again next year.
+
 ## Glossary:
 
 Bivi: A shakehole (depression in the ground) where we cook, eat and doss on the plateau. People usually hang out here if they're not sleeping, caving or getting some chapters in.
 
+Bounce trip: A trip down and back up a known part of the system, with no intention of pushing.
+
 Doss: To sit in the bivi, doing very little activity and recovering from caving or accidentally thinking about caving.
 
+Expo: The Expedition
+
 Hollow Mountain: A nick-name for Migovec, the mountain which contains the cave system we explore.
+
+Lead: A potential new cave passage.
+
+Pushing: Checking out a lead to see if it goes anywhere.
