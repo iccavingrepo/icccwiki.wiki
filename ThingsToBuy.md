@@ -3,18 +3,9 @@ Date: 01-01-2000
 Title: ThingsToBuy
 Type: wiki
 
-
-
-**Tesco** is where 1 in 6 British pounds are spent. There is a Mega
-Tesco at Earls Court, at the end of the M4 (where we turn off for the
-SWCC), near Warwick off the M40 and next to Derby where we come off the
-M1. This is why the caving club spends roughly 5 in 6 pounds at Tesco.
+Morrisons tends to be cheapest followed by Tesco. Lidl/Aldi can spurn you with a lack of basic key items.
 
 [SuperStoresLocations](SuperStoresLocations)
-
-
-
-
 
 Breakfast
 ---------
@@ -31,10 +22,6 @@ Cooked breakfast is the norm:
 -   Mushrooms (1 big pack per day for a full trip)
 -   Toast (See bread below)
 
-
-
-
-
 Suppers
 -------
 
@@ -47,10 +34,6 @@ Suppers
 -   **Pasta Sauce**: Get Olive oil, garlic, onion, celery, tinned toms,
     peppers, aubergine, mushrooms.
 
-
-
-
-
 Cave Snacks
 -----------
 
@@ -62,20 +45,12 @@ Cave Snacks
 -   Recently trialed, beef jerky type stuff is pretty good (though
     take water)
 
-
-
-
-
 Bread
 -----
 
 -   Medium slice is just right
 -   Generally 2/3 a loaf per person per weekend (YMMV)
 -   Generally 2/3 wholemeal, 1/3 white for the traditional lads
-
-
-
-
 
 Misc things
 -----------
