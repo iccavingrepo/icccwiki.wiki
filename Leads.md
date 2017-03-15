@@ -3,131 +3,120 @@ Date: 01-01-2000
 Title: Leads
 Type: wiki
 
+A summary and description of leads in System Migovec.
 
-GW / Vrtnarija
---------------
+[TOC]
 
-### Leopard
+## Primadona
 
-     (Bottom of Zimmer), last visit 2004
+### Open
 
+### Climbs
 
+### Digs
 
+### Constrictions
 
+### Ducks/Sumps
 
-------------------------------------------------------------------------
+### Unknown
 
-### Captain Kangaroo - Traverse + Mud Slump
+## Vrtnarija
 
-**Desc** From Traverse chamber (10m pitch after Bonus chamber), traverse
+### Open
+
+### Climbs
+
+##### Smashed Swede
+
+**Description**  
+Above head of Laurel, passageway can be seen departing in the
+distance. Stefan broke his leg here attempting it as a climb. Close to
+'The Lost World' in sys-mig.
+
+##### Rizla Rift
+
+**Description**  
+From enormous jammed boulder rebelay on Laurel, rift disappears
+off and above. Requires protection. Noticed by Tetley, Derig 2005.
+
+### Digs
+
+##### Captain Kangaroo - Traverse + Mud Slump
+
+**Description**  
+From Traverse chamber (10m pitch after Bonus chamber), traverse
 round to rift that leads off. 20m later you arrive at a dodgy freeclimb
 into a second, sandy floored chamber. Follow the rift leading off to a
 pitch head (left rigged 2005). Descending a couple of metres arrives in
 a rift, which continues. Tight but passable.
 
-Descending all the way (\~8m from pitch head) takes you into a mud sump,
+Descending all the way (~8m from pitch head) takes you into a mud sump,
 obviously perched. A low crawl leads off to terminate at a wall.
 Possible dig.
 
+**Author(s)**  
 Jarv, 2005
 
+### Constrictions
 
+##### Captain Kangaroo - Olympic Rift
 
-
-
-------------------------------------------------------------------------
-
-### Captain Kangaroo - Olympic Rift
-
-**Desc** very end of Captain K; rift becomes increasingly tight. Large
+**Description**  
+Very end of Captain K; rift becomes increasingly tight. Large
 echo beyond, drafting. Something very large. Rift was forced to this
 point with hammer + mad Polish cave diver.
 
+**Author(s)**  
 Jarv, from Rik's description of 2005
 
+### Ducks/Sumps
 
+### Unknown
 
+##### Leopard
 
+(Bottom of Zimmer), last visit 2004
 
-------------------------------------------------------------------------
+## Sys Mig
 
-### Rizla Rift
+### Open
 
-**Desc** from enormous jammed boulder rebelay on Laurel, rift disappears
-off and above. Requires protection. Noticed by Tetley, Derig 2005.
+##### Leki Pot
 
-
-
-
-
-------------------------------------------------------------------------
-
-### Smashed Swede
-
-**Desc** Above head of Laurel, passageway can be seen departing in the
-distance. Stefan broke his leg here attempting it as a climb. Close to
-'The Lost World' in sys-mig.
-
-
-
-
-
-Sys Mig
--------
-
-### Plop
-
-     (NCB Passage), last visit 1996?
-
-
-
-
-
-------------------------------------------------------------------------
-
-### Spiny Norman
-
-     (M16), last visit?
-
-
-
-
-
-------------------------------------------------------------------------
-
-### Leki Pot
-
-**Location** Leki Pot is at the west end of NCB passage, on the north
+**Location**  
+Leki Pot is at the west end of NCB passage, on the north
 side (right as you go in), just before the last big pitch off NCB.
 Description
 
 A small shitty, spiky passage leads to an 8m pitch. At the bottom the
 pitch, about 2m off the floor, there is a small tube, about 3m long,
-which breaks out into a \~25m dry pitch.
+which breaks out into a ~25m dry pitch.
 
-**Rigging Guide** Sling round a natural for the 8m pitch. Possibly, a
-sling could be useful for getting into the tube. The \~25m pitch is
+**Rigging Guide**  
+Sling round a natural for the 8m pitch. Possibly, a
+sling could be useful for getting into the tube. The ~25m pitch is
 unbolted. State of Exploration
 
-The \~25m pitch has not been descended. On either side of the pitch
+The ~25m pitch has not been descended. On either side of the pitch
 there are two large windows which could lead to horizontal passages.
 This will require traversing round the top of the pitch (bolting).
 Survey details
 
-stn leki.2 is a bolt mark at the top of the \~25m pitch.
+stn leki.2 is a bolt mark at the top of the ~25m pitch.
 
-Author(s): Jan Evetts, 2000
+**Author(s)**  
+Jan Evetts, 2000
 
+### Climbs
 
+### Digs
 
+### Constrictions
 
+##### Obelix
 
-------------------------------------------------------------------------
-
-### Obelix
-
-**Location**
-
+**Location**  
 Follow Exhibition Rd past Spirit of Elvis. Climb down large boulder
 climb, follow Exhibition road round to the left and the first pitch on
 the left is Skalar. Descend Skalar and enter rift (Dogmatix). At the end
@@ -145,8 +134,7 @@ wide) which curves round to the left. Following this passage leads to a
 small pitch (Getafix) on the left. Continuing the passage straight on
 leads to top of undecended pitch.
 
-**Rigging Guide**
-
+**Rigging Guide**  
 -   95m rope
 -   large sling
 -   6 hangers and maillons
@@ -159,8 +147,7 @@ to the final bolt hang. Those of a nervous dipsotion may wish to take a
 hammer to the scary sharp rock close to the rope immediately beneath the
 final bolt.
 
-**State of Exploration**
-
+**State of Exploration**  
 The small pitch at the bottom of Obelix leads to a small rift, probably
 too small but might be passable after hammering. An undescended pitch
 exists next to survey station Obelix.12 (see above), around 25m.Getafix
@@ -170,30 +157,24 @@ around 50m away. Survey details
 Survey station 12 is a carbide mark next to the tag at the pitch head
 found by following the passage from the base of Obelix.
 
-Author(s): Thomas Ayles and Clewin Griffith, 2000
+**Author(s)**  
+Thomas Ayles and Clewin Griffith, 2000
 
+##### Getafix
 
-
-
-
-------------------------------------------------------------------------
-
-### Getafix
-
-**Location** Getafix is found by following the passage at the base of
+**Location**  
+Getafix is found by following the passage at the base of
 Obelix to a opening in the left side wall immediately before a 1.5m
 climb up to near survey station 12.
 
-**Description**
-
+**Description**  
 Getafix is two small pitches, the first a hang of around 5m, the next
 around 8m, leading to three merged chambers with an interesting pool
 formation, mud-marks on the otherwise clean-washed walls and small
 highly polished multi-coloured pebbles. Three rifts lead on from each of
 the three chambers (see later).
 
-**Rigging Guide**
-
+**Rigging Guide**  
 -   25m rope
 -   3 hangers and maillons
 -   rope protector (not entirely necessary...)
@@ -210,73 +191,65 @@ require artistic rigging/bolting. The survey shows that this rift is
 heading towards the Paradiso series (145 Mag.) around 50m away and is as
 such an interesting lead.
 
-**Survey details**
-
+**Survey details**  
 Station 1 is a pencilled in started bolt next to the rift lead, stations
 6, 8 & 10 are the bolts from the bottom up and station 14 is Obelix
 station 14.
 
-Authors: Thomas Ayles and Clewin Griffith, 2000
+**Author(s)**  
+Thomas Ayles and Clewin Griffith, 2000
 
+### Ducks/Sumps
 
+### Unknown
 
+##### Plop
 
+(NCB Passage), last visit 1996?
 
-------------------------------------------------------------------------
+##### Spiny Norman
 
-Small Caves
------------
+(M16), last visit?
 
-### U-Bend
+## Small Caves
 
+##### U-Bend
+
+**Description**  
 Go in and get to the main pitch, current lead is towards Pri Madoni
 about 20m down into a rift. Last progress was done with bang because it
 got tight but before the bang I squeezed through to about my waist and
 saw a tube going along and down.
 
+**Author(s)**  
 Sandeep Mavadia, 2005
 
+##### Hawk Cave
 
-
-
-
-------------------------------------------------------------------------
-
-### Hawk Cave
-
-**Desc** Descend cave from single bolt belay, natural thread backup,
+**Description**  
+Descend cave from single bolt belay, natural thread backup,
 rebelay on cleft in rock. Passages off in many directions; long phreatic
 (?) crawl that ends at gravel pile. Seems to be traverse + continuation
 round to the left from the pitch-head / rebelay ledge. Very very briefly
 looked at after dropping the pitch due to inclement weather...
 
+**Author(s)**  
 Jarv, 2006
 
+##### Moth Cave
 
-
-
-
-------------------------------------------------------------------------
-
-### Moth Cave
-
+**Description**  
 Exciting prospect; dig heading East in protected cave between two large
 shakeholes above Hotel Tolminka.
 
+**Author(s)**  
 Jarv, 2006
 
+##### HairDryer / East Pole region?!
 
+##### Keyhole / Postcard
 
-
-
-------------------------------------------------------------------------
-
-### HairDryer / East Pole region?!
-
-------------------------------------------------------------------------
-
-### Keyhole / Postcard
-
+**Description**  
 Keyhole cave and postcard cave are very near the bivvy. The easyest way
 to describe them is to start from the edge of the shakehole with hare
 cave in. Facing towards primadoni direction hare cave is on the left
@@ -294,4 +267,5 @@ shape for a couplle of metres before ending in a choked small chamber.
 Not that interesting but a great entrance - would make a supurb start to
 a trip.
 
+**Author**  
 Ben Ogbourne, Written Spring 2007, remembered from 2004 expo
