@@ -11,11 +11,51 @@ A summary and description of leads in System Migovec.
 
 ### Open
 
+##### Smer 0
+
+**Description**  
+Undescended shafts in Smer 0. Smer 0 (south) is punctuated by a couple of undescended shafts. Unknown size or depth.
+
+**Author(s)**  
+Rhys
+
+##### Cattle Grid
+
+**Description**  
+Undescended pitch in Cattle Grid. Following the water beneath Knot Very Good leads to a ~6m pitch.
+
+**Author(s)**  
+Rhys
+
+##### Karstaway
+
+**Description**  
+Before the climb down to the lunch room in Karsaway, a chamber can be entered. Downwards in this chamber seems to reconnect to Karstaway but at the back a crawl leads off. Unexplored.
+
+**Author(s)**  
+Rhys
+
 ### Climbs
+
+##### Knot Very Good
+
+**Description**  
+In the Knot Very Good chamber, a climb up next to the Smer 0 south going passage could lead to a passage. When investigating a window on the other side I saw a large passage leading off here. It doesn't obviously immediately connect to Smer 0. Getting to it from above it complictaed by a concave ceiling and walls,and from below by chossy rock.  
+
+**Author(s)**  
+Rhys
 
 ### Digs
 
 ### Constrictions
+
+##### Crack For Mice
+
+**Description**  
+At the bottom of the intitial large pitch of Karstaway a small passage leads off (besided the obvious large continuation of Karstaway) At the end is a squeezey pitch-head above a ~5m drop. It has been bolted and rigged and Clare managed to get through. I (Rhys) also managed to get through briefly but then had some trouble getting back through again. Would not take much to enlarge it and the passage is large beyond and continues.
+
+**Author(s)**  
+Rhys
 
 ### Ducks/Sumps
 
@@ -25,7 +65,73 @@ A summary and description of leads in System Migovec.
 
 ### Open
 
+##### Lazarus
+
+**Description**  
+In Miles Underground on the left wall (looking deeper into the cave) possibly marked by a huge cairn (may be a large pile of boulders now) a crawl leads off. Its kind of halfway up the wall, on a ledge, hidden behind a boulder so its not easy to spot. Through the crawl a serious of small sand filled chambers are traversed eventually popping out into a much larger passage. A rift leads off and upwards to the right. A large chamber to the left has a continuation at the top (accesible without climbing probably?).
+
+**Author(s)**  
+Rhys
+
+##### Davey Jones' Locker
+
+**Description**  
+Follow the streamway in Sic Semper Tyrannis downstream. Past a small perched sump. The stream drops away into a huge chamber, climb over this and find a pitch at the end of the passage. Descend into a large boulder filled chamber. A way on down into the boulders eventually brings you to a crawl which ends in a large pitch. The bottom can't be seen because of the slope of the rock.  A large amount of water can be heard. Likely this is some connection with Lethe. It might enable you to bypass the sump (not sure what the blocker is really) at Lethe.
+
+**Author(s)**  
+Rhys
+
+##### Razor
+
+**Description**  
+Large rift at end of Guillotine/Razor in Minotaur Rift. After a fairly long crawl the passage breaks out into a large rift (30m high). Someone suggested that this probably just connects with Milky Way in some way but survey shows that at least theres some metres to be had here.
+
+**Author(s)**  
+Rhys
+
 ### Climbs
+
+##### Agatha
+
+**Description**  
+Following the streamway from Cuckoo's Nest upstream and up a series of climbs to bypass waterfalls brings you eventually to a waterfall that no one has yet climbed up. It is probably possible though. Next people to go should probably rig the climbs with hand lines as they are a bit sketchy.
+
+**Author(s)**  
+Rhys
+
+##### Jet Stream
+
+**Description**  
+At the apex of Jet Stream, it is possible to climb up rather than going down. Its not that big but it appears some of the draft is going this way. Bolts for protection as the wall is quite slanted most of the way up. 
+
+Also a crawl can be free climbed to which leads to the top of a small boulder filled chamber. Would need rope to safely descend into the chamber. It is possible that this is just the top of the boulder choke that you pass to get into Final Draft so it may go nowhere.
+
+**Author(s)**  
+Rhys
+
+##### Hoover Dam
+
+**Description**  
+Aven climb. Right at the end of Hoover Dam Drippy sloping aven, almost free climbable. There is a place further back as well where it might be possible to climb up out of the drips and rejoin higher up.
+
+**Author(s)**  
+Rhys
+
+##### To Infinity And Beyond
+
+**Description**  
+Aven climb. Rift gradually slopes upwards and narrows (1 or 2m wide), filling with boulders and debris. It is possible to free climb quite high in this but it gets scary. Seems to keep going, bolts needed for protection more than climbing.
+
+**Author(s)**  
+Rhys
+
+##### Empty quarter
+
+**Description**  
+Aven climb. Unknown height. (Clare/Oli for more info)
+
+**Author(s)**  
+Rhys
 
 ##### Smashed Swede
 
@@ -58,7 +164,41 @@ Possible dig.
 **Author(s)**  
 Jarv, 2005
 
+##### Minestrone/Kokain Lab
+
+**Description**  
+Two passage about 30m about pointing directly at each other. PAssage looks very similair on both sides so they likely connect. On the Kokain Lab side it seems like the continuation is in the floor somewhere and is filled with very large boulders. On the Minestrone side I think the passage gets very low (flat out crawl) and also has rocks in.
+
+Connecting them would create a possibly much easier route to the southern extensions via Big Rock/Balamory/Kokain.
+
+**Author(s)**  
+Rhys
+
+##### Salvation
+
+**Description**  
+In salvation (a sandy phreatic) at some point there is a junction where one way on is completely filled with sand. Would be an easy dig (lovely sand) but no way to know for how long you'd have to dig.
+
+**Author(s)**   
+Rhys
+
 ### Constrictions
+
+##### We Are Not Alone
+
+**Description**  
+We Are Not Alone leads off from Atlantis. At the end a squeeze leads into a larger chamber. I managed to pass through the squeeze and the passage continues as a bizarelly square shaped crawl with a rocky floor leading off. Small nodules of rock is the main crux of the squeeze so feather/wedges would make a big difference. 
+
+**Author(s)**  
+Rhys
+
+##### Choke A Bloke
+
+**Description**  
+Follow big passage (Meridian Way) south. At the end is a boulder choke a way on can be seen through a squeeze. Major obstacle is one small triangle of rock. Potential for use of explosives or even feather/wedges. (Oli/Clare for more info).
+
+**Author(s)**  
+Rhys
 
 ##### Captain Kangaroo - Olympic Rift
 
@@ -69,6 +209,46 @@ point with hammer + mad Polish cave diver.
 
 **Author(s)**  
 Jarv, from Rik's description of 2005
+
+##### Hoover Dam
+
+**Description**  
+Just before the aven climb at the end of Hoover Dam a crawling sized tube leads into the wall sloping steeply upwards. It's possible to follow this tube for a long way before there's a sudden vertical section downwards. It was too tight to pass. maybe if you start stripping. Not so obvious the passage improves beyond but it would seem odd for it just to close down.
+
+**Author(s)**  
+Rhys
+
+##### Slinging in the Rain
+
+**Description**  
+In the Slinging in the rain chamber (after the first small pitch) traverse over the next pitch via the right hand wall. A crawl leads off on the other side. The way is blocked by two large boulders. Likely would need some capping but the passage continues the same on the other side and hopefully would bypass the perched sump.
+
+**Author(s)**  
+Rhys
+
+##### Straight Jacket
+
+**Description**  
+Tight squeeze at end of tight streamway series. Clare was put off by it. Note more for posterity than suggestions that anyone should go back.
+
+**Author(s)**  
+Rhys
+
+##### Xanadu
+
+**Description**  
+Upstream wet and tight. Only really pushed by Mike though (who is quite large).
+
+**Author(s)**  
+Rhys
+
+##### Roaring
+
+**Description**  
+At the bottom of happy monday a small passage leads off someway above the floor. It has been climbed to and the end is constricted. Persuasive method used on it and its very close to being passable now. Strong draught.
+
+**Author(s)**  
+Rhys
 
 ### Ducks/Sumps
 
