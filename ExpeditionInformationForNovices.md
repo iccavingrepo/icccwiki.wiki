@@ -101,6 +101,8 @@ You can always ask someone for help!
 * (Optional) Dry Bags. Big ones for your clothes/electronics on the surface (tent leaks happen). Bin bag liners are an alternative. Lots of carrier bags good for separating dirty from clean stuff, keeping caving kit in
 * (Optional) Knee support - tubular bandages or other, particularly if >22 Yrs - very expensive to buy in Tolmin
 * (Optional) First Aid kit - club has a few, though ideal is to get a crush-proof beaker and assemble your own from spare bits 'n' bobs (include contact lens, personal medication, Compeed if you get blisters etc.).
+* (Optional): Sleeping bag liner (polyester or silk, Thermarest is a good brand). Very lightweight, adds warmth, and draught-proofs exposed feet/shoulders on warmer nights. For those who don't wash, stops you sticking to the sleeping bag. ~£10-£15 for polyester.
+
 
 ### Clothes
 * Walking Socks: Thick wool of polyester socks NOT cotton, at least two pairs. Wear instead of wetsocks underground. Get some liner socks and never have blisters again!
