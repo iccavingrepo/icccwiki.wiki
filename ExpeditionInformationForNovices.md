@@ -38,9 +38,9 @@ Tolmin is located in Slovenian Triglavski national park and its area provides ma
 
 ### The JSPDT
 
-[The Tolmin caving club](http://www.pdtolmin.si/odseki/jamarskas)
+[The Tolmin caving club](http://www.pdtolmin.si/odseki/jamarskas). 
 The only real tourist cave nearby is Zadlaška or Dantejeva cave, where the Renaissance poet Dante Alighieri supposedly found inspiration for the terrifying images of his Inferno. Also nearby is the cave Mala Boka, but only for more fit tourists.
-In Tolmin area there is the deepest cave in Slovenia called Čehi II (depth: 1502m) on mountain Rombon in Kanin area near Bovec. Sistem Mala Boka is on the second place with 1319m depth. On the 7th place is Sistem Mig with depth 970m. The longest cave in Tolmin are Sistem Mig (11,300m) on the 5th place and Pološka jama, which is 10,800m long, is in the 6th place in Slovenia.
+In Tolmin area there is the deepest cave in Slovenia called Čehi II (depth: 1502m) on mountain Rombon in Kanin area near Bovec. Sistem Mala Boka is on the second place with 1319m depth. On the 7th place is Sistem Mig with depth 970m. The longest caves in Tolmin are our own Sistem Mig (37,200m) and Pološka jama, which is 10,800m long, is in the 6th place in Slovenia.
 The ICCC expedition will be on a mountain called Tolminski Migovec (Mig).
 
 ## How to get to Tolmin
