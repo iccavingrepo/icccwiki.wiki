@@ -5,6 +5,8 @@ Title: Home
 
 Welcome to **ICCC's Useful Stuff** Wiki!
 
+Key pages are listed below. The full set of pages can be accessed in a menu tree by clicking "Expand menu" above. The small plusses can be clicked to reveal nested pages.
+
 **Organisation**
 
 *   [Running UK Trips](RunningTripsUK)
