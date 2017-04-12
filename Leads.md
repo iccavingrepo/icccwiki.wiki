@@ -15,25 +15,40 @@ A summary and description of leads in System Migovec.
 
 **Description**  
 Undescended shafts in Smer 0. Smer 0 (south) is punctuated by a couple of undescended shafts. Unknown size or depth.
+From Smer0, the gallery of varying dimensions is interrupted by climbs on loosely packed, flaky mud. The first rope heading into the ceiling leads to Smer1. Leads of Smer0 occur after an extensive boulder blockage. Far end of the passage is a large triple aven chamber well worth a look.
 
 **Author(s)**  
-Rhys
+Rhys, Tanguy
 
 ##### Cattle Grid
 
 **Description**  
-Undescended pitch in Cattle Grid. Following the water beneath Knot Very Good leads to a ~6m pitch.
+Undescended pitch in Cattle Grid. Following the water beneath Knot Very Good leads to a ~6m pitch. 
+Notes on access: alternatively, follow muddy crawl by the rope landing of Knot Very Good to access a network of mud plastered phreatic passages taking half of the water which goes to the undescended pitch in Knot Very Good. Bypasses dodgy climb.
 
 **Author(s)**  
-Rhys
+Rhys, Tanguy
 
 ##### Karstaway
 
 **Description**  
 Before the climb down to the lunch room in Karsaway, a chamber can be entered. Downwards in this chamber seems to reconnect to Karstaway but at the back a crawl leads off. Unexplored.
+From chamber, low passage at the far end (NW) leads in tight rift overlooking yet another way down to the Karstaway rift, closer to water chamber.
 
 **Author(s)**  
-Rhys
+Rhys, Tanguy
+
+##### Povezava 
+From Sejna Soba, a little way into the Povezava branch, turn right at carbide-marked junction to the head of a clean washed, water chamber. No signs of descent from the obvious pitch head, and unmarked on the 2011 survey. Exciting!
+
+**Author(s)**  
+Tanguy
+
+##### Déjà Vu
+From the Déjà Vu chamber below TTT pitch, follow the draught upwind to undescended 15-20m pitch. Spacious.
+
+**Author(s)**  
+Tanguy
 
 ### Climbs
 
@@ -44,6 +59,17 @@ In the Knot Very Good chamber, a climb up next to the Smer 0 south going passage
 
 **Author(s)**  
 Rhys
+
+##### Povezava 
+From Sejna Soba, a little way into the Povezava branch, go straight, with the strong draught at the carbide-marked junction to the head of a downclimb into Povezava aven. On the left side of the circular aven a cleft in the wall leads up 10m to a shadowy ledge and possible on-going passage. One of the most easterly leads of the Primadona passages.
+
+**Author(s)**  
+Tanguy
+
+##### Cloaca Maxima
+At the junction leading to the great aven turn left, upwind to a smaller 10m aven with possible continuation of the phreatic tube at the top. Rock of good quality, with plentiful ledges.
+**Author(s)**  
+Tanguy
 
 ### Digs
 
