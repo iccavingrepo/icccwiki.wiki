@@ -12,13 +12,13 @@ Ortho-rectified imagery is available for browsing on the following website:
 <http://www.geopedia.si/#T105_x408448_y114888_s12_b4>
 
 There several datasets are available for browsing, which include:
--a general map of land use (Topo), town boundaries, paths and points of interest at several different scales. 
+- a general map of land use (Topo), town boundaries, paths and points of interest at several different scales. 
 The smallest scale is relatively unhelpful, but the medium scale is worth a look to check access to certain areas of the plateau. 
 
 - a recent ortho-rectified (Ortofoto) image with (as of 2017) higher resolution than the conventional Gmaps or Gearth satellite imagery.
 Again worth a look for "armchair caving". The annual paths used by expedition members are resolvable, and so are most surface features, picked up and sometimes obscured by topographic shadowing.
 
--a Hillshade layer named 'Relief' extracted from the airborne Digital Elevation Model. 
+- a Hillshade layer named 'Relief' extracted from the airborne Digital Elevation Model. 
 This layer is the result of an operation involving an artificial illumination (NW,45° from zenith) and its angle of incidence relative to the topographic surface which highlights the texture of the DEM. 
 The DEM used here is too coarse to resolve the various shakeholes of the plateau which are the unmistakeable signature of exposed karst, but finer scale datasets are available which enable such features to appear clearer.
  
