@@ -11,6 +11,14 @@ A summary and description of leads in System Migovec.
 
 ### Open
 
+##### Alkatraz
+
+**Description**
+Under Alkatraz is a maze of passages, which eventually break out into a small chamber with a cairn and a chocolate bar wrapper. Although there are survey stations (Tetley), they don't appear on the survey. Following the water down leads to a wide, tall streamway that cascades down over short, free climbable drops. The water disappears into a small chamber with a crack in the floor, but the rift continues onto a chamber, with a ledge a few metres off the floor. There is a poorly placed spit and no evidence that anyone has been down. The rift continues on the other side of this chamber, and seems to go. A nice high level lead, with lots of surveying to be done.
+
+**Author**
+Jack
+
 ##### Smer 0
 
 **Description**  
@@ -32,19 +40,34 @@ Rhys, Tanguy
 ##### Karstaway
 
 **Description**  
-Before the climb down to the lunch room in Karsaway, a chamber can be entered. Downwards in this chamber seems to reconnect to Karstaway but at the back a crawl leads off. Unexplored.
+Before the climb down to the lunch room in Karstaway, a chamber can be entered. Downwards in this chamber seems to reconnect to Karstaway but at the back a crawl leads off. Unexplored.
 From chamber, low passage at the far end (NW) leads in tight rift overlooking yet another way down to the Karstaway rift, closer to water chamber.
 
 **Author(s)**  
 Rhys, Tanguy
 
+**Description**
+Between the water chamber and the first pitch of Mighty Fine Indeed are two undescended shafts. They can be reached through down climbs in the floor of the passage. One is a pitch in a wide rift, about ten metres deep. The second is a seemingly infinitely deep hading rift that needs to be bolted to be safely descended. Neither obviously connect up with the further development in Hall of the Mountain King.
+
+**Author**
+Jack
+
+##### What a Coincidence
+**Description**
+Half-way between Hall of the Mountain King and (presumably, but as of 2016 unconfirmed) Ajdovscina there is an undescended pitch in a low chamber with a dark brown mud floor. The exploration continued over the top, following a narrow streamway upstream, but the water flows down the pitch and presumably onwards from there. There is also still the confusion about where the far end of What a Coincidence ties in, and this is effectively a lead in itself.
+
+**Author**
+Jack
+
 ##### Povezava 
+**Description**
 From Sejna Soba, a little way into the Povezava branch, turn right at carbide-marked junction to the head of a clean washed, water chamber. No signs of descent from the obvious pitch head, and unmarked on the 2011 survey. Exciting!
 
 **Author(s)**  
 Tanguy
 
 ##### Déjà Vu
+**Description**
 From the Déjà Vu chamber below TTT pitch, follow the draught upwind to undescended 15-20m pitch. Spacious.
 
 **Author(s)**  
