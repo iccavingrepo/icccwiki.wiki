@@ -38,7 +38,7 @@ Tolmin is located in Slovenian Triglavski national park and its area provides ma
 
 ### The JSPDT
 
-[The Tolmin caving club](http://www.pdtolmin.si/odseki/jamarskas). 
+[The Tolmin caving club](http://www.pdtolmin.si/odseki/jamarskas).
 The only real tourist cave nearby is Zadlaška or Dantejeva cave, where the Renaissance poet Dante Alighieri supposedly found inspiration for the terrifying images of his Inferno. Also nearby is the cave Mala Boka, but only for more fit tourists.
 In Tolmin area there is the deepest cave in Slovenia called Čehi II (depth: 1502m) on mountain Rombon in Kanin area near Bovec. Sistem Mala Boka is on the second place with 1319m depth. On the 7th place is Sistem Mig with depth 970m. The longest caves in Tolmin are our own Sistem Mig (37,200m) and Pološka jama, which is 10,800m long, is in the 6th place in Slovenia.
 The ICCC expedition will be on a mountain called Tolminski Migovec (Mig).
@@ -136,12 +136,13 @@ Note on clothes: Temperature is from ~just subzero (but feeling lower at altitud
 * Phone – there is some dodgy 3g signal floating around on the mountain so it can be worth bringing a phone to check exam results/tell parents you're not dead etc. Don't forget a charging lead!
 
 ### Things you don't need on mountain
+* A laptop or tablet - you won't be able to charge it anyway as there's no 240 V AC, and even if there was, there's no spare electricity.
 * Cutlery/Plate (loads on mountain)
 * Soap (no spare water to wash) - but baby wipes are nice!
 * Mirror (don't torture yourself)
 
 ### Key points
-* Any questions ask someone!
+* Any questions: ask someone!
 * Don't worry too much. Many notable idiots have survived on the mountain.
 * All your personal kit not including caving kit should fit into your rucksack.
 
@@ -149,7 +150,7 @@ Note on clothes: Temperature is from ~just subzero (but feeling lower at altitud
 
 Everyone's experience of expo is different, but this section is meant to give you a flavour of what living on the mountain is like, and most importantly to give you a reasonable expectations for your first expedition.
 
-The first few days of the expedition are spent carrying food and equipment up the mountain. We park the minibus at the mountain hamlet of Ravne, and unload it into a barn provided by a friendly local family. Then you load up your personal items and tent, and start the walk 1000 m up the mountain. The walk begins in the woods with winding switchbacks, before breaking out into high alpine meadows at the Shepherd's Huts, where there is fresh water and hopefully some snacks. After this, the path climbs rapidly up the side of Migovec, crossing scree slopes and patches of nettles before arriving on the plateau, an undulating landscape dotted with shakeholes, dwarf pine and sunbathing cavers.
+The first few days of the expedition are spent carrying food and equipment up the mountain. We park the minibus at the mountain hamlet of Ravne, and unload it into a barn provided by a friendly local family (The Klobučar family, also known as the Skalars [farmers]). Then you load up your personal items and tent, and start the walk 1000 m up the mountain. The walk begins in the woods with winding switchbacks, before breaking out into high alpine meadows at the Shepherd's Huts, where there is fresh water and hopefully some snacks. After this, the path climbs rapidly up the side of Migovec, crossing scree slopes and patches of nettles before arriving on the plateau, an undulating landscape dotted with shakeholes, dwarf pine and sunbathing cavers.
 
 After pitching your tent, you might decide to go back down and get your caving kit, or some food. You'll return to the bivi in time for dinner, cooked on a petrol stove, and probably sleep soundly after a day of walking up and down the mountain. On subsequent days there's still lots to bring up - food, rope, bolts, drills, survey instruments and snacks! The carrying is an essential part of expo - not only is it the only way to get equipment up the mountain, it also gets you fit for the expedition to come. By the end of expo you'll notice how much faster you are walking up and down the mountain, proof of your improved fitness.
 
