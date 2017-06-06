@@ -51,15 +51,22 @@ If you need help planning transport to or from Tolmin it's worth contacting an e
 
 The minibus is the cheapest options and involves the least effort. Everyone pays for the minibus regardless (we have to get all the kit to Slovenia!) and although it's a long journey, you will get there without having to negotiate any public transport. Highly recommended for novices.
 
+### Buses in Slovenia
+
+Many of the route descriptions below use Slovenian buses. These can be infrequent and the time depend a great deal on what day of the week it is - Sundays are usually not good days to travel! In [the big timetable](https://www.pzs.si/javno/javno/vozni-redi-v-alpah-2017.pdf), the buses have a code to say which day they run on, the translation is:
+
+D weekdays and Saturdays; D* weekdays; NP Sundays and holidays; NPS last day of holidays in the days of the school year; PSPP Mondays, Wednesdays and Fridays in the days of school holidays; SO
+Saturday; ŠPA weekdays in the days of school holidays from 1.9. to 30.6 .; ŠP1 weekdays in the days of school holidays; Š1 weekdays in the days of the school year; V every day; V1 daily from 1.7. to 31.8 ;
+
 ### Flying to Trieste
 
 Ryanair fly from London Stansted to Trieste Airport (actually near Gorizia in Italy). Ryanair don't fly every day, and the flights can get into Trieste quite late - not very good for getting to Tolmin, so check carefully. Currently they are quite cheap: £40 without any hold luggage.
 
 From Trieste Airport take the bus to Goricia. Then you have three options:
 
-1. Bus to Nova Gorica bus station (very frequent), and [take the bus to Tolmin (pg 56)](http://www.solcavsko.info/knjiznica/Vozni_red_2016.pdf). This is quite easy, but be aware that there are fewer buses on Saturday and very few on Sunday.
+1. Bus to Nova Gorica bus station (very frequent), and [take the bus to Tolmin (pg 58)](https://www.pzs.si/javno/javno/vozni-redi-v-alpah-2017.pdf). This is quite easy, but be aware that there are fewer buses on Saturday and very few on Sunday.
 
-2. Bus to Nova Gorica Train station (just across the border), walk to the train station and take the [train to Most Na Soci](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 59)](http://www.solcavsko.info/knjiznica/Vozni_red_2016.pdf)
+2. Bus to Nova Gorica Train station (just across the border), walk to the train station and take the [train to Most Na Soci](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 64)](https://www.pzs.si/javno/javno/vozni-redi-v-alpah-2017.pdf)
 
 3. Hitch hike.
 
@@ -73,13 +80,13 @@ Easyjet do flights from Gatwick ands Stansted which are surprisingly expensive f
 
 1. [Bus to Tolmin](https://www.ap-ljubljana.si)
 
-2. [Train to Most Na Soci, via Jesenice](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 59)](http://www.solcavsko.info/knjiznica/Vozni_red_2016.pdf)
+2. [Train to Most Na Soci, via Jesenice](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 64)](https://www.pzs.si/javno/javno/vozni-redi-v-alpah-2017.pdf)
 
 3. Hitch hike
 
 ### Train from London to Most na Soci
 
-If you don't like flying, or want a more leisurely journey, you can take the [train to Ljubljana](http://www.seat61.com/Slovenia.htm#London to Ljubljana) with an overnight stop in Munich, and then take the [train to Most Na Soci](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 59)](http://www.solcavsko.info/knjiznica/Vozni_red_2016.pdf). Jack Hare did this in 2015 and enjoyed it, though it can be more expensive than flying.
+If you don't like flying, or want a more leisurely journey, you can take the [train to Ljubljana](http://www.seat61.com/Slovenia.htm#London to Ljubljana) with an overnight stop in Munich, and then take the [train to Most Na Soci](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 59)](https://www.pzs.si/javno/javno/vozni-redi-v-alpah-2017.pdf). Jack Hare did this in 2015 and enjoyed it, though it can be more expensive than flying.
 
 ## Kit List
 
