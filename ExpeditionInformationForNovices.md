@@ -62,7 +62,7 @@ Saturday; ŠPA weekdays in the days of school holidays from 1.9. to 30.6 .; ŠP1
 
 Ryanair fly from London Stansted to Trieste Airport (actually near Gorizia in Italy). Ryanair don't fly every day, and the flights can get into Trieste quite late - not very good for getting to Tolmin, so check carefully. Currently they are quite cheap: £40 without any hold luggage.
 
-From Trieste Airport take the bus to Goricia. Then you have three options:
+From Trieste Airport take the bus to Gorizia. Then you have three options:
 
 1. Bus to Nova Gorica bus station (very frequent), and [take the bus to Tolmin (pg 58)](https://www.pzs.si/javno/javno/vozni-redi-v-alpah-2017.pdf). This is quite easy, but be aware that there are fewer buses on Saturday and very few on Sunday.
 
