@@ -1,4 +1,4 @@
-Path: Exploration
+Path: UK Exploration
 Date: 01-01-2000
 Title: Avalanche Inlet Gaping Gill
 Type: wiki
