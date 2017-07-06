@@ -20,9 +20,9 @@ Key pages are listed below. The full set of pages can be accessed in a menu tree
 *   [Union](Union)
 *   [London Car Hire](LondonCarHire)
 
-**Exploration**
+**UK Exploration**
 
-*   [AvalancheInletGapingGill](Avalanche Inlet Gaping Gill)
+*   [Avalanche Inlet Gaping Gill](AvalancheInletGapingGill)
 
 **Expeditions:**
 
