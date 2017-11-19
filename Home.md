@@ -61,7 +61,7 @@ Key pages are listed below. The full set of pages can be accessed in a menu tree
 
 **Other**
 
-*   [Club Songs](Club Songs)
+*   [Club Songs](ClubSongs.html)
 *   [Big Pitch Top Trumps](BigPitchTopTrumps)
 *   [Google Maps](GoogleMaps)
 *   [Photography Notes](PhotographyNotes)
