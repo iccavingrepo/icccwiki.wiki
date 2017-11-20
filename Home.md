@@ -64,11 +64,10 @@ Key pages are listed below. The full set of pages can be accessed in a menu tree
 *   [Club Songs](ClubSongs.html)
 *   [Google Maps](GoogleMaps)
 *   [Photography Notes](PhotographyNotes)
-*   [Caving Zen](Caving Zen)
-*   [Caving Quotes](Caving Quotes)
+*   [Caving Zen](CavingZen)
+*   [Caving Quotes](CavingQuotes)
 *   [TShirt](TShirt)
 *   [Quotes](Quotes)
-*   [ExCommittee](ExCommittee)
 *   [TheFirst25Years](TheFirst25Years)
 *   [ExpoFood](ExpoFood)
 *   [GREYCstoration](GREYCstoration) - params for GNU/free digital camera noise removal plugin
