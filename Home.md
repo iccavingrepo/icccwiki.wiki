@@ -30,7 +30,7 @@ Key pages are listed below. The full set of pages can be accessed in a menu tree
 
 **Tours**
 
-*   [Croatia2008](Croatia 2008) [Croatia2008Writeup](Croatia2008Writeup)
+*   [Croatia2008](Croatia2008) [Croatia2008Writeup](Croatia2008Writeup)
 *   [Sardinia](Sardinia) Easter2007
 
 **Guides**
