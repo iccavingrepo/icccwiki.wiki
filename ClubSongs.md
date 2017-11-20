@@ -3,17 +3,33 @@ Date: 01-01-2000
 Title: Club Songs
 Type: wiki
 
+A collection of songs either written or sung a lot by ICCC cavers.
+
 [TOC]
 
 ## Club Songs
 
-### Lead of Mine
+### Larry 
+Various Artists (2017 Slovenia Expedition)
+<pre>
 
+</pre>
+
+### Codeine 
+Celia Tinsley (2017 Slovenia Expedition)
+<pre>
+
+</pre>
+
+### Lead of Mine
+Rebecca Diss (2017 Slovenia Expedition)
 <pre>
 
 </pre>
 
 ### Captain Kangaroo
+
+Rick (2007?)
 
 <pre>
 I'm glad to see you're finally going pushing underground
@@ -46,8 +62,7 @@ Don't go pushing too far north, it's heading for space odyssey
 ### Dirty Old Rhyme, from Newsletter 18 Winter 1993
 
 <pre>
-Dirty Old Rhyme
--> To the tune of "Dirty Old Town"
+To the tune of "Dirty Old Town"
 
 I met my pals down the caving stores
 Drove up north in a clapped out van
