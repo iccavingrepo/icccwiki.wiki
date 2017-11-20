@@ -3,6 +3,16 @@ Date: 01-01-2000
 Title: Club Songs
 Type: wiki
 
+[TOC]
+
+## Club Songs
+
+### Lead of Mine
+
+<pre>
+
+</pre>
+
 ### Captain Kangaroo
 
 <pre>
@@ -139,6 +149,8 @@ Took up dancing instead:
 Tripped on a trailing bootlace
 And now he too is dead.
 </pre>
+
+## Other Classics
 
 ### Puff, the magic dragon
 
