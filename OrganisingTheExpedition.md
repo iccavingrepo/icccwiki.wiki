@@ -16,15 +16,51 @@ Never fear! Many notable idiots have organised expo, and you probably can as wel
 
 # Communication and Organisation
 
-All communication about expo should be done through the ic.caving gmail account. This is an invaluable, easy to search resource that you'll almost certainly need yourself. If someone emails you on a personal address, sends you a facebook message or writes on your face in marker pen when you're passed out in stores, respond via email from the club gmail account. If you've ever tried to search facebook messenger for what size through-bolts we bought two years ago, you'll appreciate why this is so important. By all means stick to facebook for things strictly in the present, like "Who wants to lick lithium grease off my fingers?", but if there's the faintest chance anyone will want to know about it in future, then keep it to the club gmail.
+All communication about expo should be done through the ic.caving gmail account. This is an invaluable, easy to search resource that you'll almost certainly need yourself. If someone emails you on a personal address, sends you a facebook message or writes on your face in marker pen when you're passed out in stores, respond via email from the club gmail account. If you've ever tried to search facebook messenger for what size through-bolts we bought two years ago, you'll appreciate why this is so important. By all means stick to facebook for things strictly in the present, like "Who wants to lick lithium grease off my fingers?", but if there's the faintest chance anyone will want to know about it in future, then keep it to the club gmail!
 
-The other advantage is that is stops old lags nagging you about what's been done for expo. Most of them have access to the gmail account so they can just log on, peek at what you've been doing then slink off without bothering you. It also helps to send frequent messages to the yahoo group, which gets most active around Slov time. This is again a better record of past discussions than facebook, and is a great way to get experienced old lags to offer advice.
+The other advantage is that is stops old lags nagging you about what's been done for expo. Most of them have access to the gmail account so they can just log on, peek at what you've been doing then slink off without bothering you. It also helps to send frequent messages to the yahoo group, which gets most active around Slov time. This is again a better record of past discussions than facebook, and is a great way to get experienced old lags to offer advice and help out.
 
 ### Some Key People You Might Not Have Talked To Much Before
 
 * Jana Carga: President of the JSPDT, former ICCC caver. Jana is invaluable at talking to the locals, sorting out places to stay, coordinating with the JSPDT on things like insurance, helicoptering food up and all sorts.
 * Andrej Fratnik: All round legend, very useful contact in Tolmin. Can be easier to contact him via Jana rather than directly, but good to have his mobile number when you get to Tolmin.
 * Dave Wilson: Dave has been on expo for a while, and he's very knowledgeable about most aspects of life on the mountain, but especially the electronics for the solar panels. He's always willing to offer advice, and you should follow it (or find someone who can to follow it for you!)
+
+# What to do when:
+
+## December:
+* Nominate an expo leader. Hopefully this is you, reading this document.
+* Start discussing where we want to push this year.
+* Get people keen, especially if they can drive or lead.
+
+## January:
+* Send out the sign up email. Use the long, detailed template that has evolved over the years.
+* Start writing the GPF application. Use google docs for easy copy and paste.
+* Speak personally to potential novices, convince them to come.
+
+## February:
+* Submit GPF application
+* Ask for deposits
+
+## March:
+* Book the minibus. Do it early to get priority!
+* Book the ferry. Use a likely license plate from the Union's list of 9 seaters.
+
+## April:
+* Ensure the inventory is typed up from last expo's log book.
+* Start buying lots of stuff, and preparing it, eg. soaking rope.
+
+## May:
+* Ensure the food list is typed up. Ask for more suggestions. Start buying the more obscure items on line.
+* Order all the caving hardware from Tony, Caving supplies etc. Because it is specialist, they won't be able to order it in last minute.
+
+## June:
+* Just keep going (in between exams...)
+
+## July:
+* Get everything done. It gets frantic, but it usually all comes together! Well labelled crates and a good inventory are key.
+
+
 
 # Dates
 
@@ -40,6 +76,8 @@ At the end of expo there's traditionally a party with the JSPDT. This party will
 # Funding
 
 ### Ghar Parau Foundation
+
+The deadline for this is often 28th February. This early deadline sets the timescale for many others things, such as sending out the sign up email, because the GPF wants a list of names. Most of the stuff can copied and pasted from previous years )the GPF are fine with this). Make sure you contact the referees in advance to ask for their permission to be listed.
 
 ### Union funding
 
@@ -80,7 +118,24 @@ Prior to 2017, we used the Skalar family's barn to store our equipment, but we h
 
 # Inventory
 
+A good inventory makes a huge difference/ We now have a big spreadsheet which contains almost everything.
+Some of the things on there are obscure - ask the yahoo groups what they are! Don't mark things as packed until they are actually in a crate - too easy to leave them in stores otherwise.
+
+Lots of equipment needs fettling:
+* Tents: waterproof a few weeks before on a sunny afternoon. Check you have enough waterproofing stuff (Nikwax, the powder is far cheaper than the premixed spray) before hand, apply liberally with a sponge. For communal tents, check all the poles and pegs are there!
+* Drills: Check they all work, no exposed wires. Fixing these is time consuming but several old lags have the skills.
+* Solar electronics. Lots of mysterious boxes here. Ask an old lag to show you through the list.
+* Batteries: The expedition needs lots of batteries, so check we have enough in good condition.
+
 # Food
+
+* Avoid glass jars at all costs. The best packaging is burnable packaging.
+* Online shopping are easy, but the substitutions are irritating - try to rent a van and go in person one weekend.
+* We used to go to Makro to get stuff, but the card has been lost. This would save money.
+* Now we shop as ASDA and LIDL (conviniently close in Clapham Junction). It makes for a grand day out.
+* Get obscure foodstuffs (dried mushrooms etc) off eBay before hand, or find a big wholefood store.
+* The JSPDT is sometimes able to get heavy foodstuffs airlifted in. They rarely know until a couple of weeks before expo - hold off buying rice, pasta and oil until the last moment. This is very much a big favour, so don't rely on it!
+
 
 # Insurance/JSPDT membership
 
@@ -90,3 +145,5 @@ Everyone going on expo should buy membership of the JSPDT. If you were a member 
 It's worth also thinking about insurance, and encouraging everyone to get their own. It's not at all clear what insurance, if any, the JSPDT membership provides, but certainly it won't cover extended hospital bills. Snowcard provide insurance that covers cave exploration in a country with a cave rescue (eg. Slov) and it's not that expensive for four weeks.
 
 # Pre Expo
+
+It's nice if some people go out early to set up the tarps, unpack the food barrels and negotiate with the dormice. It's not absolutely vital, but usually you can persuade some keen undergrads to head out and sort stuff out early. The Slovs can be very helpful with lifts etc.
