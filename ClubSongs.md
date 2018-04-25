@@ -24,7 +24,46 @@ Celia Tinsley (2017 Slovenia Expedition)
 ### Lead of Mine
 Rebecca Diss (2017 Slovenia Expedition)
 <pre>
+Lead of mine
+Someday you will die
+But I'll be close behind
+I'll follow you into the dark
 
+No headtorch light
+Or pitches to streamways wide
+Just my bum wedged so tight 
+in a rift, that's really sharp
+
+*Chorus*
+If the caving gods decide, that they are satisfied
+Block the entrance pitch, with a mighty landslide
+If there's no way beyond, when we reach the front
+Then I won't turn back, oh no I won't
+
+At Imperial
+I drank too much alcohol
+I got liver damage 
+From a dodgy home brew
+
+And I held my tum
+as they told me, Hun
+Beer is the heart of caving
+So I never looked back
+
+*Chorus*
+
+You and me
+Were the last ones to see
+That pitch so dangly
+With no hope to push on
+
+And now we're all worn down
+The time for slop is now
+There's nothing to cry about
+'Cause we'll be in the bivi soon
+Under the brightest of moons
+
+*Chorus*
 </pre>
 
 ### Captain Kangaroo
