@@ -3,8 +3,6 @@ Date: 01-01-2000
 Title: TShirt
 Type: wiki
 
-
-
 [T-shirt Drafts and Designs on the
 PhotoArchive](http://www.union.ic.ac.uk/rcc/caving/photo_archive/t-shirt/dirindex.html)
 
@@ -17,7 +15,7 @@ PhotoArchive](http://www.union.ic.ac.uk/rcc/caving/photo_archive/t-shirt/dirinde
 **2005** shirt design
 <http://www.union.ic.ac.uk/rcc/caving/photo_archive/t-shirt/back_mockup.html>
 
-Was printed with ???. Cost was \~Ł10 per t-shirt, about Ł15 for a Hoody.
+Was printed with ???. Cost was \~£10 per t-shirt, about £15 for a Hoody.
 Three colours, including an opaque white. Alignment was good (&lt;1mm),
 and screen-print has shown to be extremely hard wearing. Max.
 screenprint size was just sub A3.
@@ -28,4 +26,4 @@ screenprint size was just sub A3.
 Was printed with [Megashirts](http://www.erewhon.co.uk/), two
 colours front & back. No alignment as monochrome print. Resolution of
 print was below that of the 2004 design - lots of ink bleed. But they
-were incredibly cheap - Ł5 per t-shirt. Tel: 01797 363 499
+were incredibly cheap - £5 per t-shirt. Tel: 01797 363 499
