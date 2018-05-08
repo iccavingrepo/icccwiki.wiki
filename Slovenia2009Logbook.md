@@ -141,23 +141,3 @@ Logbook
 Imperial College Caving Club Wiki /
 [Main]( /
 Slovenia2009Logbook
-
-
-
-
-
-[Edit](Slovenia2009Logbook?action=edit)
--
-[History](Slovenia2009Logbook?action=diff)
--
-[Print](Slovenia2009Logbook?action=print)
-- [Recent
-Changes](RecentChanges)
--
-[Search](https://union.ic.ac.uk/rcc/caving/old/wiki/edit.php?n=Site.Search)
-
-
-
-
-
-Page last modified on October 08, 2009, at 11:39 PM
