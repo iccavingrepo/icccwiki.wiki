@@ -6,21 +6,15 @@ Tolminski Migovec is at: Lat/Long: N 46d15' E 013d45' or 46.25 15.75 [Google Sat
 
 [Information for Novices](ExpeditionInformationForNovices)
 
+## Organisation
+- [Organising the Expedition](OrganisingTheExpedition)
+- [UgCampMusic](UgCampMusic) - add your own requests!
+
 ## Exploration
-- [OriginalSourceExplorationNotes](OriginalSourceExplorationNotes)
 - [Leads](Leads) - Says it all really...
-- [OneBoyAndHisJammer](OneBoyAndHisJammer) - Jarv's Autumn 2006 Pushing Trip
 - [AndysTrekNorthofKuk](AndysTrekNorthofKuk) - Info on the northern plateau
 - [AreaKCoords](AreaKCoords) - text version of this also around
 - [AreaKExecutiveGuide](AreaKExecutiveGuide) - take from report
-
-## Organisation
-- [Organising the Expedition](OrganisingTheExpedition)
-- [Slovenia2007Organisation](Slovenia2007Organisation)
-- [Slovenia2007Logbook](Slovenia2007Logbook)
-- [Slovenia2007InitialReport](Slovenia2007InitialReport)
-- [Slovenia2009Logbook](Slovenia2009Logbook)
-- [UgCampMusic](UgCampMusic) - add your own requests!
 
 ## Drawing Surveys
 - [SlovenianTranslations](SlovenianTranslations) - translations for surveys
@@ -28,3 +22,11 @@ Tolminski Migovec is at: Lat/Long: N 46d15' E 013d45' or 46.25 15.75 [Google Sat
 - [SlovCoordinateSystem](SlovCoordinateSystem) - work in progress
 - [SlovTrigPoints](SlovTrigPoints) - list from Zdenko
 - [SatelliteImagery](SatelliteImagery) - work in progress. Maybe buy some data?
+
+## Logs and History
+- [Slovenia2007Organisation](Slovenia2007Organisation)
+- [Slovenia2007Logbook](Slovenia2007Logbook)
+- [Slovenia2007InitialReport](Slovenia2007InitialReport)
+- [Slovenia2009Logbook](Slovenia2009Logbook)
+- [OneBoyAndHisJammer](OneBoyAndHisJammer) - Jarv's Autumn 2006 Pushing Trip
+- [OriginalSourceExplorationNotes](OriginalSourceExplorationNotes)
