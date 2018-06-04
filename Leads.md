@@ -23,19 +23,27 @@ Jack
 
 **Description**  
 Undescended shafts in Smer 0. Smer 0 (south) is punctuated by a couple of undescended shafts. Unknown size or depth.
-From Smer0, the gallery of varying dimensions is interrupted by climbs on loosely packed, flaky mud. The first rope heading into the ceiling leads to Smer1. Leads of Smer0 occur after an extensive boulder blockage. Far end of the passage is a large triple aven chamber well worth a look.
+From Smer0, the gallery of varying dimensions is interrupted by climbs on loosely packed, flaky mud. The first rope heading into the ceiling leads to Smer1. Leads of Smer0 occur after an extensive boulder blockage. Far end of the passage is a large triple aven chamber well worth a look. 
+
+First obvious pitch descended to Jack of Hearts streamway.
 
 **Author(s)**  
 Rhys, Tanguy
 
-##### Cattle Grid
+##### Sweet Baby Jesus
+A hole in the floor of the Sweet Baby Jesus pitch, unpushed as yet.
+At junction with phreatic tube, the right hand passage bends away to the right, and it unpushed.
+
+**Author(s)** 
+Rhys, Tanguy
+
+##### Alabaster
 
 **Description**  
-Undescended pitch in Cattle Grid. Following the water beneath Knot Very Good leads to a ~6m pitch. 
-Notes on access: alternatively, follow muddy crawl by the rope landing of Knot Very Good to access a network of mud plastered phreatic passages taking half of the water which goes to the undescended pitch in Knot Very Good. Bypasses dodgy climb.
-
+Undescended pitch at end of Alabaster passage (P5 from large ledge). Very much ongoing.
+Just upstream of third Alabaster pitch, a climb up a narrow rift leads to a flat floored aven with sediment bank and haematite granules. Unclimbed
 **Author(s)**  
-Rhys, Tanguy
+Tanguy
 
 ##### Karstaway
 
@@ -46,29 +54,34 @@ From chamber, low passage at the far end (NW) leads in tight rift overlooking ye
 **Author(s)**  
 Rhys, Tanguy
 
-**Description**
-Between the water chamber and the first pitch of Mighty Fine Indeed are two undescended shafts. They can be reached through down climbs in the floor of the passage. One is a pitch in a wide rift, about ten metres deep. The second is a seemingly infinitely deep hading rift that needs to be bolted to be safely descended. Neither obviously connect up with the further development in Hall of the Mountain King.
 
-**Author**
-Jack
-
-##### What a Coincidence
-**Description**
-Half-way between Hall of the Mountain King and (presumably, but as of 2016 unconfirmed) Ajdovscina there is an undescended pitch in a low chamber with a dark brown mud floor. The exploration continued over the top, following a narrow streamway upstream, but the water flows down the pitch and presumably onwards from there. There is also still the confusion about where the far end of What a Coincidence ties in, and this is effectively a lead in itself.
-
-**Author**
-Jack
 
 ##### Povezava 
 **Description**
-From Sejna Soba, a little way into the Povezava branch, turn right at carbide-marked junction to the head of a clean washed, water chamber. No signs of descent from the obvious pitch head, and unmarked on the 2011 survey. Exciting!
+From Sejna Soba, follow TTT route past Povezava (10m diameter) aven, into rift. At climb up to avoid the stream and just before the grape-like formations, a muddy crawl leads off the right-hand wall. Followed for 4-5m in small chambers
 
 **Author(s)**  
 Tanguy
 
-##### Déjà Vu
+
+##### Mandare
 **Description**
-From the Déjà Vu chamber below TTT pitch, follow the draught upwind to undescended 15-20m pitch. Spacious.
+At the cross roads, the SE trending passage seems to continue at high level but requires a traverse line to be bolted and rigged (under the drops). Structurally the continuation of Stara Jama branch, if extended intersects the Alabaster passage. Speculate away!
+At very lowest level of cross-roads, possible to continue along the Batmere water to tight pitch head, possibly to another stream passage under Mandare? Requires some excavation to fit through.
+
+**Author(s)**  
+Tanguy
+
+##### Hammerhead
+**Description**
+At bottom of Hammerhead first pitch, water cascades down under boulders. The active waterway is unpushed.
+At bottom of the second pitch (Shonky) way down through boulders unpushed.
+
+**Author(s)**  
+Tanguy
+##### Hammerhead2
+**Description**
+At bottom of the P18 in Hammerhead (take off through window), tight immature meander leads off into west wall. Climb through boulders leads perhaps to P6-7. 
 
 **Author(s)**  
 Tanguy
