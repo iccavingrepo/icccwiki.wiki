@@ -51,12 +51,9 @@ The ICCC expedition will be on a mountain called Tolminski Migovec (Mig).
 
 If you need help planning transport to or from Tolmin it's worth contacting an experienced club member for help - there are some subtleties involving buses not running on certain days and other logistics that makes their advice useful.
 
-
-The minibus is the cheapest options and involves the least effort. Everyone pays for the minibus regardless (we have to get all the kit to Slovenia!) and although it's a long journey, you will get there without having to negotiate any public transport. Highly recommended for novices.
-
 ### Buses in Slovenia
 
-Many of the route descriptions below use Slovenian buses. These can be infrequent and the time depend a great deal on what day of the week it is - Sundays are usually not good days to travel! In [the big timetable](https://www.pzs.si/javno/javno/vozni-redi-v-alpah-2017.pdf), the buses have a code to say which day they run on, the translation is:
+Many of the route descriptions below use Slovenian buses. These can be infrequent and the time depend a great deal on what day of the week it is - Sundays are usually not good days to travel! In [the big timetable](http://www.bled.si/si/files/default/priloge/Vozni%20redi%20v%20Alpah%202018.pdf), the buses have a code to say which day they run on, the translation is:
 
 D weekdays and Saturdays; D* weekdays; NP Sundays and holidays; NPS last day of holidays in the days of the school year; PSPP Mondays, Wednesdays and Fridays in the days of school holidays; SO
 Saturday; ŠPA weekdays in the days of school holidays from 1.9. to 30.6 .; ŠP1 weekdays in the days of school holidays; Š1 weekdays in the days of the school year; V every day; V1 daily from 1.7. to 31.8 ;
