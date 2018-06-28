@@ -36,18 +36,21 @@ Tolmin is the closest town to Migovec, the mountain where the expedition is base
 
 Tolmin is located in Slovenian Triglavski national park and its area provides majestic waterfalls, fabulous river pools, the exceptional and inimitable Soča river, hidden ravines, mysterious springs, gorges and canyons, caves, unlimited trekking on nearby hills and mountains. There are also countless little corners emanating the charms that would make an attentive visitors pause for a while and watch in admiration.
 
+[General info](http://www.lto-sotocje.si/english)
+
+[Extreme organized sports activities around Tolmin](http://www.maya-bn.si/eng)
+
 ### The JSPDT
 
-[The Tolmin caving club](http://www.pdtolmin.si/odseki/jamarskas).
+[The Tolmin caving club](http://www.pdtolmin.si/index.php?option=com_content&task=view&id=19&Itemid=32)
 The only real tourist cave nearby is Zadlaška or Dantejeva cave, where the Renaissance poet Dante Alighieri supposedly found inspiration for the terrifying images of his Inferno. Also nearby is the cave Mala Boka, but only for more fit tourists.
-In Tolmin area there is the deepest cave in Slovenia called Čehi II (depth: 1502m) on mountain Rombon in Kanin area near Bovec. Sistem Mala Boka is on the second place with 1319m depth. On the 7th place is Sistem Mig with depth 970m. The longest caves in Tolmin are our own Sistem Mig (37,200m) and Pološka jama, which is 10,800m long, is in the 6th place in Slovenia.
+In Tolmin area there is the deepest cave in Slovenia called Čehi II (depth: 1502m) on mountain Rombon in Kanin area near Bovec. Sistem Mala Boka is on the second place with 1319m depth. On the 7th place is Sistem Mig with depth 970m. The longest cave in Tolmin are Sistem Mig (11,300m) on the 5th place and Pološka jama, which is 10,800m long, is in the 6th place in Slovenia.
 The ICCC expedition will be on a mountain called Tolminski Migovec (Mig).
 
 ## How to get to Tolmin
 
 If you need help planning transport to or from Tolmin it's worth contacting an experienced club member for help - there are some subtleties involving buses not running on certain days and other logistics that makes their advice useful.
 
-### Minibus
 
 The minibus is the cheapest options and involves the least effort. Everyone pays for the minibus regardless (we have to get all the kit to Slovenia!) and although it's a long journey, you will get there without having to negotiate any public transport. Highly recommended for novices.
 
@@ -58,15 +61,20 @@ Many of the route descriptions below use Slovenian buses. These can be infrequen
 D weekdays and Saturdays; D* weekdays; NP Sundays and holidays; NPS last day of holidays in the days of the school year; PSPP Mondays, Wednesdays and Fridays in the days of school holidays; SO
 Saturday; ŠPA weekdays in the days of school holidays from 1.9. to 30.6 .; ŠP1 weekdays in the days of school holidays; Š1 weekdays in the days of the school year; V every day; V1 daily from 1.7. to 31.8 ;
 
+
+### Minibus
+
+The minibus is the cheapest options and involves the least effort. Everyone pays for the minibus regardless (we have to get all the kit to Slovenia!) and although it's a long journey, you will get there without having to negotiate any public transport. Highly recommended for novices.
+
 ### Flying to Trieste
 
 Ryanair fly from London Stansted to Trieste Airport (actually near Gorizia in Italy). Ryanair don't fly every day, and the flights can get into Trieste quite late - not very good for getting to Tolmin, so check carefully. Currently they are quite cheap: £40 without any hold luggage.
 
-From Trieste Airport take the bus to Gorizia. Then you have three options:
+From Trieste Airport take the bus to Goricia. Then you have three options:
 
-1. Bus to Nova Gorica bus station (very frequent), and [take the bus to Tolmin (pg 58)](https://www.pzs.si/javno/javno/vozni-redi-v-alpah-2017.pdf). This is quite easy, but be aware that there are fewer buses on Saturday and very few on Sunday.
+1. Bus to Nova Gorica bus station (very frequent), and [take the bus to Tolmin (pg 56)](http://www.bled.si/si/files/default/priloge/Vozni%20redi%20v%20Alpah%202018.pdf). This is quite easy, but be aware that there are fewer buses on Saturday and very few on Sunday.
 
-2. Bus to Nova Gorica Train station (just across the border), walk to the train station and take the [train to Most Na Soci](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 64)](https://www.pzs.si/javno/javno/vozni-redi-v-alpah-2017.pdf)
+2. Bus to Nova Gorica Train station (just across the border), walk to the train station and take the [train to Most Na Soci](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 59)](http://www.bled.si/si/files/default/priloge/Vozni%20redi%20v%20Alpah%202018.pdf)
 
 3. Hitch hike.
 
@@ -80,13 +88,13 @@ Easyjet do flights from Gatwick ands Stansted which are surprisingly expensive f
 
 1. [Bus to Tolmin](https://www.ap-ljubljana.si)
 
-2. [Train to Most Na Soci, via Jesenice](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 64)](https://www.pzs.si/javno/javno/vozni-redi-v-alpah-2017.pdf)
+2. [Train to Most Na Soci, via Jesenice](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 59)](http://www.bled.si/si/files/default/priloge/Vozni%20redi%20v%20Alpah%202018.pdf)
 
 3. Hitch hike
 
 ### Train from London to Most na Soci
 
-If you don't like flying, or want a more leisurely journey, you can take the [train to Ljubljana](http://www.seat61.com/Slovenia.htm#London to Ljubljana) with an overnight stop in Munich, and then take the [train to Most Na Soci](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 59)](https://www.pzs.si/javno/javno/vozni-redi-v-alpah-2017.pdf). Jack Hare did this in 2015 and enjoyed it, though it can be more expensive than flying.
+If you don't like flying, or want a more leisurely journey, you can take the [train to Ljubljana](http://www.seat61.com/Slovenia.htm#London to Ljubljana) with an overnight stop in Munich, and then take the [train to Most Na Soci](http://www.slo-zeleznice.si/en/). From Most na Soci, [take the bus to Tolmin (pg 59)](http://www.bled.si/si/files/default/priloge/Vozni%20redi%20v%20Alpah%202018.pdf). Jack Hare did this in 2015 and enjoyed it, though it can be more expensive than flying.
 
 ## Kit List
 
@@ -104,8 +112,6 @@ You can always ask someone for help!
 * (Optional) Dry Bags. Big ones for your clothes/electronics on the surface (tent leaks happen). Bin bag liners are an alternative. Lots of carrier bags good for separating dirty from clean stuff, keeping caving kit in
 * (Optional) Knee support - tubular bandages or other, particularly if >22 Yrs - very expensive to buy in Tolmin
 * (Optional) First Aid kit - club has a few, though ideal is to get a crush-proof beaker and assemble your own from spare bits 'n' bobs (include contact lens, personal medication, Compeed if you get blisters etc.).
-* (Optional): Sleeping bag liner (polyester or silk, Thermarest is a good brand). Very lightweight, adds warmth, and draught-proofs exposed feet/shoulders on warmer nights. For those who don't wash, stops you sticking to the sleeping bag. ~£10-£15 for polyester.
-
 
 ### Clothes
 * Walking Socks: Thick wool of polyester socks NOT cotton, at least two pairs. Wear instead of wetsocks underground. Get some liner socks and never have blisters again!
@@ -143,13 +149,12 @@ Note on clothes: Temperature is from ~just subzero (but feeling lower at altitud
 * Phone – there is some dodgy 3g signal floating around on the mountain so it can be worth bringing a phone to check exam results/tell parents you're not dead etc. Don't forget a charging lead!
 
 ### Things you don't need on mountain
-* A laptop or tablet - you won't be able to charge it anyway as there's no 240 V AC, and even if there was, there's no spare electricity.
 * Cutlery/Plate (loads on mountain)
 * Soap (no spare water to wash) - but baby wipes are nice!
 * Mirror (don't torture yourself)
 
 ### Key points
-* Any questions: ask someone!
+* Any questions ask someone!
 * Don't worry too much. Many notable idiots have survived on the mountain.
 * All your personal kit not including caving kit should fit into your rucksack.
 
@@ -157,7 +162,7 @@ Note on clothes: Temperature is from ~just subzero (but feeling lower at altitud
 
 Everyone's experience of expo is different, but this section is meant to give you a flavour of what living on the mountain is like, and most importantly to give you a reasonable expectations for your first expedition.
 
-The first few days of the expedition are spent carrying food and equipment up the mountain. We park the minibus at the mountain hamlet of Ravne, and unload it into a barn provided by a friendly local family (The Klobučar family, also known as the Skalars [farmers]). Then you load up your personal items and tent, and start the walk 1000 m up the mountain. The walk begins in the woods with winding switchbacks, before breaking out into high alpine meadows at the Shepherd's Huts, where there is fresh water and hopefully some snacks. After this, the path climbs rapidly up the side of Migovec, crossing scree slopes and patches of nettles before arriving on the plateau, an undulating landscape dotted with shakeholes, dwarf pine and sunbathing cavers.
+The first few days of the expedition are spent carrying food and equipment up the mountain. We park the minibus at the mountain hamlet of Ravne, and unload it into a barn provided by a friendly local family. Then you load up your personal items and tent, and start the walk 1000 m up the mountain. The walk begins in the woods with winding switchbacks, before breaking out into high alpine meadows at the Shepherd's Huts, where there is fresh water and hopefully some snacks. After this, the path climbs rapidly up the side of Migovec, crossing scree slopes and patches of nettles before arriving on the plateau, an undulating landscape dotted with shakeholes, dwarf pine and sunbathing cavers.
 
 After pitching your tent, you might decide to go back down and get your caving kit, or some food. You'll return to the bivi in time for dinner, cooked on a petrol stove, and probably sleep soundly after a day of walking up and down the mountain. On subsequent days there's still lots to bring up - food, rope, bolts, drills, survey instruments and snacks! The carrying is an essential part of expo - not only is it the only way to get equipment up the mountain, it also gets you fit for the expedition to come. By the end of expo you'll notice how much faster you are walking up and down the mountain, proof of your improved fitness.
 
