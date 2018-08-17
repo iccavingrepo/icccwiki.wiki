@@ -1,20 +1,24 @@
-## Wiki entry on Therion.
+# Wiki entry on Therion.
 
-A short introduction on Therion.
+## A short introduction on Therion.
 
 See the website for further details. The therion book is available on:
 
-### How xTherion works
+[How xTherion works](How xTherion works)
+## How xTherion works
 The xtherion compiler makes use of three types of files, cave.th, cave-p.th2 and cave.thconfig* 
 
-_cave.th_ contains the basic data of where survey stations are relative to one another, this is the equivalent of the .svx file in survex with some minor differences.
-_cave-p.th_ contains the information about where the cave walls are, which areas are water etc... almost everything you see on the final pdf output. 
-_cave.thconfig*_ contains the compiling commands and controls which types of output we generate from the data.
+* _cave.th_ contains the basic data of where survey stations are relative to one another, this is the equivalent of the .svx file in survex with some minor differences.
+* _cave-p.th_ contains the information about where the cave walls are, which areas are water etc... almost everything you see on the final pdf output. 
+* _cave.thconfig*_ contains the compiling commands and controls which types of output we generate from the data.
 
-#### A template Therion file:
+All are written in THERION language. 
+
+[Template files](Template files)
+## Template files:
 The file penny_falls.svx contains essentially the same data as penny_falls.th, in a slightly different format.
 
-The key SURVEX template:
+###The key SURVEX template:
 ```
 ; Survey of Penny falls
 ; A continuation of Ave Maria hall
@@ -44,7 +48,7 @@ The key SURVEX template:
 *equate penny_falls.penny_falls.15 ave_maria.ave_maria.1 
 ```
 
-The key THERION template:
+### The key THERION template:
 
 ```
 #Survey of Penny Falls, expedition Klic Globin
@@ -89,8 +93,8 @@ survey penny_falls
 endsurvey
 ```
 
-
-##### The key differences between .svx and .th files
+[Differences between SURVEX and THERION (some...)](Differences between SURVEX and THERION (some...))
+### The key differences between .svx and .th files
 ###### In child files
 * Comments in SURVEX begin with ";", comments in THERION begin with #.
 * Commands in SURVEX begin with "`*`", just single (e.g. `date`) or double (e.g. `survey ... endsurvey`) flags in THERION.
@@ -145,14 +149,14 @@ scrap
 endscrap
 ```
 
-Does the passage incline steeply? Break it into several scraps.
-Are there multiple pitches? Break it into several scraps
-Are there multiple branches? Break them into scraps.
-Should I break a scrap at a junction? No. Put the juncture between scraps at a relatively simple bit of cave passage. This makes life a lot easier!
+* Does the passage incline steeply? Break it into several scraps.
+* Are there multiple pitches? Break it into several scraps
+* Are there multiple branches? Break them into scraps.
+* Should I break a scrap at a junction? No. Put the juncture between scraps at a relatively simple bit of cave passage. This makes life a lot easier!
 
 On average, I have 3-4 scraps per survey trip in Sistem Migovec, and that's often not enough...
 
-Final note: I like the depth colouring which can be achieved with the line 
+Another note: I like the depth colouring which can be achieved with the line 
 ```
 layout 
 	colour map-fg altitude
