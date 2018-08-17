@@ -1,7 +1,7 @@
 ## Template files:
 The file penny_falls.svx contains essentially the same data as penny_falls.th, in a slightly different format.
 
-###The key SURVEX template:
+### The key SURVEX template:
 ```
 ; Survey of Penny falls
 ; A continuation of Ave Maria hall
