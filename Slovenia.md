@@ -23,6 +23,7 @@ Tolminski Migovec is at: Lat/Long: N 46d15' E 013d45' or 46.25 15.75 [Google Sat
 - [SlovTrigPoints](SlovTrigPoints) - list from Zdenko
 - [SatelliteImagery](SatelliteImagery) - work in progress. Maybe buy some data?
 - [DistoCalibration](DistoCalibration) - for paperless surveying and getting the disto to work
+- [Therion](Therion) - migrating the survey to Therion - a WORK IN PROGRESS
 ## Logs and History
 - [Slovenia2007Organisation](Slovenia2007Organisation)
 - [Slovenia2007Logbook](Slovenia2007Logbook)
