@@ -24,7 +24,7 @@ We will use the survey of Penny Falls as an example.
 4. Print and save as an image, making sure to tick the boxes `station names` and `crosses`. Make sure you are in plan view! Save the image under `penny_falls-p.gif`. 
 _Note: I usually export as pdf and use the imagemagick commandline application to convert to gif, which is the format that Xtherion accepts_
 
-5. Now go back to the temp_penny_falls folder: it should contain the original .svx file, an additional .3d file (opened on Aven) and .err file containing the loop closure errors. Go ahead and create the following empty text files: 
+5. Now go back to the `temp_penny_falls folder`: it should contain the original .svx file, an additional .3d file (opened on Aven) and .err file containing the loop closure errors. Go ahead and create the following empty text files: 
 	* `penny_falls.th` 
 	* `penny_falls-p.th2 ` 
 	* `penny_falls.thconfig*`
