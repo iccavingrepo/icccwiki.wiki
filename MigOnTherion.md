@@ -1,12 +1,12 @@
 ### The migovec project on Therion:
+Sistem Migovec is divided into three sub-systems:
 
-Sistem Primadona/Monatip - in progress
-Sysmig - not started
-Vrtnarija - not started
+* Sistem Primadona/Monatip - migration to Therion in progress.
+* Sysmig - migration to Therion not started
+* Vrtnarija - migration to Therion not started
 
 ##### Structure of the repository:
-
-All of the data from the ICCC expeditions to Migovec is contained with migovecsurveydata folder whose hierarchy is the following: 
+All of the data from the ICCC expeditions to Migovec is contained with migovecsurveydata folder, whose hierarchy is the following: 
 ```
 	sub-system ->
 		cave1 ->
@@ -51,3 +51,5 @@ or
 _optionally_
 * survey.lox native 3D viewer on therion with wall models created from th2 sketches.
 * shapefiles openable in GIS software like QGIS (opensource) or ArcGIS (licensed)
+
+[Back to menu](Therion)
