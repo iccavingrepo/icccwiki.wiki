@@ -11,3 +11,5 @@
 * Equate two survey stations with `*equate path.to.station1 path.to.station2` in SURVEX, with `equate station1@in.path station2@in.path` in THERION.
 * For THERION only, join two scraps from either the same survey trip or different caves with `join scrap1@in.path scrap2@in.path`.
 * For THERION only, join nodes from lines of two different surveys at complex junctions with `join line1@in.path:node line2@in.path:node`.
+
+[back to menu](Therion)
