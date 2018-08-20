@@ -30,6 +30,8 @@ See the website for further details. The therion book is available on:
 
 * [The Migovec project on Therion](MigOnTherion)
 
+* [Migrating a .svx file step by step](MigrationStepbyStep)
+
 ## Useful links
 
 * [A therion tutorial](http://wscc.darkgem.com/footleg/therion/Therion%20Tutorial%2015thMar2016.pdf)
