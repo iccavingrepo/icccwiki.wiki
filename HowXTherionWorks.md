@@ -14,3 +14,5 @@ The Therion application has three different windows: an inbuilt text editor, the
 * cave-p.th2 contains the information about where the cave walls are, which areas are water etc... almost everything you see on the final pdf output.
 * cave.thconfig* contains the compiling commands and controls which types of output we generate from the data.
 All are written in the therion language (for explanations on Therion syntax, you are again referred to the Therion book).
+
+[Back to menu](Therion)
