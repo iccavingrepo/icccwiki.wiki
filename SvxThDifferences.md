@@ -1,7 +1,7 @@
 ## The key differences between .svx and .th files
 
 ### In child files
-* Comments in SURVEX begin with ";", comments in THERION begin with #.
+* Comments in SURVEX begin with "`;`", comments in THERION begin with `#`.
 * Commands in SURVEX begin with "`*`", just single (e.g. `date`) or double (e.g. `survey ... endsurvey`) flags in THERION.
 * data in THERION falls between `centreline` and `endcentreline` flags.
 * 2D information i.e scraps of the drawn survey are included within the `map` and `endmap`  flags.
