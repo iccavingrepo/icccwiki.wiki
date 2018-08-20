@@ -1,8 +1,25 @@
-# Wiki entry on Therion.
+## A short introduction to Therion.
 
-## A short introduction on Therion.
+###
+*  [How xTherion works](HowXTherionWorks)
 
-Why choose Therion? 
+*  [Template files](templates)
+
+*  [Differences between SURVEX and THERION (some...)](SvxThDifferences)
+
+* [The Migovec project on Therion](MigOnTherion)
+
+* [Migrating a .svx file step by step](MigrationStepbyStep)
+
+### Useful links
+
+* [A therion tutorial](http://wscc.darkgem.com/footleg/therion/Therion%20Tutorial%2015thMar2016.pdf)
+* [the migovec resurvey project repository (GitHub)](https://github.com/tr1813/migovec-resurvey-project)
+* [The Therion Book](https://therion.speleo.sk/downloads/thbook.pdf)
+* [the SURVEX project](https://survex.com)
+* [the THERION project](https://therion.speleo.sk)
+
+### Why choose Therion? 
 
 #### Loop closures
 One of the main symptoms of the limitations of Inkscape arises when we need to close a survey loop. We might explore a new branch of cave or resurvey an older part and connect two stations on the mainline. The errors are redistributed all along the branches. Have a look at a .3d file of sistem Migovec coloured by loop closure error and you will see many of the branches have more than 10% error. 
@@ -18,24 +35,3 @@ A very neat trick on Therion is to choose scale dependent display of some cave f
 
 #### Modular and flexible display of the cave systems
 Choosing what to show and what to hide on the surveys is very flexible on Therion. It is very simple to isolate one part of the cave and display a specific branch. Similarly, a single passage could be displayed with or without survey lines, with different symbols for the water. All this information on how to display the map is located in the .thconfig* file.
-
- 
-See the website for further details. The therion book is available on:
-
-*  [How xTherion works](HowXTherionWorks)
-
-*  [Template files](templates)
-
-*  [Differences between SURVEX and THERION (some...)](SvxThDifferences)
-
-* [The Migovec project on Therion](MigOnTherion)
-
-* [Migrating a .svx file step by step](MigrationStepbyStep)
-
-## Useful links
-
-* [A therion tutorial](http://wscc.darkgem.com/footleg/therion/Therion%20Tutorial%2015thMar2016.pdf)
-* [the migovec resurvey project repository (GitHub)](https://github.com/tr1813/migovec-resurvey-project)
-* [The Therion Book](https://therion.speleo.sk/downloads/thbook.pdf)
-* [the SURVEX project](https://survex.com)
-* [the THERION project](https://therion.speleo.sk)
