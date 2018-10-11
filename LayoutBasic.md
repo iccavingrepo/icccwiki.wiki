@@ -36,9 +36,14 @@ Notice we've added the option `layout local` to our export line, to tell the com
 
 It's possible to choose several more options in the layout, for instance to display a grid, or to fill the cave passage with a specific colour.
 
-Let's first change the scale of our drawing to 1 in 400 with `scale 1 400` within our layout block.
+Let's experiment with the scale of our drawins. Try adding `scale 1 100`or  `scale 1 400` to the layout block.
+
+![new scale 1 100](https://i.postimg.cc/fRWvF3HV/scale_1_100.png "scale 1 100")
+![new scale 1 400](https://i.postimg.cc/J45qP3Qw/scale_1_400.png "scale 1 400")
 
 Then add fill the passages with a foreground colour using a standard RGB call. `colour map-fg [92 86 65]`
+
+![colour fg](https://i.postimg.cc/kXmsQYKF/colour_fg.png "now with colour fill")
 
 Our layout block now looks like this:
 
@@ -55,17 +60,23 @@ Maybe we would also like to add a grid in the background of our cave map. Before
 
 ```
 cs lat-long
-fix 25  46.253034  13.760225 1860 
+fix 25  46.253034  13.760225 1860 # fix <station> <latitude> <longitude> <elevation>
 ```
 25 is the entrance station, the coordinates are found from GPS referencing the point.
 
 Now we can extend our layout block with the following few lines:
 
 ```
-grid bottom
-grid-size 20 20 5 m
-grid-coords off
+grid bottom              # grid <top/bottom>
+grid-size 20 20 5 m      # grid-size <x spacing> <y spacing> <z spacing> <unit>
+grid-coords off          # grid-coords <on/off>
 ```
+
+See the result: 
+
+[![layout_grid.png](https://i.postimg.cc/DfHk7hVf/layout_grid.png)](https://postimg.cc/grVBKfk1 "and now with a 20m spacing grid")
+
+Find the references to the layout options in the therionbook.
 
 [next lesson: advanced map generation](AdvancedMaps)
 
