@@ -19,9 +19,11 @@ export map -projection plan -o M19_plan.pdf
 and click on the clockworks icon in the middle of the screen to run the compilation.
 
 First of all, the compilation should show a green box, indicating a successful render of the centreline. 
+
 ![successful compilation](https://i.postimg.cc/DwVsjMMZ/success_compil.png)
 
 Navigate to the tutorial folder and notice that some additional files have appeared. `therion.log`, a transcript of the compilation run and `M19_plan.pdf`, our output file.
+
 ![new files created](https://i.postimg.cc/VvpMcGsK/new_files.png)
 
 Let's open the pdf and notice how the the centreline and splays are displayed. There's a north arrow (here magnetic north, we will see later how this can be corrected), a scale and a few summary data about the cave like depth and length.
@@ -57,3 +59,7 @@ Below, we find that the PDF produced now contains a whole lot more information, 
 ![success_overview](https://i.postimg.cc/nhY9hYHc/plan_first_compil.png)
 ![fourth pitch pdf](https://i.postimg.cc/HWRyZkZH/fourth_pitch.png)
 ![fourth pitch therion](https://i.postimg.cc/RZznmbxD/fourth_pitch_xth.png)
+
+[Let's start editing the drawing](EditingTheTh2)
+
+[back to menu](Therion)
