@@ -1,6 +1,5 @@
 ## A short introduction to Therion.
 
-###
 *  [How xTherion works](HowXTherionWorks)
 
 *  [Template files](templates)
@@ -10,6 +9,8 @@
 * [The Migovec project on Therion](MigOnTherion)
 
 * [Migrating a .svx file step by step](MigrationStepbyStep)
+
+* [A short tutorial](M19Tutorial)
 
 ### Useful links
 
